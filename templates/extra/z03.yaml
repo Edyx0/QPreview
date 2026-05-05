@@ -1,0 +1,131 @@
+# Okunuş Kartlarından Sayıyı Bulma — 2. Sinif
+
+meta:
+  id: "okunus_kartlarindan_sayiyi_bulma"
+  ad: "Okunuş Kartlarından Sayıyı Bulma"
+  sinif_seviyesi: 2
+  aciklama: >
+    Görseldeki ipuçlarını kullanarak sayı okuma ve yuvarlama yeteneklerini birleştirme. 
+    Öğrenci, parçalı verilen sayıyı birleştirip en yakın onluğa yuvarlayarak doğru seçeneği bulur.
+  kaynak: "okunus_kartlarindan_sayiyi_bulma.yaml"
+  frequency: "Low"
+  difficulty: "zor"
+
+context:
+  type: "sayi_okuma_ve_yuvarlama"
+  question_count: 1
+  generation:
+    word_count_min: 30
+    word_count_max: 70
+    image_type: "parcali_okunus_ve_nesne_gorseli"
+    structure:
+      - "Bir sinif etkinliginde, ogrencilerin ellerinde parcali sayi okunuş kartlari ve nesneler bulunur."
+      - "Ogrencilerin kartlarinda 'uc yuz ...', '... kırk ...' gibi ifadeler yer alir."
+      - "Son basamak, nesne sayısı ile belirlenir ve ogrenciler bu ipuclarini birlestirerek sayiyi bulurlar."
+      - "Metinde, birlestirilen sayinin en yakin onluga yuvarlanmasi istenir."
+      - "Yuvarlanmis sayi, secenekler arasindan dogru cevabi belirler."
+      - "Metinde dogrudan sayi verilmez; ogrenci, gorsel ve sozel ipuclariyla sayiyi tahmin eder."
+  questions:
+    - slot: 1
+      type: "okunustan_sayi_yuvarlama"
+      soru_kokleri:
+        - "<b>Bu ipuçlarına göre sayı nedir ve en yakın onluğa yuvarlandığında hangi seçenekte yer alır?</b>"
+        - "<b>Parçaları birleştirerek sayıyı bul ve yuvarla. Sonuç hangisidir?</b>"
+        - "<b>Görsellerdeki ipuçlarına göre doğru yuvarlanmış sayı hangi seçenekte bulunur?</b>"
+        - "<b>Verilen ipuçlarıyla oluşturulan sayı, en yakın onluk hangisidir?</b>"
+      beceri:
+        katman: "KB3"
+        bilesenler:
+          - "sayi_okuma"
+          - "yuvarlama"
+          - "ipucu_birlestirme"
+          - "gorsel_okuma"
+        surec_bileseni: "bilgiyi_birlestirme"
+
+format:
+  type: "llm_generated_html"
+  paragraph:
+    required: true
+    word_count_min: 30
+    word_count_max: 70
+  options:
+    count: 3
+    labels: ["A", "B", "C"]
+    style: "number_only"
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+
+dogru_cevap:
+  tanim: "Öğrencinin görsel ve sozel ipuçlarını birleştirerek doğru yuvarlanmış sayıyı bulduğu seçenek"
+  kurallar:
+    - "KRITIK: Dogru cevapta hem sayi dogru okunmali hem de yuvarlama kurali eksiksiz uygulanmali"
+    - "Dogru secenek, ogrencinin sayiyi dogru birlestirip yuvarladiginda ulasacagi tek sayi olmalidir"
+    - "Ogrenci, hem okuma hem yuvarlama yetenegini dogru kullanarak sonuca ulasmali"
+
+distractors:
+  kurallar:
+    - "Yanlis secenekler ogrencinin yaygin yanlislarina dayanmalı"
+    - "Okuma hatasi: Sayiyi dogru okuyamama veya yanlis birlestirme"
+    - "Yuvarlama hatasi: Sayiyi dogru okuyup yanlis yuvarlama yapma"
+    - "Eksik bilgi: Sayiyi tam okuyamama ya da yanlis ipuçlari birleştirme"
+  yasaklar:
+    - "Bariz acikca yanlis secenek verilmemeli"
+    - "Iki yanlis secenek ayni hata turunden olmamali"
+    - "Secenekler arasinda buyuk farklar olmamali"
+
+gorsel:
+  ana_gorsel:
+    kurallar:
+      - "Gorsel, ogrencilerin ellerinde kartlar ve nesnelerle birlikte sayi olusturma oyununu gostermeli"
+      - "Gorsel, sayi okunuş parçaları ve nesne sayısını içermeli"
+      - "Her secenek yalnizca yuvarlanmis sayiyi gostermeli"
+      - "Cocuk dostu ve anlasilir bir tarzda olmali"
+    yasaklar:
+      - "Gorselde dogrudan dogru cevabi veren yazilar bulunmamalı"
+      - "Fazla detayli veya dikkat dagitan arka planlar olmamali"
+      - "Dogru cevabi isaret eden aciklayici isaretler olmamali"
+
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: "Dogal sayilarin okunuşu, yazımı ve yuvarlama becerileri"
+  tema_siniri: "Yalnizca dogal sayilar, okuma yazma ve yuvarlama odakli olmalı"
+  izinli_icerik:
+    kavramlar:
+      - "doğal sayi"
+      - "yuvarlama"
+      - "okuma"
+      - "yazma"
+      - "ipucu"
+      - "nesne sayma"
+      - "onluk"
+    beceriler:
+      - "Sayi okuma"
+      - "Yuvarlama"
+      - "Görsel ipuçlarını birleştirme"
+      - "Sayi birlestirme"
+      - "Sayi yuvarlama"
+  yasaklar:
+    - "Kesirler veya ondalik sayilar"
+    - "Cok adim gerektiren islem soruları"
+    - "Soyut matematiksel kavramlar"
+    - "2. sinif duzeyini asan terminoloji veya kavramlar"
+
+izinli_icerikler:
+  kavramlar:
+    - "dogal_sayi"
+    - "yuvarlama"
+    - "okuma"
+    - "yazma"
+    - "ipucu"
+    - "nesne_sayma"
+    - "onluk"
+  beceriler:
+    - "sayi_okuma"
+    - "yuvarlama"
+    - "gorsel_oku"
+    - "ipucu_birlestirme"
+    - "sayi_birlestirme"
+  soru_islemleri:
+    - "dogru_yuvarlanmis_sayi_bulma"
+    - "gorsel_ve_sozel_ipuclari_kullanma"
+    - "sayi_okuma_ve_yazma_beceri_testi"

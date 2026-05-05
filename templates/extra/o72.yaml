@@ -1,0 +1,147 @@
+# Aynı Sayıya Ulaşan İki Farklı Yol - 2. Sinif
+
+meta:
+  id: ayni_sayi_ulasan_iki_farkli_yol
+  ad: Aynı Sayıya Ulaşan İki Farklı Yol
+  sinif_seviyesi: 2
+  aciklama: 'İki öğrenci, farklı yollarla aynı hedef sayıya ulaşmaya çalışır. Öğrenciden, gerçekten aynı sonuca ulaşan iki yolu bulması istenir. Bu kalıp, eşitlik düşüncesini pekiştirir.
+
+    '
+  kaynak: ayni_sayi_ulasan_iki_farkli_yol.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: farkli_yollarla_ayni_sonuca_ulasma
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: islem_sahnesi
+    structure:
+    - İki öğrenci, farklı matematiksel yollarla aynı sayıya ulaşmaya çalışıyor.
+    - Bir öğrenci toplama ve çıkarma işlemleri kullanırken, diğeri çarpma ve bölme işlemleri kullanıyor.
+    - Her iki yol da küçük sayılarla ve kısa işlem yapısıyla sınırlandırılmalı.
+    - Öğrencilerden, gerçekten aynı sonuca ulaşan iki yolu bulmaları istenir.
+    kurallar:
+    - 2. sınıf seviyesinde olmalı
+    - Her yol kısa işlem yapısıyla sınırlandırılmalı
+    - İşlem adımları net ve anlaşılır olmalı
+  questions:
+  - slot: 1
+    type: islem_yolu_eslestirme
+    soru_kokleri:
+    - <b>Bu işlemlerden hangisi ile aynı sonuca ulaşılır?</b>
+    - <b>Verilen işlem yollarından hangileri aynı sonucu verir?</b>
+    - <b>Hangi iki işlem aynı sayıya ulaşır?</b>
+    - <b>Bu işlemlerden aynı sayıya ulaşanları bulunuz?</b>
+    - <b>Verilen işlem yollarından hangileri eşittir?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - islem_yapma
+      - esitlik_kavrami
+      - islem_eslestirme
+      - muhakeme
+      - cozumleme
+      surec_bileseni: sonucu_dogrulama
+format:
+  type: llm_generated_html
+  soru_koku: Verilen iki farklı işlem yolundan aynı sonuca ulaşanları seçiniz.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: image_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: Gerçekten aynı sonuca ulaşan iki farklı işlem yolunu gösteren görsel seçenek
+  kurallar:
+  - 'KRITIK: İki yol da farklı işlemlerle ama aynı sonuca ulaşmalı'
+  - Doğru cevapta hem işlemler hem de sonuç doğru olmalı
+  - İşlem ve sonuç eşleştirilmeli ve doğrulanmalı
+  - Ogrenci, eşitlik düşüncesini işlem sonuçları üzerinden pekiştirmeli
+distractors:
+  kurallar:
+  - Yanlış seçenekler, öğrencinin yaygın hatalarına dayalı olmalı
+  - 'İşlem hatası: Aynı sayıya ulaşmayan işlemler kullanılır'
+  - 'Sonuç hatası: Doğru işlem adımları kullanılır ama sonuç yanlış olur'
+  - 'İşlem karışıklığı: İşlem sırası veya işlemler yanlış uygulanır'
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz saçma veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Ogrenci sadece bir işlem veya sonuç üzerinden cevap verecek kadar kolay ipucu almamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 3 işlem sahnesi içeren görsel düzen kurulmalı
+    - Her sahnede iki farklı işlem yolu yer almalı ve yollar net ayrılmalı
+    - İşlemler küçük sayılarla ve kısa adımlarla gösterilmeli
+    - İşlem sahneleri net ve ayırt edilebilir olmalı
+    - Doğru cevabı gösteren ek işaret, tik, vurgu ya da metin bulunmamalı
+    - Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Aşırı karmaşık arka plan veya dikkat dağıtıcı ögeler bulunmamalı
+    - Seçeneklerde farklı işlem setleri kullanılmamalı
+    stil: islem_yolu_uyusturma
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her seçenek yalnızca görselden oluşmalı
+    - A, B ve C etiketleri seçeneklerin dışında yer alabilir; seçenek görselinin içinde yazı bulunmamalı
+    - Seçenek görselleri aynı ölçek ve aynı sunum biçimiyle verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Aynı sonuca ulaşan farklı işlem yollarını tanıma ve eşitlik kavramını pekiştirme
+  tema_siniri: Yalnızca toplama, çıkarma, çarpma ve bölme işlemleri üzerinde odaklanılmalı
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - çıkarma
+    - çarpma
+    - bölme
+    - eşitlik
+    - işlem
+    - sonuç
+    beceriler:
+    - işlem_yapma
+    - eşitlik_kavramı
+    - işlem_esleştirme
+    - muhakeme
+    - çözümleme
+  yasaklar:
+  - 2. sınıf düzeyini aşan karmaşık işlemler
+  - Soyut ve görselsiz işlem tanımları
+  - Birden fazla kazanım alanını gereksiz yere aynı soruda yükleme
+  - Karmaşık matematiksel terimlerin kullanımı
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - çıkarma
+  - çarpma
+  - bölme
+  - eşitlik
+  - işlem
+  - sonuç
+  beceriler:
+  - işlem_yapma
+  - eşitlik_kavramı
+  - işlem_esleştirme
+  - muhakeme
+  - çözümleme
+  soru_islemleri:
+  - aynı_sonuca_ulasan_yolu_bulma
+  - farkli_islemleri_eslestirme
+  - sonuc_dogrulama
+  - islem_kontrolu

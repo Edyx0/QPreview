@@ -1,0 +1,131 @@
+# Ritmik Sayma Yolunu Tamamla, Son Durumu Karşılaştır — 2. Sinif
+
+meta:
+  id: "ritmik_sayma_yolunu_tamamla_son_durumu_karsilastir"
+  ad: "Ritmik Sayma Yolunu Tamamla, Son Durumu Karşılaştır"
+  sinif_seviyesi: 2
+  aciklama: >
+    Görseldeki sayı yolunu tamamlayarak, son durakta oluşan sayıyı ikinci bir sayıyla karşılaştırma yapma sorusu.
+    Öğrenciler, ritmik sayma kuralını bulup eksik adımları tamamladıktan sonra iki sayıyı karşılaştırırlar.
+  kaynak: "ritmik_sayma_yolunu_tamamla_son_durumu_karsilastir.yaml"
+  frequency: "High"
+  difficulty: "zor"
+
+context:
+  type: "ritmik_sayma_ve_karsilastirma"
+  question_count: 1
+  generation:
+    word_count_min: 30
+    word_count_max: 60
+    image_type: "sayi_yolu_gorseli"
+    structure:
+      - "Bir karakterin taşlar, yapraklar, ya da kutular üzerinde ilerleyerek ritmik sayma yaptığı bir senaryo oluştur"
+      - "Senaryoda bazı duraklarda sayılar açıkken bazıları kapalı olmalı, öğrenci aradaki artış miktarını kendisi bulmalı"
+      - "Son durakta elde edilen sayı ile görseldeki başka bir sayının karşılaştırılması istenmeli"
+      - "Metin, sayma kuralını açıkça vermemeli; öğrenci bunu görselden çıkarmalı"
+      - "KRITIK: Metin, görseldeki sayıların tamamını doğrudan vermemeli"
+  questions:
+    - slot: 1
+      type: "ritmik_sayma_karsilastirma"
+      soru_kokleri:
+        - "<b>Yolun son durağındaki sayıyı bulduktan sonra, bu sayının verilen diğer sayıya göre durumu nedir?</b>"
+        - "<b>Son duraktaki sayıyla diğer sayıyı karşılaştır. Hangisi daha büyük?</b>"
+        - "<b>Eksik sayıları tamamla ve son sayıyı karşılaştır. Hangisi daha büyük?</b>"
+        - "<b>Son durakta hangi sayı oluşur ve bu sayı verilenle nasıl karşılaştırılır?</b>"
+      beceri:
+        katman: "KB3"
+        bilesenler:
+          - "ritmik_sayma"
+          - "karsilastirma"
+          - "cikarma"
+          - "oruntuyu_bulma"
+        surec_bileseni: "bilgi_cikarma"
+
+format:
+  type: "llm_generated_html"
+  soru_koku: "Kısa, tek cümlelik soru koku. Son duraktaki sayının diğer sayıyla karşılaştırılması istenen yapı."
+  paragraph:
+    required: true
+    word_count_min: 30
+    word_count_max: 60
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels: ["A", "B", "C"]
+    style: "text_only"
+    word_count_min: 5
+    word_count_max: 15
+    correct_count: 1
+
+dogru_cevap:
+  tanim: "Son duraktaki sayının, verilen diğer sayıya göre durumu doğru tanımlayan seçenek"
+  kurallar:
+    - "KRITIK: Doğru cevap, hem son sayıyı hem de karşılaştırma sonucunu doğru vermeli"
+    - "Son durak sayısı, örüntü doğru tamamlandığında elde edilmeli"
+    - "Karşılaştırma net olmalı ve herhangi bir tereddüt olmamalı"
+
+distractors:
+  kurallar:
+    - "Yanlış seçenekler, öğrencinin yaygın hatalarına dayandırılmalı"
+    - "Artış miktarını yanlış hesaplayan ve yanlış son sayıya ulaşan bir çeldirici olmalı"
+    - "Doğru son sayıya ulaşıp karşılaştırmayı ters yapan bir çeldirici olmalı"
+    - "Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı"
+  yasaklar:
+    - "Bariz saçma veya ilgisiz seçenek üretilmemeli"
+    - "İki yanlış seçenek aynı hata türünden olmamalı"
+    - "Seçenekler, aynı sayı üzerinden farklı karşılaştırmalar yapmamalı"
+    - "Öğrenci, yalnızca tek bir ipucu ile doğru cevaba ulaşabilmemeli"
+
+gorsel:
+  ana_gorsel:
+    kurallar:
+      - "Metin alanı ve altında 3 seçenekten oluşan bir görsel düzen kurulmalı"
+      - "Her seçenekte ritmik sayma yolunu gösteren bir görsel bulunmalı"
+      - "Seçenekler, sayma yolunun aynı elementi üzerinde farklı sonuçlar göstermeli"
+      - "Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı"
+    yasaklar:
+      - "Seçeneklerin yanına açıklayıcı yazı eklenmemeli"
+      - "Seçeneklerde farklı nesne setleri kullanılmamalı"
+      - "Aşırı karmaşık arka plan veya dikkat dağıtıcı öğeler bulunmamalı"
+    stil: "ritmik_sayma_yolu"
+    boyut: "orta"
+
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: "Ritmik sayma ve sayıları karşılaştırma becerisi kazanma"
+  tema_siniri: "Yalnızca ritmik sayma, örüntü tamamlama ve sayılar arası karşılaştırma odaklı olmalı"
+  izinli_icerik:
+    kavramlar:
+      - "ritmik sayma"
+      - "sayılar"
+      - "karşılaştırma"
+      - "fark"
+      - "örüntü"
+    beceriler:
+      - "ritmik sayma kurallarını bulma"
+      - "sayıları karşılaştırma"
+      - "örüntüyü tamamlama"
+      - "sayısal farkı belirleme"
+  yasaklar:
+    - "Çarpma ve bölme işlemleri"
+    - "Kesirler ve oranlar"
+    - "Soyut matematik kavramları"
+    - "2. sınıf düzeyini aşan teknik terminoloji"
+    - "Birden fazla kazanım alanını gereksiz yere aynı soruda yükleme"
+
+izinli_icerikler:
+  kavramlar:
+    - "ritmik_sayma"
+    - "sayı"
+    - "fark"
+    - "örüntü"
+    - "karşılaştırma"
+  beceriler:
+    - "ritmik_sayma"
+    - "karşılaştırma"
+    - "fark_bulma"
+    - "örüntü_tamamlama"
+  soru_islemleri:
+    - "doğru_karsilastirma_yapma"
+    - "sayma_kuralını_bulma"
+    - "sayilar_arasinda_fark_bulma"

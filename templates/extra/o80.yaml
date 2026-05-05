@@ -1,0 +1,153 @@
+# Birler-Onlar Karışıklığını Fark Ettiren Toplama - 2. Sinif
+
+meta:
+  id: birler_onlar_karisikligini_fark_ettiren_toplama
+  ad: Birler-Onlar Karışıklığını Fark Ettiren Toplama
+  sinif_seviyesi: 2
+  aciklama: 'Öğrencilerin verilen sayıları doğru basamaklarda toplama yaparak, basamak karışıklığını fark etmelerini sağlamaya yönelik bir senaryo. İki öğrencinin farklı toplama işlemleri gösterilir ve doğru olanı seçmeleri istenir.
+
+    '
+  kaynak: birler_onlar_karisikligini_fark_ettiren_toplama.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: basamak_degeri_ile_toplama
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: ortak_gorsel
+    structure:
+    - Bir sınıf ortamında geçen 5-7 cümlelik doğal bir senaryo yaz
+    - Senaryoda iki öğrenci, Ahmet ve Ayşe, toplama işlemi yapıyor
+    - Ahmet sayıları doğru basamaklara yerleştirirken, Ayşe karıştırıyor
+    - Ek bilgide Ahmet'in toplama işlemi ve doğru sonucu verilmeli
+    - Metin, Ahmet'in doğru işlemi yaptığına ve Ayşe'nin karıştırdığına dair ipuçları içermeli
+    - Seçeneklerde Ahmet ve Ayşe'nin toplama işlemleri gösterilmeli
+    - Doğru cevap, Ahmet'in işlemiyle uyuşan seçenek olmalı
+    - Görsel çözümün ana taşıyıcısı olmamalı; metin ve işlem farkı ile sonuç çıkarılmalı
+    kurallar:
+    - 2. sınıf seviyesinde olmalı
+    - Eldeli ve eldesiz toplama mantığı kullanılmalı
+    - Basamak değeri net gösterilmeli; birler ve onlar ayrımı belirgin olmalı
+    - Öğrenci, verilen ipuçları ve görsel yardımıyla doğru cevabı bulmalı
+  questions:
+  - slot: 1
+    type: basamak_degeri_ile_toplama
+    soru_kokleri:
+    - <b>Ahmet'in doğru yaptığı toplama işlemi aşağıdakilerden hangisidir?</b>
+    - <b>Hangi seçenek Ahmet'in doğru toplama işlemini göstermektedir?</b>
+    - <b>Ahmet'in doğru sonucu bulduğu toplama işlemi hangi seçenektedir?</b>
+    - <b>Doğru toplama işlemi hangi seçenekte verilmiştir?</b>
+    - <b>Ahmet'in doğru yaptığı işlem sonucu hangi seçenekte gösterilmiştir?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - basamak_degeri_anlama
+      - toplama_islemi_yapma
+      - hata_bulma
+      - dogru_islemi_secme
+      surec_bileseni: bilgiyi_cikartma
+format:
+  type: llm_generated_html
+  soru_koku: Kısa, tek cümlelik soru kökü. Doğru toplama işlemini bulmaya yönelik.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: image_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: Ahmet'in doğru basamaklara yerleştirerek yaptığı toplama işlemiyle tamamen uyuşan görsel seçenek
+  kurallar:
+  - Doğru cevapta hem sayılar hem de basamak yerleşimi eksiksiz doğru olmalı
+  - Doğru seçenek, Ahmet'in doğru sonucu veren toplama işlemini göstermeli
+  - Doğru cevap tek ve net olmalı
+  - Öğrenci, verilen ipuçlarıyla doğru cevabı belirlemeli
+distractors:
+  kurallar:
+  - Yanlış seçenekler öğrencinin yaygınca yaptığı hatalardan birine dayanmalı
+  - 'Basamak hatası: Sayılar doğru ama birler ve onlar basamakları karıştırılmış'
+  - 'Toplam hatası: Sonuç doğru ama basamak yerleşimi yanlış'
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz saçma veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Seçeneklerde kullanılan sayı sayısı değişmemeli
+  - Bir seçenek, diğerleri kadar net ve uygun olmalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 3 seçenekten oluşan bir görsel düzen kurulmalı
+    - Her seçenekte iki rakamın toplama işlemi gösterilmeli
+    - Seçeneklerde aynı rakamlar kullanılmalı; yalnızca basamak yerleşimi farklı olmalı
+    - Rakamlar ve basamak ayrımı net ve ayırt edilebilir olmalı
+    - Her seçenek kendi içinde net ve birbirinden rahat ayırt edilecek şekilde yerleşmeli
+    - Doğru cevabı gösteren ek işaret, tik, vurgu ya da metin bulunmamalı
+    - Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Seçeneklerde farklı sayıda rakam kullanılmamalı
+    - Rakamların renk, doku veya büyüklük farkı doğru cevabı ele verecek şekilde kullanılmamalı
+    - Aşırı karmaşık arka plan veya dikkat dağıtıcı öğeler bulunmamalı
+    - Seçeneklerde farklı nesne setleri kullanılmamalı
+    stil: basamak_karisikligi_ile_toplama
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her şık yalnızca görselden oluşmalı
+    - A, B ve C etiketleri seçeneklerin dışında yer alabilir; seçenek görselinin içinde yazı bulunmamalı
+    - Seçenek görselleri aynı ölçek ve aynı sunum biçimiyle verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Basamak değerlerini anlamak ve doğru basamaklara yerleştirerek toplama işlemi yapabilmek
+  tema_siniri: Yalnızca basamak değerleri ve toplama işlemi odaklı kalınmalı
+  izinli_icerik:
+    kavramlar:
+    - birler
+    - onlar
+    - toplama
+    - basamak_degeri
+    - el
+    - eldesiz_toplama
+    beceriler:
+    - basamak_degeri_anlama
+    - toplama_islemi_yapma
+    - hata_bulma
+    - dogru_islemi_secme
+    - bilgi_cikartma
+    - gorsel_okuma
+  yasaklar:
+  - Çıkarma, çarpma veya bölme işlemleri
+  - Soyut veya teknik terimler
+  - 2. sınıf düzeyini aşan matematik konuları
+  - Çoklu kazanım alanlarıyla gereksiz karmaşıklık
+izinli_icerikler:
+  kavramlar:
+  - birler
+  - onlar
+  - toplama
+  - basamak_degeri
+  - el
+  - eldesiz_toplama
+  beceriler:
+  - basamak_degeri_anlama
+  - toplama_islemi_yapma
+  - hata_bulma
+  - dogru_islemi_secme
+  - bilgi_cikartma
+  - gorsel_okuma
+  soru_islemleri:
+  - dogru_islemi_bulma
+  - basamak_karisikligini_fark_etme
+  - gorsel_ve_metin_eslestirme

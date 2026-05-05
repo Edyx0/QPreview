@@ -1,0 +1,126 @@
+# Bütünü Oluşturan İki Parçadan Eksik Parça - 2. Sinif
+
+meta:
+  id: butunu_olusturan_iki_parcadan_eksik_parca
+  ad: Bütünü Oluşturan İki Parçadan Eksik Parça
+  sinif_seviyesi: 2
+  aciklama: 'Görselde bir nesne grubunu oluşturan iki alt gruptan birinin sayısını bulma. Öğrenciden, görünmeyen grubun sayısını hesaplaması istenir.
+
+    '
+  kaynak: butunu_olusturan_iki_parcadan_eksik_parca.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: eksik_parcayi_bulma
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: ortak_gorsel
+    structure:
+    - Bir sınıf ortamında, çocukların topladığı oyuncaklar veya kitaplar gibi bir senaryo yaz
+    - Senaryoda toplam nesne sayısı ve görünen grup sayısı net verilmeli
+    - Gizli grup sayısını bulmak için gerekli olan bütün bilgiyi içermeli
+    - Öğrencinin doğru cevaba ulaşabilmesi için görsel ve senaryo birlikte kullanılmalı
+  questions:
+  - slot: 1
+    type: eksik_parca_bulma
+    soru_kokleri:
+    - <b>Görünmeyen nesne grubunun sayısı nedir?</b>
+    - <b>Eksik olan grup kaç tanedir?</b>
+    - <b>Görseldeki toplamdan eksik olanı bulabilir misin?</b>
+    - <b>Verilen bilgilere göre eksik olan parçayı hesapla.</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - analitik_dusunme
+      - problem_cozme
+      - eksik_bilgi_bulma
+      surec_bileseni: hesaplama
+format:
+  type: llm_generated_html
+  soru_koku: Eksik parçayı bulmak için verilen bilgileri kullanarak hesaplama yapın.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: image_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: Görünmeyen grubun sayısının doğru hesaplandığı tek görsel seçenek
+  kurallar:
+  - Doğru cevap, eksik parça sayısını net bir şekilde göstermeli
+  - Görsel ve metinde verilen sayılar doğru şekilde kullanılmalı
+  - Öğrenci, hesaplama yaparak doğru seçeneğe ulaşmalı
+distractors:
+  kurallar:
+  - Yanlış seçenekler, öğrencinin yaygın hatalarını içermeli
+  - Toplamdan görüneni çıkarma hatası
+  - Görünmeyen yerine görüneni seçme
+  - Hesaplama yaparken yanlış yönde çıkarım yapma
+  yasaklar:
+  - Bariz yanlış veya bağlamsız seçenek üretme
+  - Aynı hata türünden iki yanlış seçenek üretme
+  - Yanlış cevaplar arasında tutarlılık olmamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanının altında 3 seçenekten oluşan bir görsel düzen oluşturulmalı
+    - Her seçenek, toplam ve görünen grup sayısını açıkça göstermeli
+    - Eksik grubun sayısı net bir şekilde anlaşılmalı
+    - Çocuk dostu ve ikinci sınıf seviyesine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanında açıklayıcı yazı eklenmemeli
+    - Görselde dikkat dağıtıcı unsurlar bulunmamalı
+    - Doğru cevabı belirten ek işaret veya vurgu bulunmamalı
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Nesne gruplarını parça-bütün ilişkisi içinde analiz etme ve eksik öğeyi bulma
+  tema_siniri: Yalnızca eksik parça bulma ve parça-bütün ilişkisi odaklı olmalı
+  izinli_icerik:
+    kavramlar:
+    - parça
+    - bütün
+    - sayma
+    - hesaplama
+    - eksik
+    - grup
+    - toplam
+    - gizli
+    beceriler:
+    - eksik_parca_bulma
+    - hesaplama_yapma
+    - problem_cozme
+    - analitik_dusunme
+  yasaklar:
+  - İleri düzey matematik konuları
+  - Kesirler, ölçü birimleri veya standart ölçme birimleri ile işlem
+  - Soyut ve görselsiz tanımlar
+  - İkinci sınıf düzeyini aşan teknik terminoloji
+izinli_icerikler:
+  kavramlar:
+  - parca
+  - butun
+  - grup
+  - toplam
+  - eksik
+  - sayma
+  - gizli
+  beceriler:
+  - eksik_parca_bulma
+  - analitik_dusunme
+  - problem_cozme
+  - hesaplama
+  soru_islemleri:
+  - eksik_parcayi_bulma
+  - bilgi_kullanarak_hesaplama
+  - parca-butun_iliskisini_kurma

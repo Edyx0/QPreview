@@ -1,0 +1,209 @@
+# Eşitlikte Eksik Sayıyı Bul - 2. Sinif
+
+meta:
+  id: o20_esitlikte_eksik_sayiyi_bul
+  ad: Eşitlikte Eksik Sayıyı Bul
+  sinif_seviyesi: 2
+  aciklama: Öğrencinin eşitlik kavramını anlamasını ve eksik sayıyı tamamlamasını ölçer.
+  kaynak: o20_Eşitlikte Eksik Sayıyı Bul.yaml
+  frequency: Medium
+context:
+  type: esitlikte_eksik_sayiyi_bul
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 80
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryoda iki tarafin esitligini koruyan bir duzen kurulmali ve eksik olan sayi ogrenciden tamamlanmali
+    - Metin, gorselden okunmasi gereken kritik sayi ya da iliskiyi dogrudan soylememeli
+    - Gorsel, cozumun ana veri kaynagi olmali
+    - Soru koku, "Hangi sayı boşluğu doldurduğunda iki taraf eşit olur?" benzeri tek cumlelik bir yapi tasimali
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+  questions:
+  - slot: 1
+    type: esitlikte_eksik_sayiyi_bul
+    soru_kokleri:
+    - Hangi sayı boşluğu doldurduğunda iki taraf eşit olur?
+    - Eksik olan sayı nedir?
+    beceri:
+      katman: MAT.2.2.3
+      bilesenler:
+      - esitlik_kavramini_anlama
+      - matematiksel_dusunme
+      - problemi_cozme
+      - dikkat_ve_analiz
+      - matematiksel_esitlik
+      - eksik_sayiyi_tamamlama
+      surec_bileseni: bulma_ve_cozumleme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. "Hangi sayı boşluğu doldurduğunda iki taraf eşit olur?" benzeri bir istem tasimali.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 80
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: Iki tarafin esit kalmasini saglayan eksik sayiyi dogru veren secenek
+  kurallar:
+  - İki tarafın toplamlarının eşit olması
+  - Eksik sayının doğru şekilde hesaplanması
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Yanlış ama mantıklı seçenekler
+  - Görseldeki sayılara yakın değerler
+  - Taraflardan yalniz birini okuyarak karar veren secenekler kullanilmali
+  - Esitlik yerine toplami ya da parcayi cevap sanan secenekler yer almali
+  - Yanlis secenekler ogrencinin dusebilecegi gercek hatalara dayanmali
+  - Yanlis secenekler dogru cevaba yakin ama ayirt edilebilir olmali
+  yasaklar:
+  - Alakasız sayılar
+  - Anlamsız seçenekler
+  - Bariz sacma, baglamsiz ya da islem mantigiyla ilgisiz secenek uretilmemeli
+  - Birden fazla yanlis secenek ayni hatayi tekrar etmemeli
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Gorsel ilkokul duzeyine uygun, sade ve anlasilir olmali
+    - Esitligin iki tarafi ayni sahnede dengeli bicimde gosterilmeli
+    - Eksik sayi ya da bosluk belirgin olmali fakat cevabi dogrudan gostermemeli
+    - Sayilmasi ya da karsilastirilmasi gereken ana ogeler net secilebilmeli
+    - Gorsel, soruda hedeflenen islem ya da iliskiyi bire bir karsilamali
+    - Gorselde iki tarafi gosteren semboller veya nesneler, eksik sayiyi temsil eden bos alan acikca yer almali
+    - Gorsel sade, renkli ve ilkokul duzeyine uygun bir ilustrasyon tarzinda olmali
+    - Dogru cevabi gosteren ek isaret, tik, vurgu ya da metin bulunmamali
+    yasaklar:
+    - Gorselin icinde veya ustunde cevabi ele veren islem, sonuc ya da ipucu yazilmamali
+    - Sayilmasi gereken ana ogeler dekoratif kalabalik icinde kaybolmamali
+    - Fotogercekci, karmasik veya yetiskinlere hitap eden bir gorsel dil kullanilmamali
+    - Gorsel ile metin arasinda sayi, nesne veya iliski celiskisi bulunmamali
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - cikarma
+  - esitlik
+  - eksik sayi
+  - denge
+  - tamamlama
+  beceriler:
+  - esitlik_kavramini_anlama
+  - matematiksel_dusunme
+  - problemi_cozme
+  - dikkat_ve_analiz
+  - matematiksel_esitlik
+  - eksik_sayiyi_tamamlama
+  soru_islemleri:
+  - esitlikte_eksik_sayiyi_bulma
+  - dengeyi_koruma
+  - boslugu_tamamlama
+
+zorluk_seviyesi: orta
+
+varyant:
+  - ad: Bos Kutuyu Tamamlama
+    aciklama: Tek islemli bir esitlikte eksik kalan sayi seceneklerden bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Iki Tarafi Dengeleme
+    aciklama: Esitligin iki yanini ayni sonuca goturecek sayiyi secmeli olarak belirletir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Toplama ve Cikarma Ile Eksik Sayi
+    aciklama: Eksik sayi bazen toplama bazen cikarma iliskisiyle kurulur ve uygun secenek secilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

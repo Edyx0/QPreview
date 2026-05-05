@@ -1,0 +1,213 @@
+# Tek Adımlı Toplama Problemini Görselle Çöz - 2. Sinif
+
+meta:
+  id: tek_adimli_toplama_problemini_gorselle_coz
+  ad: Tek Adımlı Toplama Problemini Görselle Çöz
+  sinif_seviyesi: 2
+  aciklama: Öğrenciler, iki farklı kaynaktan gelen nesnelerin toplamını bulmak için görseli kullanır. Görseldeki nesnelerin sayılması ve toplamın hesaplanması gerekir.
+  kaynak: k15_Tek Adımlı Toplama Problemini Görselle Çöz.yaml
+  frequency: Medium
+context:
+  type: tek_adimli_toplama_problemini_gorselle_coz
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryo iki grubun nasıl bir araya geldiğini açıklamalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Görseldeki nesneler net olmalıdır.
+    - Senaryo, iki grubun bir araya gelişini açıklamalıdır.
+    - İki grubun bir araya geliş nedeni açıklanmalıdır.
+    - Toplamın hesaplanması için yeterli bilgi verilmelidir.
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+    - Basit ve anlaşılır dil kullanılmalıdır.
+    - Kısa cümleler tercih edilmelidir.
+  questions:
+  - slot: 1
+    type: tek_adimli_toplama_problemini_gorselle_coz
+    soru_kokleri:
+    - Görseldeki toplam nesne sayısı nedir?
+    - İki grubun toplamında kaç nesne vardır?
+    - Toplamda kaç nesne vardır?
+    - Görseldeki toplam oyuncak sayısı nedir?
+    beceri:
+      katman: MAT.2.2.1
+      bilesenler:
+      - toplama_islemi
+      - gorsel_okuma
+      - problem_cozme
+      - analitik_dusunme
+      - toplama_islemi_yapabilme
+      - gorselde_nesne_sayabilme
+      surec_bileseni: problem_cozme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. Gorsel ve verilen bilgilere gore dogru secenegin bulunmasini ister.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: Tek Adımlı Toplama Problemini Görselle Çöz sorusunda istenen durumu dogru karsilayan secenek
+  kurallar:
+  - Doğru cevap iki grubun toplamını içermelidir.
+  - Görseldeki tüm nesneler hesaba katılmalıdır.
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Yanlış toplamlar sunulmalıdır.
+  - Tek grup sayısını içermelidir.
+  - Tek grup sayısı
+  - Sadece bir grubu sayarak ulaşılacak sayı
+  yasaklar:
+  - Toplamdan çok uzak sayılar
+  - Anlamsız sayılar
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Görseldeki nesneler belirgin olmalıdır.
+    - Renkler ve şekiller dikkat dağıtmamalıdır.
+    - Görselde kaç tane ürün oluşturulacağı direkt sorudan çekilsin. Sorudaki kadar ürün oluşturulsun, ne fazla ne az.
+    - Çok sayıda ürün varsa öbek veya yığın halinde gösterilsin.
+    - Çok sayıda aynı nesne gerektiğinde her nesneyi tek tek çizmek yerine öbek/sembolik grup gösterimi kullanılmalıdır.
+    - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+    - İki grup net bir şekilde ayrılmalıdır.
+    - Nesneler sayılabilir olmalıdır.
+    - Gorsel ilkokul duzeyine uygun, sade ve anlasilir olmali
+    - Gorsel sade, renkli ve ilkokul duzeyine uygun bir ilustrasyon tarzinda olmali
+    yasaklar:
+    - Gorselin icinde veya ustunde cevabi ele veren islem, sonuc ya da ipucu yazilmamali
+    - Sayilmasi gereken ana ogeler dekoratif kalabalik icinde kaybolmamali
+    - Fotogercekci, karmasik veya yetiskinlere hitap eden bir gorsel dil kullanilmamali
+    - Gorsel ile metin arasinda sayi, nesne veya iliski celiskisi bulunmamali
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - denge
+  - gorsel model
+  - gunluk yasam problemi
+  - somut temsil
+  beceriler:
+  - toplama_islemi_yapabilme
+  - gorselde_nesne_sayabilme
+  - problem_cozme_becerisi
+  - toplama_islemi
+  - gorsel_okuma
+  - problem_cozme
+  - analitik_dusunme
+  soru_islemleri:
+  - tek_adimli_toplama_problemini_gorselle_coz
+  - gorselden_bilgi_cikarma
+  - dogru_secenegi_bulma
+
+zorluk_seviyesi: kolay
+
+varyant:
+  - ad: Kisa Toplama Problemi
+    aciklama: Tek adimli gunluk yasam durumunda iki miktarin birlestirilmesiyle elde edilen toplam secilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Parca Butun Modeli
+    aciklama: Iki parcanin bir butunu olusturdugu sade bir kurgu uzerinden dogru toplam bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Nesneleri Birlestirip Sonucu Bulma
+    aciklama: Farkli yerlerden gelen nesnelerin ayni yerde toplanmasi durumunda son miktar coktan secmeli olarak sorulur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

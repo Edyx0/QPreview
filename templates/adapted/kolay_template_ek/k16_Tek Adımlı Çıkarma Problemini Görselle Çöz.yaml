@@ -1,0 +1,211 @@
+# K16 - 2. Sinif
+
+meta:
+  id: k16
+  ad: K16
+  sinif_seviyesi: 2
+  aciklama: Öğrencilerin tek adımlı çıkarma problemlerini görsel veri kullanarak çözme becerisini ölçer.
+  kaynak: k16_Tek Adımlı Çıkarma Problemini Görselle Çöz.yaml
+  frequency: Medium
+context:
+  type: k16
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryonun belirli bir bağlam içermesi
+    - Çıkarma işlemiyle ilgili açık bir durum tanımlaması
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Görsel verinin açık ve anlaşılır olması
+    - Metindeki senaryonun günlük yaşamdan seçilmesi
+    - Çocukların ilgisini çekecek konular
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+    - Basit ve anlaşılır dil kullanımı
+    - Günlük konuşma diline uygun
+  questions:
+  - slot: 1
+    type: k16
+    soru_kokleri:
+    - Geriye kaç nesne kaldı?
+    - Eksilme sonrası kaç tane kaldı?
+    - Geriye kaç kaldı?
+    - Kalan nesne sayısı nedir?
+    - Geriye kaç çiçek kaldı?
+    beceri:
+      katman: MAT.2.2.1
+      bilesenler:
+      - cikarma_islemini_anlama
+      - gorsel_veri_okuma
+      - gunluk_yasam_problemlerini_cozme
+      - cikarma_islemini_uygulama
+      - gorsel_okuma
+      - problemi_cozme
+      surec_bileseni: problem_cozme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. Gorsel ve verilen bilgilere gore dogru secenegin bulunmasini ister.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: K16 sorusunda istenen durumu dogru karsilayan secenek
+  kurallar:
+  - Başlangıç miktarından çıkarılanı çıkartma
+  - Görsel doğrulama ile kontrol
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Başlangıç veya çıkarılan sayıyı seçenek olarak verme
+  - Yanlış çıkarma işlemi sonucu oluşturma
+  - Başlangıç miktarı
+  - Başlangıç sayısı
+  yasaklar:
+  - Toplama sonucu
+  - Alakasız sayılar
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Renkli ve dikkat çekici
+    - Nesnelerin boyutları eşit
+    - Görselde kaç tane ürün oluşturulacağı direkt sorudan çekilsin. Sorudaki kadar ürün oluşturulsun, ne fazla ne az.
+    - Çok sayıda ürün varsa öbek veya yığın halinde gösterilsin.
+    - Çok sayıda aynı nesne gerektiğinde her nesneyi tek tek çizmek yerine öbek/sembolik grup gösterimi kullanılmalıdır.
+    - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+    - Başlangıç ve çıkarılan nesnelerin gösterilmesi
+    - Görselin net ve anlaşılır olması
+    - Gorsel ilkokul duzeyine uygun, sade ve anlasilir olmali
+    - Gorsel sade, renkli ve ilkokul duzeyine uygun bir ilustrasyon tarzinda olmali
+    yasaklar:
+    - Gorselin icinde veya ustunde cevabi ele veren islem, sonuc ya da ipucu yazilmamali
+    - Sayilmasi gereken ana ogeler dekoratif kalabalik icinde kaybolmamali
+    - Fotogercekci, karmasik veya yetiskinlere hitap eden bir gorsel dil kullanilmamali
+    - Gorsel ile metin arasinda sayi, nesne veya iliski celiskisi bulunmamali
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - cikarma
+  - gorsel model
+  - gunluk yasam problemi
+  beceriler:
+  - cikarma_islemini_uygulama
+  - gorsel_okuma
+  - problemi_cozme
+  - cikarma_islemini_anlama
+  - gorsel_veri_okuma
+  - gunluk_yasam_problemlerini_cozme
+  soru_islemleri:
+  - k16
+  - gorselden_bilgi_cikarma
+  - dogru_secenegi_bulma
+
+zorluk_seviyesi: kolay
+
+varyant:
+  - ad: Azalan Miktari Hesaplama
+    aciklama: Tek adimli bir durumda baslangic miktarindan eksilen parca cikarilarak kalan sayi secilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Kalani Bulma Kurgusu
+    aciklama: Nesnelerin bir kisminin alinmasi ya da ayrilmasi sonrasinda geride kalan miktar sorulur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Gunluk Durumdan Cikarma
+    aciklama: Basit bir gunluk olay icinde azalma durumu kurulur ve dogru sonuc metin seceneklerinden bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

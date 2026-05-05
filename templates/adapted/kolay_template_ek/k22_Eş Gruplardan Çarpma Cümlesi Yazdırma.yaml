@@ -1,0 +1,205 @@
+# Eş Gruplardan Çarpma Cümlesi Yazdırma - 2. Sinif
+
+meta:
+  id: es_gruplardan_carpma_cumlesi_yazdirma
+  ad: Eş Gruplardan Çarpma Cümlesi Yazdırma
+  sinif_seviyesi: 2
+  aciklama: Öğrenciler, görseldeki eş grupları inceleyerek doğru çarpma cümlesini oluştururlar.
+  kaynak: k22_Eş Gruplardan Çarpma Cümlesi Yazdırma.yaml
+  frequency: Medium
+context:
+  type: es_gruplardan_carpma_cumlesi_yazdirma
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Görseldeki gruplar hakkında açıklama yapılmalıdır.
+    - Grup sayısı ve nesne sayısı belirtilmelidir.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Öğrenciler doğru grup ve nesne sayılarını belirlemelidir.
+    - Çarpma cümlesi net ve doğru olmalıdır.
+    - Görselde yer alan nesnelerle ilgili olmalıdır.
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+    - Basit ve anlaşılır dil kullanılmalıdır.
+  questions:
+  - slot: 1
+    type: es_gruplardan_carpma_cumlesi_yazdirma
+    soru_kokleri:
+    - Görseldeki elma gruplarına göre doğru çarpma cümlesi nedir?
+    - Doğru çarpma cümlesi nedir?
+    beceri:
+      katman: MAT.2.2.3
+      bilesenler:
+      - carpma_islemi_anlama
+      - gorsel_okuma
+      - matematiksel_dil_kullanma
+      - carpma_islemi_olusturma
+      - matematiksel_dusunme
+      surec_bileseni: bilgiyi_degerlendirme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. Gorsel ve verilen bilgilere gore dogru secenegin bulunmasini ister.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: Eş Gruplardan Çarpma Cümlesi Yazdırma sorusunda istenen durumu dogru karsilayan secenek
+  kurallar:
+  - Grup sayısı ve nesne sayısı doğru okunmalıdır.
+  - Çarpma işlemi doğru yazılmalıdır.
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Yanlış grup sayısı
+  - Yanlış nesne sayısı
+  - Ters sıralama
+  - 4 x 3 = 12
+  yasaklar:
+  - 4 x 5 = 20
+  - 2 x 5 = 10
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Görsel net ve anlaşılır olmalıdır.
+    - Nesneler ve gruplar kolayca ayırt edilmelidir.
+    - Görselde kaç tane ürün oluşturulacağı direkt sorudan çekilsin. Sorudaki kadar ürün oluşturulsun, ne fazla ne az.
+    - Çok sayıda ürün varsa öbek veya yığın halinde gösterilsin.
+    - Çok sayıda aynı nesne gerektiğinde her nesneyi tek tek çizmek yerine öbek/sembolik grup gösterimi kullanılmalıdır.
+    - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+    - Grupların eşit ve düzenli gösterilmesi
+    - Her gruptaki nesne sayısının net görülmesi
+    - Gorsel ilkokul duzeyine uygun, sade ve anlasilir olmali
+    - Gorsel sade, renkli ve ilkokul duzeyine uygun bir ilustrasyon tarzinda olmali
+    yasaklar:
+    - Görselde olmayan bilgiler
+    - Gorselin icinde veya ustunde cevabi ele veren islem, sonuc ya da ipucu yazilmamali
+    - Sayilmasi gereken ana ogeler dekoratif kalabalik icinde kaybolmamali
+    - Fotogercekci, karmasik veya yetiskinlere hitap eden bir gorsel dil kullanilmamali
+    - Gorsel ile metin arasinda sayi, nesne veya iliski celiskisi bulunmamali
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - carpma
+  - gorsel model
+  beceriler:
+  - carpma_islemi_olusturma
+  - matematiksel_dusunme
+  - carpma_islemi_anlama
+  - gorsel_okuma
+  - matematiksel_dil_kullanma
+  soru_islemleri:
+  - es_gruplardan_carpma_cumlesi_yazdirma
+  - gorselden_bilgi_cikarma
+  - dogru_secenegi_bulma
+
+zorluk_seviyesi: kolay
+
+varyant:
+  - ad: Dogru Carpma Cumlesini Secme
+    aciklama: Es gruplu bir duzen verilir ve bunu en iyi anlatan carpma cumlesi metin seceneklerinden secilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Sonuca Uygun Islem Ifadesi
+    aciklama: Toplam sonuca uyan carpma cumlesi es gruplar mantigi korunarak secenekler arasina yerlestirilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Grup Sayisi ve Nesne Sayisini Esleme
+    aciklama: Gruplarin sayisi ile her gruptaki nesne miktarini dogru sirayla kullanan carpma ifadesi bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

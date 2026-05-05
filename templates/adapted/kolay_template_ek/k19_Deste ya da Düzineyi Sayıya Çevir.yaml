@@ -1,0 +1,215 @@
+# Deste ya da Düzineyi Sayıya Çevir - 2. Sinif
+
+meta:
+  id: deste_ya_da_duzineyi_sayiya_cevir
+  ad: Deste ya da Düzineyi Sayıya Çevir
+  sinif_seviyesi: 2
+  aciklama: Öğrencilerin deste veya düzineyi temsil eden nesne gruplarını görsel olarak tanıyıp, toplamda kaç nesne olduğunu sayıya çevirmeleri beklenir.
+  kaynak: k19_Deste ya da Düzineyi Sayıya Çevir.yaml
+  frequency: Medium
+context:
+  type: deste_ya_da_duzineyi_sayiya_cevir
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryo günlük yaşamdan alınmalı.
+    - Nesne grupları hakkında bilgi verilmeli.
+    - Deste ya da düzine kavramı vurgulanmalı.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Görseldeki nesneler açıkça seçilmeli.
+    - Deste veya düzine kavramı net bir şekilde belirtilmeli.
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+    - Açık ve anlaşılır bir dil kullanılmalı.
+    - Kısa ve öz cümleler tercih edilmeli.
+  questions:
+  - slot: 1
+    type: deste_ya_da_duzineyi_sayiya_cevir
+    soru_kokleri:
+    - Bu görselde toplam kaç nesne vardır?
+    - Görseldeki nesnelerle hangi sayı doğru eşleşir?
+    - Bu görselde toplam kaç oyuncak araba vardır?
+    beceri:
+      katman: MAT.2.2.3
+      bilesenler:
+      - gorsel_algilama
+      - sayilarla_iliskilendirme
+      - temel_carpma_kavrami
+      - kavram_anlama
+      - gorsel_okuma
+      - sayisal_iliskilendirme
+      surec_bileseni: bilgiyi_degerlendirme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. Gorsel ve verilen bilgilere gore dogru secenegin bulunmasini ister.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: Deste ya da Düzineyi Sayıya Çevir sorusunda istenen durumu dogru karsilayan secenek
+  kurallar:
+  - Deste veya düzineyi doğru sayıya çevir.
+  - Her grubu doğru bir şekilde topla.
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Yanlış sayıda nesne gösterme.
+  - Yanlış çarpanlar kullanma.
+  - Yanlış grup sayısı
+  yasaklar:
+  - Nesne sayısını yanlış gösteren görseller
+  - Yanıltıcı metinler
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Görseller net ve anlaşılır olmalı.
+    - Nesne grupları belirgin şekilde ayrılmalı.
+    - Görselde kaç tane ürün oluşturulacağı direkt sorudan çekilsin. Sorudaki kadar ürün oluşturulsun, ne fazla ne az.
+    - Çok sayıda ürün varsa öbek veya yığın halinde gösterilsin.
+    - Çok sayıda aynı nesne gerektiğinde her nesneyi tek tek çizmek yerine öbek/sembolik grup gösterimi kullanılmalıdır.
+    - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+    - Nesne grupları belirgin olmalı.
+    - Görselde deste veya düzineye işaret eden bir unsur olmalı.
+    - Gorsel ilkokul duzeyine uygun, sade ve anlasilir olmali
+    - Gorsel sade, renkli ve ilkokul duzeyine uygun bir ilustrasyon tarzinda olmali
+    yasaklar:
+    - Gorselin icinde veya ustunde cevabi ele veren islem, sonuc ya da ipucu yazilmamali
+    - Sayilmasi gereken ana ogeler dekoratif kalabalik icinde kaybolmamali
+    - Fotogercekci, karmasik veya yetiskinlere hitap eden bir gorsel dil kullanilmamali
+    - Gorsel ile metin arasinda sayi, nesne veya iliski celiskisi bulunmamali
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - carpma
+  - gorsel model
+  - somut temsil
+  beceriler:
+  - gorsel_okuma
+  - sayisal_iliskilendirme
+  - sayi_tanima
+  - gorsel_algilama
+  - sayilarla_iliskilendirme
+  - temel_carpma_kavrami
+  - kavram_anlama
+  soru_islemleri:
+  - deste_ya_da_duzineyi_sayiya_cevir
+  - gorselden_bilgi_cikarma
+  - dogru_secenegi_bulma
+
+zorluk_seviyesi: kolay
+
+varyant:
+  - ad: Desteyi Sayiya Cevirme
+    aciklama: Bir ya da birden fazla destenin kac nesne ettigi yalnizca metin secenekleri arasindan bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Duzineyi Sayiya Cevirme
+    aciklama: Duzine kavrami farkli nesnelerle yeniden kurulur ve sayisal karsiligi secilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Karisik Deste Duzine Toplami
+    aciklama: Deste ve duzinenin ayni soruda kullanildigi bir durumda toplam sayi seceneklerden belirlenir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Sayidan Birime Donme
+    aciklama: Verilen sayinin deste ya da duzine olarak nasil ifade edilecegini sorgulayan ters yonlu bir varyant kullanilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

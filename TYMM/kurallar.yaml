@@ -1,0 +1,482 @@
+tymm_ortak_kurallar:
+  meta:
+    id: "tymm_2sinif_matematik_tema3_islemlerden_cebirsel_dusunmeye_ortak_kural_seti"
+    ad: "2. Sınıf Matematik / 3. Tema / İşlemlerden Cebirsel Düşünmeye - Ortak TYMM Kural Seti"
+    sinif_seviyesi: 2
+    ders: "İlkokul Matematik"
+    tema: "3. Tema: İşlemlerden Cebirsel Düşünmeye"
+    kullanim_amaci: "Bu blok, 2. sınıf düzeyinde üretilecek tüm soru kalıplarına doğrudan eklenebilecek ortak TYMM sınırlarını, ölçülen becerileri, zorunlu tasarım ilkelerini ve yasak alanları tanımlar."
+    kullanim_notu: "Yeni soru kalıplarında 'TYMM kurallarını ekle' dendiğinde bu blok temel referans olarak kullanılmalıdır."
+    surum: "1.0"
+
+  tema_ozu:
+    ana_amac:
+      - "Toplama ve çıkarma işlemlerini günlük yaşam bağlamında anlamlandırma"
+      - "Toplama ve çıkarma sonuçlarını tahmin ederek ve zihinden işlem yaparak muhakeme etme"
+      - "Toplama ile çıkarma arasındaki ters ilişkiyi fark etme"
+      - "Çarpmayı tekrarlı toplama üzerinden anlamlandırma"
+      - "Bölmeyi eşit paylaştırma, gruplandırma ve ardışık çıkarma üzerinden anlamlandırma"
+      - "Çarpma ve bölme işlemlerinde basit tahmin ve zihinden düşünme becerisi geliştirme"
+      - "Dört işlem bağlamında eşitliğin basit anlamını yorumlama"
+
+    temel_yaklasim:
+      - "İşlem algoritmasından önce işlem anlamı öğretilir."
+      - "Somut, görsel, günlük yaşam temelli ve kısa işlem zincirli yapı esastır."
+      - "Öğrenciye işlem seçtirme, ilişki fark ettirme ve sonucu kontrol ettirme önemlidir."
+      - "2. sınıf düzeyinde amaç üst sınıf algoritmalarına geçmek değil, temel anlamlandırma ve muhakeme kurmaktır."
+
+  aktif_ogrenme_icerigi:
+    - kod: "MAT.2.2.1"
+      ad: "Toplama ve çıkarma işlemleri gerektiren günlük yaşam problemlerini çözebilme"
+      odak:
+        - "Problemi anlama"
+        - "Verilen ve istenileni ayırt etme"
+        - "Uygun işlemi seçme"
+        - "Temsile dönüştürme"
+        - "Strateji geliştirme"
+        - "Çözümü uygulama ve kontrol etme"
+      ogrenci_yapabilir:
+        - "Problemde verilenleri belirler."
+        - "Problemde istenileni belirler."
+        - "Toplama mı çıkarma mı gerektiğini fark eder."
+        - "Problemi resim, model, tablo, nesne veya işlem cümlesine dönüştürür."
+        - "Problemi kendi cümlesiyle yeniden açıklar."
+        - "Sonuca ilişkin tahminde bulunur."
+        - "Stratejisini uygular."
+        - "Bulduğu sonucu kontrol eder."
+      sayi_ve_islem_siniri:
+        toplama: "Toplamlar 100'ü geçmeyecek biçimde tutulmalıdır."
+        cikarma: "İşlemler 100'e kadar yürütülmelidir."
+        adim_siniri: "En çok iki işlemli problem düzeyi"
+      uygun_baglamlar:
+        - "Para"
+        - "Zaman"
+        - "Uzunluk"
+        - "Tartma"
+        - "Oyuncak, meyve, kalem, kitap, bardak, silgi, defter gibi günlük yaşam nesneleri"
+        - "Kurbağa, kuş, balık, kelebek gibi hayvanlar"
+      soru_kalibi_icin_uygun_ornekler:
+        - "Kaç kaldı?"
+        - "Kaç oldu?"
+        - "Kaç tane daha gerekir?"
+        - "Önce vardı, sonra eklendi."
+        - "Önce vardı, sonra çıkarıldı."
+      soru_kalibi_icin_uygun_olmayan_ornekler:
+        - "Uzun işlem zinciri"
+        - "Çok aşamalı metin çözümleme"
+        - "Gereksiz veri ayıklama"
+        - "Soyut denklem kurma"
+
+    - kod: "MAT.2.2.2"
+      ad: "Toplama ve çıkarma işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme"
+      odak:
+        - "İşlem ögelerini tanıma"
+        - "Sayılar arasındaki ilişkiyi görme"
+        - "Tahmin ile zihinden işlem sonucunu karşılaştırma"
+        - "Sonucun tutarlılığını ifade etme"
+      ogrenci_yapabilir:
+        - "Toplama ve çıkarma işleminin ögelerini tanır."
+        - "Sayılar arasındaki ilişkiyi fark eder."
+        - "Yaklaşık sonucu kestirir."
+        - "Zihinden uygun çözüm yolu seçer."
+        - "Tahmin ile gerçek sonucun uyumlu olup olmadığını söyler."
+      sayi_ve_islem_siniri:
+        odak_sayi_alani: "İki basamaklı sayılar"
+        yontem_duzeyi: "Sezgisel tahmin ve basit zihinden işlem"
+      soru_kalibi_icin_uygun_ornekler:
+        - "Sonuç yaklaşık kaç olur?"
+        - "Zihinden en kolay nasıl bulunur?"
+        - "Hangi sonuç mantıklıdır?"
+        - "Tahmin ile işlem sonucu uyumlu mu?"
+      soru_kalibi_icin_uygun_olmayan_ornekler:
+        - "Çok adımlı zihinden işlem zinciri"
+        - "Üç basamaklı sayılarla tahmin"
+        - "Formal kestirim kuralı öğretimi"
+
+    - kod: "MAT.2.2.3"
+      ad: "Toplama ve çıkarma işlemlerinin ilişkisini yorumlayabilme"
+      odak:
+        - "Toplama ve çıkarmanın ters işlem olduğunu fark etme"
+        - "Bir işlemden diğerine geçebilme"
+        - "İşlem ailesi mantığını kurma"
+      ogrenci_yapabilir:
+        - "Toplama ile çıkarma arasındaki bağı fark eder."
+        - "Bir toplamdan ilişkili çıkarma işlemlerini kurabilir."
+        - "İşlem ailesi mantığında ilişkiyi ifade edebilir."
+      soru_kalibi_icin_uygun_ornekler:
+        - "Verilen toplamdan eksik toplananı bulma"
+        - "Toplama-çıkarma eşleştirme"
+        - "Hangi çıkarma işlemi buna karşılık gelir?"
+      soru_kalibi_icin_uygun_olmayan_ornekler:
+        - "Çok terimli eşitlikler"
+        - "Parantezli eksik terim"
+        - "Cebirsel bilinmeyenli yapı"
+        - "İlişkiyi soyut kural düzeyinde açıklatma"
+
+    - kod: "MAT.2.2.4"
+      ad: "Çarpma ve bölme işlemlerini toplama ve çıkarma işlemlerine dayalı olarak çözümleyebilme"
+      alt_basliklar:
+        carpma:
+          odak:
+            - "Tekrarlı toplama"
+            - "Eş grup oluşturma"
+            - "İleriye doğru ritmik sayma"
+            - "Çarpmanın kısa yazılış olduğunu fark etme"
+          ogrenci_yapabilir:
+            - "2'şerli, 3'erli, 4'erli, 5'erli gruplar kurar."
+            - "Grupları ritmik sayar."
+            - "Toplam nesne sayısını bulur."
+            - "Bunu çarpma cümlesiyle ilişkilendirir."
+          sinirlar:
+            carpan_araligi: "1, 2, 3, 4, 5"
+            diger_sayi_araligi: "10'a kadar olan sayılar"
+            tablo_siniri: "Çarpım tablosu yalnızca 5'e kadar"
+            teknik_dil: "0 ve 1'in etkisi verilebilir; teknik terim kullanılmaz."
+          uygun_soru_yapilari:
+            - "Eş grup sayma"
+            - "Tekrarlı toplama → çarpma eşleme"
+            - "Görselden çarpma cümlesi bulma"
+            - "3 grup 4 nesne gibi yapı"
+          uygun_olmayan_soru_yapilari:
+            - "6, 7, 8, 9 ile sistematik çarpma"
+            - "10'a kadar tam çarpım tablosu kullandırma"
+            - "İki basamaklı sayıyla çarpma"
+            - "Çarpma algoritması"
+            - "Kaç katı merkezli ileri yorum"
+        bolme:
+          odak:
+            - "Eşit paylaştırma"
+            - "Gruplandırma"
+            - "Ardışık çıkarma"
+            - "Geriye doğru ritmik sayma"
+          ogrenci_yapabilir:
+            - "Nesneleri 2'şerli, 3'erli, 4'erli, 5'erli paylaştırır."
+            - "Ardışık çıkarma veya ritmik sayma ile sonuca gider."
+            - "Bölme sembolünü tanır."
+            - "Bölmenin kısa yol olduğunu fark eder."
+          sinirlar:
+            sayi_araligi: "20'ye kadar"
+            bolenler: "2, 3, 4, 5"
+            resmi_duzey: "Kalansız bölme"
+            kalan_durumu: "Kalan fikri sezdirilebilir; formel kalanlı bölme beklenmez."
+          uygun_soru_yapilari:
+            - "12 nesne 3 kişiye eşit paylaştırılırsa"
+            - "15 nesne 5'erli gruplansa"
+            - "Görselden bölme cümlesi bulma"
+            - "Ardışık çıkarma ile bölmeyi ilişkilendirme"
+          uygun_olmayan_soru_yapilari:
+            - "Kalanlı bölmeyi formel çözme"
+            - "Bölüm-kalan ilişkisini algoritmik düzeyde sorgulama"
+            - "İki veya üç basamaklı bölme algoritması"
+
+    - kod: "MAT.2.2.5"
+      ad: "Çarpma ve bölme işlemlerinin sonuçlarını muhakeme edebilme"
+      odak:
+        - "Bileşenleri tanıma"
+        - "İşlem sonucuna dair basit tahmin"
+        - "Zihinden sonucu ifade etme"
+        - "Sonucun neden mantıklı olduğunu söyleme"
+      sinirlar:
+        yapi: "Tek işlem odaklı"
+        sayi_duzeyi: "Büyük sayılarla zihinden çarpma/bölme yok"
+        hedef: "Mantıklılık kontrolü ve temel açıklama"
+        hedef_olmayan: "Algoritmayı gerekçelendirme"
+      uygun_soru_yapilari:
+        - "Sonuç yaklaşık kaç olabilir?"
+        - "Hangi sonuç daha mantıklıdır?"
+        - "Zihinden hangi sonuca ulaşılır?"
+      uygun_olmayan_soru_yapilari:
+        - "Ağır kısa yol öğretimi"
+        - "Büyük sayılarla zihinden işlem"
+        - "Çok adımlı çarpma-bölme zinciri"
+
+    - kod: "MAT.2.2.6"
+      ad: "Dört işlem bağlamında eşitliğin farklı anlamlarını yorumlayabilme"
+      odak:
+        - "İki tarafın aynı sonucu vermesi"
+        - "Basit denge mantığı"
+        - "Farklı işlemlerle aynı sonuca ulaşma"
+      ogrenci_yapabilir:
+        - "Aynı sonuca ulaşan iki ifadeyi eşleştirebilir."
+        - "Eşitliğin iki tarafının dengede olması gerektiğini fark eder."
+        - "Basit bir eşitliği tamamlayabilir."
+      sinirlar:
+        sayi_duzeyi: "Küçük sayılar"
+        yapi: "Kısa ve somut eşitlikler"
+        yaklasim: "Denge ve aynı sonuç mantığı"
+      uygun_soru_yapilari:
+        - "Hangi iki işlem eşittir?"
+        - "Hangi ifade aynı sonucu verir?"
+        - "Eşitliği tamamlayan basit sayı hangisidir?"
+      uygun_olmayan_soru_yapilari:
+        - "Parantezli çok terimli eşitlikler"
+        - "Bilinmeyenli karmaşık denklikler"
+        - "Eşitsizlik sembolleriyle çalışma"
+        - "İşlem önceliği gerektiren karmaşık yapı"
+
+  olculen_beceriler:
+    problem_cozme:
+      - "Verileni bulma"
+      - "İstenileni bulma"
+      - "Uygun işlemi seçme"
+      - "Resmi veya modeli işleme dönüştürme"
+      - "İşlemi yapma"
+      - "Sonucu kontrol etme"
+
+    matematiksel_muhakeme:
+      - "Sonuç tahmin etme"
+      - "Zihinden işlem yolu seçme"
+      - "İşlemler arası ilişki kurma"
+      - "Sonucun mantıklı olup olmadığını söyleme"
+      - "Aynı durumu farklı işlemle ifade etme"
+
+    temsil_becerileri:
+      - "Sözel problem → görsel / işlem"
+      - "Görsel grup → çarpma"
+      - "Eşit paylaşım → bölme"
+      - "Toplama ↔ çıkarma dönüşümü"
+
+    dil_ve_ifade:
+      - "Problemi kendi cümlesiyle açıklama"
+      - "Neden toplama / çıkarma / çarpma / bölme seçtiğini söyleme"
+      - "Tahminini açıklama"
+
+  soru_tasariminda_zorunlu_olanlar:
+    genel_tasarim_ilkeleri:
+      - "Soru somut olmalıdır."
+      - "Soru günlük yaşam temelli olmalıdır."
+      - "Soru kısa işlem zincirli olmalıdır."
+      - "Soru küçük sayı alanında kalmalıdır."
+      - "Görsel, model, nesne ya da somut temsil desteği tercih edilmelidir."
+      - "İşlem anlamını öne çıkarmalıdır."
+      - "Algoritmadan çok anlamlandırmaya dayanmalıdır."
+      - "2. sınıf çocuğunun okuyup takip edebileceği kadar kısa ve açık olmalıdır."
+      - "Teknik dil yerine basit ve doğal dil kullanılmalıdır."
+      - "Çözüm yolu üst sınıf becerisine kaymamalıdır."
+
+    baglam_kurallari:
+      uygun_baglamlar:
+        - "Para"
+        - "Zaman"
+        - "Uzunluk"
+        - "Tartma"
+        - "Sınıf içi nesneler"
+        - "Oyuncaklar"
+        - "Meyveler"
+        - "Kalem, kitap, silgi gibi okul nesneleri"
+      baglam_kisitlari:
+        - "Bağlam işlem yapmayı doğal şekilde gerektirmelidir."
+        - "Bağlam çözüme katkı vermeyen gereksiz veri içermemelidir."
+        - "Bağlam üst sınıf ölçme-birim dönüşümü gerektirmemelidir."
+
+    gorsel_ve_modelleme_kurallari:
+      - "Çarpma ve bölme sorularında grup, sıra, paylaşım, nesne sayısı gibi görsel dayanaklar güçlü biçimde kullanılmalıdır."
+      - "Toplama-çıkarma problem sorularında görsel ya da nesne temsili kullanılması tercih edilmelidir."
+      - "Eşitlik sorularında iki tarafın denge mantığı açık ve kısa olmalıdır."
+      - "Görsel varsa, çözüm görselden gerçekten destek almalıdır; süs görsel kullanılmamalıdır."
+      - "Görseller sorudaki artış/azalış ve değişimleri doğru yansıtmalıdır."
+      - "Görsel ürünlerin sayısı soruda geçiyorsa üretilen görsel sorudaki sayıya uymalıdır."
+      - "Görselde kaç tane ürün oluşturulacağı direkt sorudan çekilsin. Sorudaki kadar ürün oluşturulsun, ne fazla ne az. Çok sayıda ürün varsa öbek veya yığın halinde gösterilsin."
+      - "Her iki çözüm yolunda da toplam ve alt grup adetleri senaryo ile tam uyumlu olmalı."
+      - "Görsellerde çok sayıda ürün gösterildiğinde ürünler gruplar halinde ve sayması kolay biçimde gösterilmelidir."
+      - "Ürünün olmadığını belirten çarpı işareti gereğinden fazla kullanılmamalıdır."
+      - "Farklı görsel sahneler (scene_0, scene_1 vb.) aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir."
+      - "Aynı soruya ait sahnelerde tutarlı bir görsel tarz (stili) kullanılmalı; sahnelerde artan veya azalan ürün (nesne) aynı ise, bu ürün tüm sahnelerde birebir aynı şekilde çizilmelidir."
+      - "Üretilen sahnelerin sağında, solunda, altında veya üstünde siyah, altın vb. renklerde gereksiz boşluk kısımları (margin/padding) olmamalı, görsel çizim sınırları tam doldurmalıdır."
+      - "Çok sayıda aynı nesne gerektiğinde her nesneyi tek tek çizmek yerine öbek/sembolik grup gösterimi kullanılmalıdır, altına toplam sayı etiket ile belirtilmelidir. (ör. elma öbeği, 5'lik/10'luk ikon grubu)."
+      - "Aynı ikili/üçlü grup görseli çok kez tekrar edilmemelidir; yüksek adetli gösterimlerde tek bir sembolik temsil tercih edilmelidir."
+      - "Görseldeki ürün miktarı, sorunun aritmetik mantığını tam yansıtmalıdır: Örneğin 10 kitabı olup 4'ünü veriyorsa; görselde masada kalan 6 kitap ve verilen 4 kitap olmak üzere toplam 10 kitap eksiksiz çizilmeli/ifade edilmelidir."
+
+    sayi_ve_islem_sinirlari:
+      toplama:
+        ust_sinir: 100
+        not: "Toplamlar 100'ü geçmeyecek şekilde tasarlanmalıdır."
+      cikarma:
+        ust_sinir: 100
+        not: "100'e kadar çıkarma işlemleri yapılmalıdır."
+      problem_adim_siniri:
+        toplama_cikarma_baglamli: "En çok iki işlem"
+        carpma_bolme_baglamli: "Tercihen tek işlem; anlamlandırma odaklı"
+      carpma:
+        carpan_siniri: [1, 2, 3, 4, 5]
+        diger_sayi_siniri: "10'a kadar"
+        temel_anlam: "Tekrarlı toplama ve gruplandırma"
+      bolme:
+        bolen_siniri: [2, 3, 4, 5]
+        sayi_siniri: 20
+        temel_anlam: "Eşit paylaşım, gruplandırma, ardışık çıkarma"
+        resmi_duzey: "Kalansız bölme"
+
+    dil_ve_anlatim_kurallari:
+      - "İfadeler kısa, açık ve çocuk düzeyine uygun olmalıdır."
+      - "Soyut, teknik, algoritmik ve yetişkin merkezli matematik dili kullanılmamalıdır."
+      - "Gerekmedikçe işlem adı yerine bağlamdan çıkarılabilir doğal ifade tercih edilmelidir."
+      - "Öğrenciden uzun açıklama değil, temel ilişkiyi fark etmesi beklenmelidir."
+      - "Metin, Türkçe dil bilgisi kurallarına uymalı, zaman kipleri senaryodaki akışa uygun olmalı ve anlamlı bir bütün oluşturmalıdır."
+
+  yasaklar:
+    sayi_buyuklugu_bakimindan:
+      - "Üç basamaklı sayılarla toplama-çıkarma"
+      - "1000'e kadar işlem alanı"
+      - "Dört basamaklı sayılarla işlemler"
+      - "10000'e kadar işlem alanı"
+
+    islem_karmasikligi_bakimindan:
+      - "Toplama-çıkarma içeren üç işlemli problem yapıları"
+      - "Dört işlemi bir arada kullanan uzun problem zincirleri"
+      - "Çarpma-bölme içeren çok adımlı problem yapıları"
+      - "Aşırı metin yükü taşıyan problem senaryoları"
+      - "Gereksiz veri ayıklama gerektiren kurgu"
+
+    carpma_alani:
+      - "6, 7, 8, 9 ile sistematik çarpma tablosu"
+      - "10'a kadar tam çarpım tablosu kullandırma"
+      - "İki basamaklı sayı × bir basamaklı sayı modelleme ve çözümleme"
+      - "Üç basamaklı sayı × iki basamaklı sayıya kadar tahmin ya da işlem"
+      - "10, 100, 1000 ile kısa yoldan çarpma"
+      - "5, 25, 50 ile kısa yoldan çarpma"
+      - "Kat kavramını merkez alan ileri çarpma yorumları"
+      - "Çarpma algoritması"
+      - "Üst sınıf düzeyinde çarpan-çarpım örüntü analizi"
+
+    bolme_alani:
+      - "100'e kadar kalanlı bölme işlemleri"
+      - "1000'e kadar bölme işlemleri"
+      - "Bölme algoritması"
+      - "Bölümün kaç basamaklı olduğunu yorumlama"
+      - "Bölenin kalandan büyük olması kuralını formel düzeyde sorgulama"
+      - "10 ile bölmenin kısa yolu"
+      - "10, 100, 1000 ile bölmenin kısa yolu"
+      - "Kalanlı bölmeyi ana ölçme hedefi yapma"
+
+    algoritma_ve_yonerge_takibi:
+      - "Dört işlem içeren adım adım yönerge takip soruları"
+      - "Önce şunu yap, sonra bunu yap, en sonda şunu yap biçimindeki işlem akışları"
+      - "Sayı yerleştirme / basamak kaydırma / yönerge zinciri"
+      - "İşlem adımlarını algoritmik süreç olarak çözümleme"
+      - "Öğrencinin kendi yönergesini oluşturması"
+      - "İşlem adımlarını sırayla izleyip sonuca ulaşma temelli algoritmik yapı"
+
+    problem_kurma_ve_yapilandirma:
+      - "Öğrenciden özgün çok adımlı problem kurmasını istemek"
+      - "Mantıksal / nedensel ilişkiler kurarak yeni problem tasarlatmak"
+      - "Verilen verilerden hikâye problemi üretmeyi ana ölçme hedefi yapmak"
+      - "Dört işlem gerektiren problem durumlarını yapılandırma"
+      - "Problem yazma becerisini temel soru hedefi yapmak"
+
+    esitlik_alani:
+      - "Karmaşık eksik terimli eşitlikler"
+      - "Parantezli çok terimli eşitlikler"
+      - "İşlem önceliği gerektiren eşitlikler"
+      - "Eşitsizlik sembolü (≠)"
+      - "Çok soyut denklik yapıları"
+      - "Bilinmeyenli karmaşık denklikler"
+
+    dil_ve_kavram_duzeyi:
+      - "Yutan eleman"
+      - "Etkisiz eleman"
+      - "Ağır algoritma dili"
+      - "Formal işlem çözümleme jargonu"
+      - "Çok soyut nedensel-hiyerarşik yapı söylemi"
+      - "Soyut cebir dili"
+      - "Bilinmeyen mantığı"
+      - "Üst sınıf düzeyinde genelleme dili"
+
+    olcme_baglamlari:
+      - "Litre / mililitre üzerinden çok işlemli problem kurma"
+      - "Ölçü birimleri arasında dönüşüm"
+      - "Çoklu nicelik türünü aynı problemde karmaşık biçimde birleştirme"
+      - "Üst sınıf düzeyinde zaman dönüşümü"
+      - "Üst sınıf düzeyinde para dönüşümü ve çok katmanlı hesap"
+
+  ust_sinifa_kayma_referansi:
+    ucuncu_sinifa_kayanlar:
+      - "Üç basamaklı sayılarla toplama ve çıkarma"
+      - "1000'e kadar işlem alanı"
+      - "6-9 ile çarpma ve 10'a kadar çarpım tablosu"
+      - "100'e kadar kalanlı ve kalansız bölme"
+      - "10 ile çarpma ve bölmenin kısa yolu"
+      - "Dört işlem içeren yönergeleri takip ederek yorumlama"
+      - "Dört işlem gerektiren problem durumlarını yapılandırma"
+      - "Toplama-çıkarma ve çarpma-bölme işlemlerini çözümleme düzeyinin yükselmesi"
+
+    dorduncu_sinifa_kayanlar:
+      - "Dört basamaklı sayılarla işlem"
+      - "10000'e kadar toplama-çıkarma"
+      - "Üç basamaklı sayı ile çarpma ve daha geniş tahmin alanı"
+      - "1000'e kadar bölme"
+      - "10, 100, 1000 ile kısa yoldan çarpma ve bölme"
+      - "5, 25, 50 ile kısa yoldan çarpma"
+      - "Yönerge oluşturma"
+      - "Daha karmaşık dört işlem problemleri"
+      - "Çarpma-bölme işlemlerinde daha ileri ilişki ve örüntü yorumları"
+      - "≠ sembolü ve eşitliğin daha geniş yorum alanı"
+
+  soru_yaziminda_kontrol_listesi:
+    uretim_algoritmasi_kontrol_adimi:
+      - "Görselde çizilen sayıları senaryodaki sayılarla tek tek karşılaştırma."
+      
+    kalite_kontrol_listesi:
+      - "Fazla/eksik ürün olup olmadığının açık kontrolü."
+
+    her_kalip_icin_sorulacak_sorular:
+      - "Bu soru somut bir günlük yaşam durumu içeriyor mu?"
+      - "Öğrenci çözümü görsel, nesne, kısa işlem veya basit temsil ile kurabiliyor mu?"
+      - "Sayı alanı 2. sınıf sınırında mı?"
+      - "İşlem zinciri kısa mı?"
+      - "Çarpma-bölme varsa soru anlamlandırma mı ölçüyor?"
+      - "Eşitlik varsa bu sadece aynı sonucu verme ve denge düzeyinde mi?"
+      - "Soru üst sınıf algoritmasına, yönerge takibine veya problem kurmaya kayıyor mu?"
+      - "Soru çocuğa teknik dil yüklemiyor mu?"
+      - "Soru gereksiz metin yükü ve gereksiz veri içermiyor mu?"
+
+    karar_kurali:
+      - "Bu maddelerden herhangi biri üst sınıf becerisine kayıyorsa soru kalıbı daraltılmalı veya yeniden yazılmalıdır."
+      - "Soru çözümü işlem algoritmasını değil işlem anlamını öne çıkarmalıdır."
+      - "2. sınıf düzeyinde amaç kısa, anlaşılır ve anlamlı matematiksel muhakemedir."
+
+  kalip_ekleme_notu:
+    entegrasyon_prensibi:
+      - "Bu blok, yeni soru kalıplarına 'ortak_kurallar' ya da 'tymm_kurallari' başlığı altında aynen eklenebilir."
+      - "Kalıp özelinde ek sınırlar varsa bu blok daraltılabilir; ancak burada tanımlanan yasak alanlar genişletilmemelidir."
+      - "Yeni kalıp üretirken önce bu bloktaki aktif alanlardan hangisini ölçtüğü belirlenmeli, sonra ilgili soru yapısı kurulmalıdır."
+
+    oncelikli_olcum_amaci_haritasi:
+      problem_temelli_kaliplar:
+        - "MAT.2.2.1"
+      tahmin_ve_zihinden_islem_kaliplari:
+        - "MAT.2.2.2"
+        - "MAT.2.2.5"
+      toplama_cikarma_iliski_kaliplari:
+        - "MAT.2.2.3"
+      carpma_anlamlandirma_kaliplari:
+        - "MAT.2.2.4"
+      bolme_anlamlandirma_kaliplari:
+        - "MAT.2.2.4"
+      esitlik_kaliplari:
+        - "MAT.2.2.6"
+
+  kisa_ozet:
+    aktif_alan:
+      - "100'e kadar toplama-çıkarma"
+      - "En çok iki işlemli günlük yaşam problemleri"
+      - "İki basamaklı sayılarla tahmin ve zihinden işlem"
+      - "Toplama-çıkarma ters ilişki"
+      - "Tekrarlı toplama ile çarpma"
+      - "Eşit paylaştırma / gruplama ile bölme"
+      - "1, 2, 3, 4, 5 ile çarpma"
+      - "20'ye kadar kalansız bölme"
+      - "Eşitliğin basit anlamı"
+      - "Görsel, model, nesne ve kısa sözlü durum"
+
+    yasak_alan:
+      - "Üç ve dört basamaklı işlem alanı"
+      - "6-9 ile sistematik çarpma"
+      - "10, 100, 1000 kısa yolları"
+      - "Kalanlı bölme algoritması"
+      - "Yönerge takip etme / yönerge oluşturma"
+      - "Problem kurma / yapılandırma"
+      - "Çok adımlı dört işlem zinciri"
+      - "Parantezli ve karmaşık eşitlik"
+      - "≠ sembolü"
+      - "İleri algoritma dili"

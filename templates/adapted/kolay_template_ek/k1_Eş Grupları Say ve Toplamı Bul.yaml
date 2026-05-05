@@ -1,0 +1,272 @@
+meta:
+  id: k01
+  ad: Eş Grupları Say ve Toplamı Bul
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrencilerden, görselde verilen eş gruplar hâlindeki nesnelerin toplam sayısını bulmaları beklenir. Bu kalıp, çarpmaya giriş ve grup mantığını anlama becerisini geliştirir.
+  ana_beceri:
+  - Grup oluşturma
+  - Ritmik sayma
+  - Toplam bulma
+  - Çarpma mantığını anlama
+  temel_yanilgi_riski:
+  - Grup sayısını yanlış sayma
+  - Her gruptaki nesne sayısını karıştırma
+  - Toplam sayıyı yanlış hesaplama
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 4-6 cümle
+    kurallar:
+    - Senaryo, doğal bir bağlamda nesnelerin bir araya geldiğini açıklar.
+    - Her gruptaki nesne sayısı metinde belirtilmez.
+    - Senaryo, öğrencinin grup ve toplam mantığını fark etmesine yardımcı olur.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde tüm gruplar eşit sayıda nesne içermelidir.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+    - Görseldeki ürünlerin sayısı cevapla uyumlu olmalı.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli, başka unsurlarla karışmamalı ve üst üste binmemelidir.
+    - Eşit sayıda ürün çizilmesi gereken durumlarda tüm gruplar gerçekten eşit sayıda ürün içermelidir.
+    - Metinde eylemi yapan varlık ile sayılan ana nesne birbirine bağlıysa görselde bu ilişki açıkça gösterilmelidir; yalnızca çocukları ya da yalnızca balonları çizmek yeterli değildir.
+    zorunlu_bilesenler:
+    - Gruplar
+    - Eşit sayıda nesneler
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli sayıda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Aşağıdaki şekilde görülen nesnelerin toplamı kaçtır?
+    - Görsele göre belirli sayıdaki nesnelerin toplamı kaçtır?
+    - Buna göre toplam kalem sayısı kaçtır?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 1
+      max: 5
+    her_adimda_kullanilan_sayi:
+    - 2
+    sonuc: 10
+  islem_siniri:
+    izinli_islemler:
+    - Toplam bulma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Grup oluşturma ve anlama
+- Ritmik sayma
+- Toplam bulma
+gorsel_tasarim_kurallari:
+  genel:
+  - Sayılması gereken unsurlar ayrı ayrı seçilebilecek netlikte olmalı; birbirini kapatmamalı ve üst üste binmemelidir.
+  - Eş grup veya eş dağılım gösteriliyorsa her grup aynı sayıda öğe içermeli; hiçbir grupta eksik ya da fazla öğe olmamalıdır.
+  - Görsellerde bir şeyin sayısı belirtilmeyecekse görsel netliği sağlanmalıdır.
+  - Çok sayıda ürün varsa sayısı belirtilerek öbek veya yığın halinde gösterilebilir.
+  - Görseldeki ürün miktarı, sorunun aritmetik mantığını tam yansıtmalıdır.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+  - Nesneler arasında karışıklık yaratacak benzerlikler olmamalıdır.
+  sahne_ornekleri:
+  - Bahçede gruplar hâlinde oyuncak toplar
+  - Sınıfta gruplar hâlinde kitaplar
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, nesnelerin eşit gruplar oluşturduğunu anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Parkta çocuklar gruplar hâlinde oyun oynuyorlar. Her grupta eşit sayıda oyuncak var.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'çarpma işlemiyle bulabiliriz', 'toplayalım', 'şimdi bölme yapalım' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+dogru_cevap_kurali:
+  mantik:
+  - Toplamın doğru hesaplanması
+  - Görseldeki eş grupların doğru sayılması
+  ornekler:
+  - gorsel_islem: 3 grup x 4 oyuncak = 12 oyuncak
+    dogru_cevap: '12'
+    aciklama: Her grupta 4 oyuncak var ve 3 grup bulunuyor. Toplamda 12 oyuncak var.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış gruplama veya eksik sayma
+  - Doğru toplamı yanlış işlemle bulma
+  celdirici_tipleri:
+  - ad: Yanlış toplam
+    sablon: Gruplardaki nesne sayısı yanlış hesaplanmış.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Nesnelerin eş gruplar hâlinde olduğu bir bağlam yaz.'
+  - '2. Görsel tasarla: Her grup eşit sayıda nesne içerecek şekilde çizim yap.'
+  - '3. Soru kökü oluştur: Görseldeki toplam nesne sayısını soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Görselde ki toplam nesne sayısını hesapla.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ece
+  - Arda
+  - Duru
+  - Mina
+  - Kerem
+  - Elif
+  - Ali
+  - Zeynep
+  - Can
+  - Asya
+  - Baran
+  - İpek
+  - Toprak
+  - Lina
+  - Deniz
+  - Mert
+  - Ege
+  - Mustafa
+  - Nesrin
+  - Ömer
+  - Enes
+  - Koray
+  - Su
+  - Berk
+  - Hale
+  - İrem
+  - Jale
+  - Kaan
+  - Leyla
+  - Murat
+  - Naz
+  - Ozan
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+  - park
+  - oyun alanı
+  - mutfak
+  - salon
+olasi_senaryolar:
+- id: S01
+  baslik: Bahçede Oyun
+  metin_cekirdegi: Bir bahçede çocuklar gruplar hâlinde oyun oynuyorlar. Her grupta eşit sayıda oyuncak var. Çocuklar, bu oyuncaklarla farklı oyunlar kuruyor. Oyuncaklar renkli ve çeşit çeşit.
+- id: S02
+  baslik: Parkta Eğlence
+  metin_cekirdegi: Parkta, çocuklar gruplar hâlinde eğleniyor. Her grupta eşit sayıda balon var. Balonlar, gökyüzüne doğru uçuruluyor. Çocuklar, balonları izleyerek heyecanlanıyor.
+- id: S03
+  baslik: Okulda Kitap Günü
+  metin_cekirdegi: Sınıfta kitap günü etkinliği düzenleniyor. Her grupta eşit sayıda kitap bulunuyor. Öğrenciler, kitapları okurken sessizce sınıfı dolduruyor.
+- id: S04
+  baslik: Doğum Günü Partisi
+  metin_cekirdegi: Doğum günü partisinde çocuklar gruplar hâlinde oturuyor. Her grupta eşit sayıda çikolata var. Çikolatalar, çocuklar arasında paylaşılıyor. Parti sonunda, çocuklar hediyeleriyle evlerine dönüyor. Herkes çok eğleniyor.
+- id: S05
+  baslik: Atolyede Boncuk Dizimi
+  metin_cekirdegi: Atölyede çocuklar gruplar hâlinde boncuk diziyor. Her grupta eşit sayıda boncuk var. Boncuklar, kutulara ayrılıp bileklik çalışması için hazırlanıyor.
+- id: S06
+  baslik: Okulda Resim Çalışması
+  metin_cekirdegi: Sınıfta resim çalışması yapılıyor. Her grupta eşit sayıda kalem var. Öğrenciler, kalemlerle resim yaparak yaratıcılıklarını gösteriyor. Resim çalışması bittiğinde, kalemler toplanıyor.
+- id: S07
+  baslik: Bahçede Top Oyunları
+  metin_cekirdegi: Bahçede gruplar hâlinde top oynanıyor. Her grupta eşit sayıda top var. Toplar havada el değiştirdikçe çocuklar daha da heyecanlanıyor.
+- id: S08
+  baslik: Sınıfta Boncuk Dizme
+  metin_cekirdegi: Sınıfta boncuk dizme etkinliği düzenleniyor. Her grupta eşit sayıda boncuk var. Çocuklar, boncukları ipe dizip rengârenk kolyeler yapıyor.
+- id: S09
+  baslik: Parkta Balon Uçurma
+  metin_cekirdegi: Parkta gruplar hâlinde balonlar uçuruluyor. Her grupta eşit sayıda balon var. Balonlar gökyüzüne süzülürken, çocuklar mutlulukla izliyor.
+- id: S10
+  baslik: Sınıfta Kitap Paylaşımı
+  metin_cekirdegi: Sınıfta kitap paylaşımı yapılıyor. Her grupta eşit sayıda kitap var. Öğrenciler, birbirlerine kitap önerilerinde bulunuyor. Paylaşım sonunda, kitaplar raflara geri konuluyor. Herkes, yeni kitaplar keşfetmiş oluyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Bir parkta çocuklar gruplar hâlinde balonlar uçuruyor. Her grupta eşit sayıda balon var. Balonlar gökyüzünde süzülürken, çocuklar mutlulukla izliyor.
+  gorsel_ornegi:
+    sahne: Parkta gruplar hâlinde balonlar
+    islem: 3 grup x 5 balon = 15 balon
+  soru_koku: Görsele göre toplam balon sayısı kaçtır?
+  secenekler:
+  - A) 15
+  - B) 12
+  - C) 18
+  dogru_cevap: A
+  aciklama: Her grupta 5 balon var ve toplamda 3 grup bulunuyor. Bu nedenle, toplam balon sayısı 15'tir.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  aktif_alan:
+  - 100'e kadar toplama-çıkarma
+  - En çok iki işlemli günlük yaşam problemleri
+  - İki basamaklı sayılarla tahmin ve zihinden işlem
+  - Toplama-çıkarma ters ilişki
+  - Tekrarlı toplama ile çarpma
+  - Eşit paylaştırma / gruplama ile bölme
+  - 1, 2, 3, 4, 5 ile çarpma
+  - 20'ye kadar kalansız bölme
+  - Eşitliğin basit anlamı
+  - Görsel, model, nesne ve kısa sözlü durum
+  yasak_alan:
+  - Üç ve dört basamaklı işlem alanı
+  - 6-9 ile sistematik çarpma
+  - 10, 100, 1000 kısa yolları
+  - Kalanlı bölme algoritması
+  - Yönerge takip etme / yönerge oluşturma
+  - Problem kurma / yapılandırma
+  - Çok adımlı dört işlem zinciri
+  - Parantezli ve karmaşık eşitlik
+  - ≠ sembolü
+  - İleri algoritma dili

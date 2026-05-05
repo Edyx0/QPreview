@@ -1,0 +1,259 @@
+meta:
+  id: k04
+  ad: Çarpma İşlemini Doğru Okunuşuyla Eşleştir
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrenci, görselde verilen çarpma işleminin doğru sözel okunuşunu seçer. Çarpma sembolünün dilsel karşılığı öğretilir.
+  ana_beceri:
+  - Çarpma işlemi okunuşu
+  - Görsel yorumlama
+  - Matematiksel dil kullanımı
+  temel_yanilgi_riski:
+  - Çarpma işleminin yanlış sözel okunuşu
+  - Görseldeki eş grupları yanlış anlama
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görselde eş gruplar net bir şekilde gösterilmelidir.
+  - Çarpma işlemi sembolü belirgin olmalı.
+  bu_kalipta_sabit_anlam: Çarpma işlemi ve eş gruplar
+  bu_kalipta_olculen_bilinmeyen: Çarpma işleminin doğru sözel okunuşu
+  bu_kalipta_istenmeyen_anlam: Farklı matematiksel işlemler
+  yorumlama_kurali:
+  - Görseldeki işlemi doğru okuma
+  - İşlemin sözel karşılığını doğru seçme
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 4-6 cümle
+    kurallar:
+    - Senaryo, nesnelerin eş gruplar hâlinde sunulduğunu açıklar.
+    - Çarpma işlemi metinde belirtilmez, görselden çıkarılması beklenir.
+    - Senaryo, öğrencinin çarpma işlemi okunuşunu anlamasına yardımcı olur.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde eş gruplar ve çarpma işlemi net biçimde gösterilmeli.
+    - Nesneler açıkça ayırt edilebilmeli.
+    - Görselin matematiksel işlemle uyumlu olması sağlanmalı.
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde görsel referansı kullanılmalı, sayı doğrudan verilmemeli.
+    ornek_sablonlar:
+    - Aşağıdaki çarpma işleminin doğru sözel okunuşu nedir?
+    - Görsele göre çarpma işlemi nasıl okunur?
+    - Buna göre çarpma işlemini doğru okuma biçimi nedir?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler çarpma işleminin farklı sözel okunuşlarını içermeli.
+    - Bir şık doğruyu belirtirken diğerleri benzer ama yanlış okunuşlar olmalı.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 1
+      max: 5
+    her_adimda_kullanilan_sayi:
+    - 2
+    sonuc: 10
+  islem_siniri:
+    izinli_islemler:
+    - Çarpma işlemi okunuşu
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Çarpma işlemini doğru okuma
+- Görsel okuma ve yorumlama
+- Matematiksel dil kullanımı
+gorsel_tasarim_kurallari:
+  genel:
+  - Nesneler eş gruplar hâlinde ve net seçilebilecek şekilde olmalı.
+  - Çarpma işlemi sembolü ve eş gruplar açıkça gösterilmeli.
+  - Görseldeki nesne sayısı sorunun mantığını yansıtmalı.
+  - Görseldeki tüm unsurlar net ve anlaşılır olmalı.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+  - Nesneler arasında karışıklık yaratacak benzerlikler olmamalıdır.
+  sahne_ornekleri:
+  - Bahçede gruplar hâlinde oyuncaklar
+  - Sınıfta gruplar hâlinde kitaplar
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, nesnelerin eşit gruplar oluşturduğunu anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Parkta çocuklar gruplar hâlinde oyun oynuyorlar. Her grupta eşit sayıda oyuncak var.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'çarpma işlemiyle bulabiliriz', 'toplayalım', 'şimdi bölme yapalım' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+dogru_cevap_kurali:
+  mantik:
+  - Görseldeki çarpma işleminin doğru okunuşunun belirlenmesi
+  ornekler:
+  - gorsel_islem: 3 grup x 2 oyuncak = 6 oyuncak
+    dogru_cevap: Üç kere iki
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış sözel okuma
+  - Yanlış çarpan veya çarpım okuma
+  celdirici_tipleri:
+  - ad: Yanlış okuma
+    sablon: Çarpan ve çarpımı karıştırarak yanlış okuma.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Eş gruplar hâlinde sunulan bir görsel bağlam oluştur.'
+  - '2. Görsel tasarla: Çarpma işlemi net şekilde göster.'
+  - '3. Soru kökü oluştur: Görseldeki çarpma işleminin okunuşunu sor.'
+  - '4. Doğru cevabı belirle: Çarpma işleminin doğru sözel okunuşunu yaz.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış sözel okumalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ece
+  - Arda
+  - Duru
+  - Mina
+  - Kerem
+  - Elif
+  - Ali
+  - Zeynep
+  - Can
+  - Asya
+  - Baran
+  - İpek
+  - Toprak
+  - Lina
+  - Deniz
+  - Mert
+  - Ege
+  - Mustafa
+  - Nesrin
+  - Ömer
+  - Enes
+  - Koray
+  - Su
+  - Berk
+  - Hale
+  - İrem
+  - Jale
+  - Kaan
+  - Leyla
+  - Murat
+  - Naz
+  - Ozan
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+  - park
+  - oyun alanı
+  - mutfak
+  - salon
+olasi_senaryolar:
+- id: S01
+  baslik: Bahçede Oyun
+  metin_cekirdegi: Bir bahçede çocuklar gruplar hâlinde oyun oynuyorlar. Her grupta eşit sayıda oyuncak var. Çocuklar, bu oyuncaklarla farklı oyunlar kuruyor. Oyuncaklar renkli ve çeşit çeşit.
+- id: S02
+  baslik: Parkta Eğlence
+  metin_cekirdegi: Parkta, çocuklar gruplar hâlinde eğleniyor. Her grupta eşit sayıda balon var. Balonlar, gökyüzüne doğru uçuruluyor. Çocuklar, balonları izleyerek heyecanlanıyor.
+- id: S03
+  baslik: Okulda Kitap Günü
+  metin_cekirdegi: Sınıfta kitap günü etkinliği düzenleniyor. Her grupta eşit sayıda kitap bulunuyor. Öğrenciler, kitapları okurken sessizce sınıfı dolduruyor.
+- id: S04
+  baslik: Doğum Günü Partisi
+  metin_cekirdegi: Doğum günü partisinde çocuklar gruplar hâlinde oturuyor. Her grupta eşit sayıda çikolata var. Çikolatalar, çocuklar arasında paylaşılıyor. Parti sonunda, çocuklar hediyeleriyle evlerine dönüyor. Herkes çok eğleniyor.
+- id: S05
+  baslik: Atolyede Boncuk Dizimi
+  metin_cekirdegi: Atölyede çocuklar gruplar hâlinde boncuk diziyor. Her grupta eşit sayıda boncuk var. Boncuklar, kutulara ayrılıp bileklik çalışması için hazırlanıyor.
+- id: S06
+  baslik: Okulda Resim Çalışması
+  metin_cekirdegi: Sınıfta resim çalışması yapılıyor. Her grupta eşit sayıda kalem var. Öğrenciler, kalemlerle resim yaparak yaratıcılıklarını gösteriyor. Resim çalışması bittiğinde, kalemler toplanıyor.
+- id: S07
+  baslik: Bahçede Top Oyunları
+  metin_cekirdegi: Bahçede gruplar hâlinde top oynanıyor. Her grupta eşit sayıda top var. Toplar havada el değiştirdikçe çocuklar daha da heyecanlanıyor.
+- id: S08
+  baslik: Sınıfta Boncuk Dizme
+  metin_cekirdegi: Sınıfta boncuk dizme etkinliği düzenleniyor. Her grupta eşit sayıda boncuk var. Çocuklar, boncukları ipe dizip rengârenk kolyeler yapıyor.
+- id: S09
+  baslik: Parkta Balon Uçurma
+  metin_cekirdegi: Parkta gruplar hâlinde balonlar uçuruluyor. Her grupta eşit sayıda balon var. Balonlar gökyüzüne süzülürken, çocuklar mutlulukla izliyor.
+- id: S10
+  baslik: Sınıfta Kitap Paylaşımı
+  metin_cekirdegi: Sınıfta kitap paylaşımı yapılıyor. Her grupta eşit sayıda kitap var. Öğrenciler, birbirlerine kitap önerilerinde bulunuyor. Paylaşım sonunda, kitaplar raflara geri konuluyor. Herkes, yeni kitaplar keşfetmiş oluyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Bir parkta çocuklar gruplar hâlinde balonlar uçuruyor. Her grupta eşit sayıda balon var. Balonlar gökyüzünde süzülürken, çocuklar mutlulukla izliyor.
+  gorsel_ornegi:
+    sahne: Parkta gruplar hâlinde balonlar
+    islem: 3 grup x 2 balon = 6 balon
+  soru_koku: Aşağıdaki çarpma işleminin doğru sözel okunuşu nedir?
+  secenekler:
+  - A) Üç kere iki
+  - B) İki kere üç
+  - C) Altı kere bir
+  dogru_cevap: A
+  aciklama: Her grupta 2 balon var ve toplamda 3 grup bulunuyor. Çarpma işlemi 'Üç kere iki' olarak okunur.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  kalip_id: K04
+  kullanim_amaci: Çarpma işleminin dilsel karşılığını öğretmek ve öğrencinin doğru okunuşu seçmesini sağlamak.
+  sinirlar:
+  - Çarpma işlemi okunuşu dışında dilsel belirleme yapılmaz.
+  - Görseldeki eş gruplar ve çarpma sembolü mutlaka gösterilir.
+  olculen_beceriler:
+  - Çarpma işlemini doğru okuma
+  - Matematiksel dil kullanımı
+  uygun_baglamlar:
+  - Eş gruplar ve çarpma işlemi gösterimi
+  - Görsel destekli dilsel ifade

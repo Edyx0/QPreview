@@ -1,0 +1,249 @@
+meta:
+  id: k10
+  ad: Ardışık Çıkarmaya Uygun Sonucu Bul
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: '4. Tema: Çarpma ve Bölme İşlemleri'
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrencilerden, ardışık çıkarma işlemleri ile verilen görseldeki işlemin hangi bölme işlemi ile ifade edilebileceğini belirlemeleri beklenir. Bu kalıp, ardışık çıkarma ile bölme arasındaki ilişkiyi kavramalarını sağlar.
+  ana_beceri:
+  - Ardışık çıkarma
+  - Bölme mantığını anlama
+  - İşlem eşleştirme
+  temel_yanilgi_riski:
+  - Adım sayısını yanlış hesaplama
+  - Çıkartılan miktarı karıştırma
+  - Bölme işlemi ile ardışık çıkarma ilişkisini yanlış kurma
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görseldeki çıkarma işlemleri net olmalı.
+  - Her çıkarma adımındaki miktar eşit olmalıdır.
+  bu_kalipta_sabit_anlam: Her adımda eşit miktar çıkarıldığı
+  bu_kalipta_olculen_bilinmeyen: İlgili bölme işlemi
+  bu_kalipta_istenmeyen_anlam: Adımlar arasında farklılık olduğu
+  yorumlama_kurali:
+  - Görseldeki işlemleri doğru analiz edebilme
+  - Bölme işlemini doğru eşleştirme
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 3-5 cümle
+    kurallar:
+    - Senaryo, doğal bir bağlamda çıkarma işleminin yapıldığını açıklar.
+    - Her adımda çıkarılan miktar metinde belirtilmez.
+    - Senaryo, öğrencinin çıkarma ve bölme ilişkisini fark etmesine yardımcı olur.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde tüm adımlar eşit miktarda çıkarma içermelidir.
+    - Çıkarma işlemleri net ve anlaşılır biçimde gösterilmelidir.
+    - Görseldeki işlemler cevapla uyumlu olmalı.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli, başka unsurlarla karışmamalı ve üst üste binmemelidir.
+    zorunlu_bilesenler:
+    - Adımlar
+    - Eşit miktarda çıkarılan değerler
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli adımda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Aşağıdaki şekilde görülen işlemler hangi bölme işlemi ile ifade edilebilir?
+    - Görsele göre belirli sayıdaki adımlar hangi bölme işlemini temsil eder?
+    - Buna göre hangi bölme işlemi bu çıkarma işlemlerine eşittir?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 8
+      max: 16
+    her_adimda_kullanilan_sayi:
+    - 2
+    sonuc: 0
+  islem_siniri:
+    izinli_islemler:
+    - Çıkarma ve bölme ilişkisi kurma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Ardışık çıkarma ve anlama
+- Bölme mantığını kavrama
+gorsel_tasarim_kurallari:
+  genel:
+  - Sayılması gereken unsurlar ayrı ayrı seçilebilecek netlikte olmalı; birbirini kapatmamalı ve üst üste binmemelidir.
+  - Eş adım veya eş çıkarma gösteriliyorsa her adım aynı miktarda çıkarma içermeli; hiçbir adımda eksik ya da fazla çıkarma olmamalıdır.
+  - Görsellerde bir şeyin sayısı belirtilmeyecekse görsel netliği sağlanmalıdır.
+  - Çok sayıda işlem varsa sayısı belirtilerek liste veya tablo halinde gösterilebilir.
+  - Görseldeki işlem miktarı, sorunun aritmetik mantığını tam yansıtmalıdır.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+  nesne_tutarliligi:
+  - Her işlem tipi aynı boyutta ve görünümde olmalıdır.
+  - İşlemler arasında karışıklık yaratacak benzerlikler olmamalıdır.
+  sahne_ornekleri:
+  - Bahçede ardışık şekilde elma toplayan çocuklar
+  - Sınıfta ardışık şekilde kitapları raflara dizen öğrenciler
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, ardışık çıkarma işlemlerinin yapıldığını anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Elma bahçesinde çocuklar sırayla dallardan elma topluyor. Her seferinde aynı miktarda elma toplanıyor.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'bölme işlemiyle bulabiliriz', 'toplayalım', 'şimdi çıkaralım' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Soru kökü tam bir soru cümlesi olmalı
+  - Soru kökünde sayıyı doğrudan vermek yerine 'belirli adımda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı
+  - '''Buna göre hangi bölme işlemi bu çıkarma işlemlerine eşittir?'''
+  - 'Alternatif doğal yapı: ''Buna göre çocukların topladığı toplam elma sayısı kaçtır?'''
+  - Soruda özellikle belirtilen soru kökü gibi kısımlar kalın harflerler yazılabilir
+  - Soru Türkçe dil yapısı ve imla kurallarına uygun yazılmalı
+  kabul_edilmeyen_yapilar:
+  - Soru kökünün soru ifadesi içermemesi veya eksiltili başlık gibi yazılması
+  - Soru kökünde sayıyı doğrudan yazarak görselden okunması gereken niceliği ele vermek
+  - '''Toplam işlem sayısı'', ''toplam çıkarma adımı'' gibi soru eki taşımayan başlık biçimleri'
+dogru_cevap_kurali:
+  mantik:
+  - Çıkarma işlemlerinin doğru eşleştirilmesi
+  - Görseldeki işlemlerin doğru sayılması
+  ornekler:
+  - gorsel_islem: 8-2-2-2-2 = 0 işlemi
+    dogru_cevap: 8 / 2 = 4
+    aciklama: Her defasında 2 çıkarılıyor ve toplamda 4 adımda sıfıra ulaşılıyor. Bu, 8'in 2'ye bölünmesi anlamına gelir.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış işlem eşleştirme
+  - Adım sayısını veya çıkarma miktarını yanlış hesaplama
+  celdirici_tipleri:
+  - ad: Yanlış işlem
+    sablon: Çıkarma adımlarını yanlış yorumlama.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Ardışık çıkarma işlemlerinin yapıldığı bir bağlam yaz.'
+  - '2. Görsel tasarla: Her adım eşit miktarda çıkarma içerecek şekilde çizim yap.'
+  - '3. Soru kökü oluştur: Görseldeki işlemlerin hangi bölme işlemi ile eşleştiğini soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Görseldeki işlemlerin toplamını ve adım sayısını hesapla.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ece
+  - Arda
+  - Duru
+  - Kerem
+  - Elif
+  - Ali
+  - Zeynep
+  - Can
+  - Asya
+  - Baran
+  - İpek
+  - Toprak
+  - Deniz
+  - Mert
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+  - park
+  - oyun alanı
+olasi_senaryolar:
+- id: S01
+  baslik: Bahçede Elma Toplama
+  metin_cekirdegi: Bahçede çocuklar, sırayla ağaçlardan elma topluyor. Her seferinde eşit sayıda elma alıyorlar.
+- id: S02
+  baslik: Sınıfta Kitap Düzenleme
+  metin_cekirdegi: Sınıfta öğrenciler, kitapları raflara yerleştiriyor. Her öğrenci, sırayla belirli sayıda kitap alıp yerine koyuyor.
+- id: S03
+  baslik: Bahcede Kart Dagitimi
+  metin_cekirdegi: Bahçede çocuklar oyun kartlarını sırayla paylaşıyor. Her çocuk, eşit sayıda kart alıyor.
+- id: S04
+  baslik: Oyun Alanında Top Oynama
+  metin_cekirdegi: Oyun alanında çocuklar sırayla toplarla oynuyor. Her çocuk, belirli sayıda top alıp oyun oynuyor.
+- id: S05
+  baslik: Sınıfta Boncuk Dizme
+  metin_cekirdegi: Sınıfta boncuk dizme etkinliği yapılıyor. Her öğrenci, sırayla belirli sayıda boncuk alıp diziyor.
+- id: S06
+  baslik: Bahçede Top Oyunları
+  metin_cekirdegi: Bahçede çocuklar sırayla top oynuyor. Her çocuk, belirli sayıda top alıp oynuyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Bahçede çocuklar sırayla ağaçlardan elma topluyor. Her seferinde eşit sayıda elma alıyorlar.
+  gorsel_ornegi:
+    sahne: Bahçede sırayla elma toplayan çocuklar
+    islem: 8-2-2-2-2 = 0
+  soru_koku: Görsele göre toplam elma sayısı hangi bölme işlemi ile ifade edilebilir?
+  secenekler:
+  - A) 8 / 2 = 4
+  - B) 10 / 2 = 5
+  - C) 8 / 4 = 2
+  dogru_cevap: A
+  aciklama: Her defasında 2 elma çıkarılıyor ve toplamda 4 adımda sıfıra ulaşılıyor. Bu, 8'in 2'ye bölünmesi anlamına gelir.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  kalip_id: k10
+  ad: Ardışık Çıkarmaya Uygun Sonucu Bul
+  tyym_ortak_kurallar:
+    aktif_alan:
+    - Ardışık çıkarma ile bölme ilişkisini kavrama
+    - 20'ye kadar kalansız bölme
+    - Eşit paylaştırma, gruplandırma ve ardışık çıkarma üzerinden bölmeyi anlamlandırma
+    yasak_alan:
+    - Kalanlı bölme algoritması
+    - Çok adımlı bölme problemleri
+    - Soyut bölme kavramları

@@ -1,0 +1,155 @@
+# Onluk Bozma Modelinde Yanlış Çözümü Bulma - 2. Sinif
+
+meta:
+  id: onluk_bozma_modelinde_yanlis_cozumu_bulma
+  ad: Onluk Bozma Modelinde Yanlış Çözümü Bulma
+  sinif_seviyesi: 2
+  aciklama: 'Onluk-birlik blokları veya para grupları kullanılarak yapılan bir çıkarma işlemi gösterilir. İki öğrenci bu işlemi çözmeye çalışır, ancak biri onluk bozmayı yanlış yapar. Öğrenciden hangi çözümün yanlış olduğunu seçmesi istenir.
+
+    '
+  kaynak: onluk_bozma_modelinde_yanlis_cozumu_bulma.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: onluk_bozma_ile_cikarma
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: onluk_birlik_bloklari
+    structure:
+    - Bir sınıf ortamında iki öğrencinin onluk-birlik bloklarıyla basit bir çıkarma işlemi yapmaya çalıştığı doğal bir senaryo yaz
+    - Senaryoda her iki öğrencinin de aynı işlemi çözmeye çalıştığı ve birinin onluk bozmayı yanlış yaptığı belirtilmeli
+    - Metin, öğrencilerden birinin çözümüne odaklanmalı ve hatalı çözümün hangi aşamada yapıldığı açıkça belirtilmeli
+    - Öğrencilerin çözümleri arasında bir kıyaslama yapılmamalı, yalnızca yanlışlıkla ilgilenilmeli
+    - Metin, model üzerinden işlem yapmayı ve onluk bozmayı vurgulamalı
+    - Görselde hangi onluğun birliğe dönüştürüldüğü net olmalı; metin, bu detayı gizlememeli
+  questions:
+  - slot: 1
+    type: model_uzerinden_yanlis_cozumu_bulma
+    soru_kokleri:
+    - <b>Verilen modelde hangi çözüm yanlıştır?</b>
+    - <b>Hangi öğrencinin çözümü hatalıdır?</b>
+    - <b>Modeldeki yanlış çözümü seçiniz.</b>
+    - <b>Hangi işlem adımı yanlıştır?</b>
+    - <b>Yanlış yapılan onluk bozma işlemini gösteren seçenek hangisidir?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - model_okuma
+      - hata_tespiti
+      - onluk_bozma
+      - analiz
+      - karar_verme
+      surec_bileseni: dogru_yanlis_analizi
+format:
+  type: llm_generated_html
+  soru_koku: Kısa, tek cümlelik soru kökü. Görseldeki model üzerinden yanlış çözümü bulmayı isteyen yapıda.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: image_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: Modeldeki onluk bozma hatasını doğru şekilde gösteren tek seçenek
+  kurallar:
+  - 'KRITIK: Doğru cevapta yalnızca onluk bozma hatası net olarak gösterilmeli'
+  - Doğru seçenek, diğer tüm işlemleri doğru göstermeli fakat onluk bozmayı yanlış yapmalı
+  - Öğrenci, model okuma ve hata tespiti yaparak sonuca ulaşmalı
+distractors:
+  kurallar:
+  - Yanlış seçenekler, yaygın onluk bozma hatalarına dayalı olmalı
+  - 'Onluk bozma hatası: Bir onluk yerine yanlış sayıda birlik ekleme'
+  - 'Eksik bozma: Gerekli bozma işlemini yapmama'
+  - 'Karışık bozma: Yanlış onluktan birlik alma'
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz yanlış veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Seçeneklerde fazladan veya eksik blok bulunmamalı
+  - Öğrenci, yalnızca bir blok üzerinden doğru cevabı bulabilecek kadar kolay ipucu almamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 3 seçenekten oluşan bir görsel düzen kurulmalı
+    - Her seçenekte onluk-birlik blokları net bir şekilde gösterilmeli
+    - Seçeneklerde aynı blok türleri kullanılmalı, yalnızca bozma yöntemi farklı olmalı
+    - Onluk bozma işlemi görselde açıkça gösterilmeli
+    - Her seçenek kendi içinde net bir şekilde ayırt edilebilir olmalı
+    - Doğru cevabı gösteren ek işaret, tik, vurgu ya da metin bulunmamalı
+    - Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Seçeneklerde farklı sayıda blok kullanılmamalı
+    - Blokların renk, doku veya büyüklük farkı doğru cevabı ele verecek şekilde kullanılmamalı
+    - Aşırı karmaşık arka plan veya dikkat dağıtıcı öğeler bulunmamalı
+    - Seçeneklerde farklı nesne setleri kullanılmamalı
+    stil: onluk_birlik_bloklari_ile_model
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her şık yalnızca görselden oluşmalı
+    - A, B ve C etiketleri seçeneklerin dışında yer alabilir; seçenek görselinin içinde yazı bulunmamalı
+    - Seçenek görselleri aynı ölçek ve aynı sunum biçimiyle verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Onluk bozma ile çıkarma işlemi yaparken model okuma ve çözümleme becerisi geliştirme
+  tema_siniri: Yalnızca onluk-birlik modeli, çıkarma işlemi ve model analiz odaklı olmalı
+  izinli_icerik:
+    kavramlar:
+    - onluk
+    - birlik
+    - cikar
+    - model
+    - bozma
+    - hata
+    - islem
+    - sira
+    - konum
+    - dogru
+    - yanlis
+    - blok
+    beceriler:
+    - model_okuma
+    - hata_tespiti
+    - analiz
+    - karar_verme
+    - cozumleme
+    - eslestirme
+  yasaklar:
+  - Soyut matematiksel işlemler
+  - Çarpma, bölme veya diğer matematik konuları
+  - Soyut ve görselsiz model tanımları
+  - 2. sınıf düzeyini aşan teknik terminoloji
+  - Birden fazla kazanım alanını gereksiz yere aynı soruda yükleme
+izinli_icerikler:
+  kavramlar:
+  - onluk
+  - birlik
+  - model
+  - bozma
+  - hata
+  - islem
+  - blok
+  beceriler:
+  - model_okuma
+  - hata_tespiti
+  - cozumleme
+  - karar_verme
+  - eslestirme
+  soru_islemleri:
+  - yanlis_cozumu_bulma
+  - model_tarifi
+  - hata_analizi
+  - sira_kontrolu

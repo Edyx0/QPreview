@@ -1,0 +1,154 @@
+# Sıra-Sütun Düzeninde Doğru Cümleyi Seçme - 2. Sinif
+
+meta:
+  id: sira_sutun_duzeninde_dogru_cumleyi_secme
+  ad: Sıra-Sütun Düzeninde Doğru Cümleyi Seçme
+  sinif_seviyesi: 2
+  aciklama: 'Görselde sıra ve sütun şeklinde dizilmiş nesneleri anlatan doğru cümleyi bulma.  Öğrencilerden seçeneklerdeki ifadelerden hangisinin görseli doğru anlattığını bulmaları istenir.
+
+    '
+  kaynak: sira_sutun_duzeninde_dogru_cumleyi_secme.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: sira_sutun_duzeninde_dogru_cumle_secme
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: cizim_gorsel
+    structure:
+    - Sınıfta veya bahçede geçen bir senaryo yaz
+    - Öğretmenin, öğrencilere görseldeki nesnelerin düzenini sorduğu bir durum anlat
+    - Nesnelerin kaç sıra ve kaç sütun olduğu açıkça belirtilmeli
+    - Öğrencilerden biri, görseli doğru anlatan cümleyi bulmaya çalışmalı
+    - Her seçenek benzer cümleler içermeli ancak biri doğru olmalı
+    kurallar:
+    - 2. sınıf seviyesinde olmalı
+    - Sıra ve sütun bilgisi net verilmeli
+    - Toplam nesne sayısı ve grup bilgisi karıştırılmamalı
+    - Öğrenci, görseli inceleyip doğru ifadeyi seçmeli
+    - Türkçe karakterler doğru kullanılmalı
+    - Görseller üzerinde Türkçe dışında yazı bulunmamalı
+  questions:
+  - slot: 1
+    type: gorsel_okuma_ve_eslestirme
+    soru_kokleri:
+    - <b>Bu görseli en iyi hangi cümle anlatır?</b>
+    - <b>Görselin doğru anlatımı hangi seçenektedir?</b>
+    - <b>Hangi cümle bu görseli doğru tanımlar?</b>
+    - <b>Verilen seçeneklerden hangisi görseli doğru açıklamaktadır?</b>
+    - <b>Bu görsele uygun olan cümle aşağıdakilerden hangisidir?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - gorsel_okuma
+      - dilsel_ifade
+      - analiz
+      - dogru_yorumlama
+      surec_bileseni: bilgiyi_cikartma
+format:
+  type: llm_generated_html
+  soru_koku: Kısa, tek cümlelik soru kökü. Görseldeki sıra ve sütun düzenini doğru ifade eden cümleyi seç.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 5
+    word_count_max: 15
+    correct_count: 1
+dogru_cevap:
+  tanim: Görseldeki sıra ve sütun düzenini tam olarak doğru ifade eden tek cümle
+  kurallar:
+  - 'KRITIK: Doğru cevapta sıra ve sütun bilgisi eksiksiz ve doğru olmalı'
+  - Doğru seçenek, görseldeki nesne düzenini net anlatmalı
+  - Doğru cevap tek ve net olmalı
+  - Öğrenci, görseli inceleyerek doğru ifadeyi bulmalı
+distractors:
+  kurallar:
+  - Yanlış seçenekler öğrencinin yaygın yaptığı hatalardan birine dayanmalı
+  - Sıra veya sütun sayısını karıştırarak yanlış sonuç veren seçenekler olmalı
+  - Toplam nesne sayısını yanlış ifade eden seçenekler kullanılmalı
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz yanlış veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Seçeneklerde nesne sayısı değişmemeli
+  - Öğrenci yalnızca tek bir öğeye bakarak cevap verebilecek kadar kolay ipucu almamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 3 seçenekten oluşan bir görsel düzen kurulmalı
+    - Her seçenek, sıra ve sütun düzeninde dizilmiş nesneler göstermeli
+    - Seçeneklerde aynı nesne türleri kullanılmalı; yalnızca düzen farkı olmalı
+    - Nesneler net ve ayırt edilebilir şekilde çizilmeli
+    - Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Seçeneklerde farklı sayıda nesne kullanılmamalı
+    - Nesnelerin renk, doku veya büyüklük farkı doğru cevabı ele verecek şekilde kullanılmamalı
+    - Aşırı karmaşık arka plan veya dikkat dağıtıcı öğeler bulunmamalı
+    - Seçeneklerde farklı nesne setleri kullanılmamalı
+    stil: sira_sutun_duzeninde_secme
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her şık yalnızca görselden oluşmalı
+    - A, B ve C etiketleri seçeneklerin dışında yer alabilir; seçenek görselinin içinde yazı bulunmamalı
+    - Seçenek görselleri aynı ölçek ve aynı sunum biçimiyle verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Görüntüleri analiz ederek doğru dilsel ifadeleri seçme ve görselden bilgi çıkarma yeteneği
+  tema_siniri: Yalnızca çarpma işlemi, grup oluşturma ve nesnelerin düzenlenmesi odaklı kalmalı
+  izinli_icerik:
+    kavramlar:
+    - sıra
+    - sütun
+    - grup
+    - çarpma
+    - toplam
+    - nesne
+    - düzen
+    - doğru ifade
+    beceriler:
+    - gorsel_okuma
+    - eslestirme
+    - cozumleme
+    - konum_bilgisi_kullanma
+    - dilsel_ifade
+    - analiz
+  yasaklar:
+  - Soyut matematiksel kavramlar
+  - 2. sınıf seviyesini aşan dil ve terminoloji
+  - Birden fazla kazanım alanını gereksiz yere aynı soruda yükleme
+izinli_icerikler:
+  kavramlar:
+  - sıra
+  - sütun
+  - grup
+  - çarpma
+  - toplam
+  - nesne
+  - düzen
+  - doğru ifade
+  beceriler:
+  - gorsel_okuma
+  - eslestirme
+  - cozumleme
+  - konum_bilgisi_kullanma
+  - dilsel_ifade
+  - analiz
+  soru_islemleri:
+  - dogru_ifadeyi_bulma
+  - sozel_tarifi_gorselle_eslestirme
+  - konum_kontrolu
+  - sira_kontrolu

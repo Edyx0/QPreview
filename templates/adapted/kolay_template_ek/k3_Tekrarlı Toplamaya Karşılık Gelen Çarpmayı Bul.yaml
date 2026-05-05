@@ -1,0 +1,180 @@
+meta:
+  id: k03
+  ad: Tekrarlı Toplamaya Karşılık Gelen Çarpmayı Bul
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrencilerden, görseldeki eş gruplar hâlinde verilen nesnelerin çarpma işlemiyle kısa yoldan nasıl gösterileceğini bulmaları beklenir.
+  ana_beceri:
+  - Çarpma mantığını anlama
+  - Tekrarlı toplama
+  - Görselleştirme
+  temel_yanilgi_riski:
+  - Çarpma işlemi sırasını karıştırma
+  - Yanlış çarpma işlemi seçme
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görseldeki grup sayısı ve her gruptaki nesne sayısı net olmalı.
+  bu_kalipta_sabit_anlam: Eşit grup halinde nesneler
+  bu_kalipta_olculen_bilinmeyen: Çarpma işlemi
+  bu_kalipta_istenmeyen_anlam: Grupların farklı sayıda nesne içerdiği
+  yorumlama_kurali:
+  - Doğru çarpma işlemini görselden çıkarabilme
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 3-4 cümle
+    kurallar:
+    - Senaryo, grupların ve nesnelerin bir arada olduğunu açıklamalı.
+    - Her gruptaki nesne sayısı metinde belirtilmemeli.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde eşit sayıda nesne içeren gruplar olmalı.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    ornek_sablonlar:
+    - Görsele göre hangi çarpma işlemi bu durumu ifade eder?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler çarpma işlemlerini içermeli ve doğruya yakın ama yanlış işlemler olmalı.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 1
+      max: 3
+    her_adimda_kullanilan_sayi:
+    - 2
+    sonuc: 6
+  islem_siniri:
+    izinli_islemler:
+    - Çarpma
+olculen_beceriler:
+- Çarpma mantığını anlama
+- Tekrarlı toplama
+- Görselleştirme
+gorsel_tasarim_kurallari:
+  genel:
+  - Gruplar eşit sayıda nesne içermeli ve bu net olmalı.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı.
+  icerik:
+  - Senaryo, nesnelerin eşit gruplar oluşturduğunu anlatmalı.
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Senaryoda çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Görsele göre hangi çarpma işlemi bu durumu ifade eder?
+  kabul_edilmeyen_yapilar:
+  - Soru kökünde sayı verilmesi
+dogru_cevap_kurali:
+  mantik:
+  - Toplamın doğru hesaplanması
+  ornekler:
+  - gorsel_islem: 3 grup x 2 nesne = 6 nesne
+    dogru_cevap: '6'
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış çarpma işlemi seçmek
+  celdirici_tipleri:
+  - ad: Yanlış çarpma
+    sablon: Nesne sayısı yanlış hesaplanmış.
+uretim_algoritmasi:
+  adimlar:
+  - 1. Senaryo oluştur.
+  - 2. Görsel tasarla.
+  - 2.a Görseli sade tut; çözüme katkı vermeyen dekoratif veya dikkat dağıtıcı ayrıntılar ekleme.
+  - 3. Soru kökü oluştur.
+  - 3.a Görsel-çözüm uyumunu kontrol et; görseldeki grup yapısı ve nesne düzeni sorulan işlemi bire bir karşılasın.
+  - 4. Doğru cevabı hesapla.
+  - 5. Çeldirici seçenekler oluştur.
+  - 6. Soruyu gözden geçir.
+  - 7. Kalite kontrol.
+  - 8. Hataları düzelt.
+  - 9. Final kontrol.
+  - 10. Soru havuzuna ekle.
+degisken_havuzlari:
+  kisiler:
+  - Ela
+  - Deniz
+  - Burak
+  - Ceren
+  - Emir
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+  - park
+olasi_senaryolar:
+- id: S01
+  baslik: Bahçede Meyve Toplama
+  metin_cekirdegi: Bahçede çocuklar gruplar hâlinde meyve topluyor. Her grupta eşit sayıda elma var. Çocuklar topladıkları elmaları sepetlere koyuyor.
+- id: S02
+  baslik: Sınıfta Kalem Dağıtımı
+  metin_cekirdegi: Sınıfta, öğrenciler gruplar hâlinde kalem alıyor. Her grupta eşit sayıda kalem var. Kalemler dağıtıldıktan sonra öğrenciler yazı yazmaya başlıyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Bahçede çocuklar gruplar hâlinde elma topluyor. Her grupta eşit sayıda elma var.
+  gorsel_ornegi:
+    sahne: Bahçede gruplar hâlinde elmalar
+    islem: 2 grup x 3 elma = 6 elma
+  soru_koku: Görsele göre hangi çarpma işlemi bu durumu ifade eder?
+  secenekler:
+  - A) 3 x 2
+  - B) 2 x 3
+  - C) 3 x 3
+  dogru_cevap: B
+  aciklama: Her grupta 3 elma var ve toplamda 2 grup bulunuyor. Bu nedenle, toplam elma sayısı 6'dır.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  ozel_kurallar:
+  - Görseldeki nesneler eşit gruplarda olmalı.
+  - Çarpma işlemi doğru gösterilmeli.
+  - Yanlış seçenekler çarpma işlemlerini içermeli.

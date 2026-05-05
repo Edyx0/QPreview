@@ -1,0 +1,214 @@
+meta:
+  id: k12
+  ad: K12
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: Bölme İşlemi
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrencilerden, görselde verilen eşit gruplara ayrılmış nesneler üzerinden bölme işleminin sonucunu bulmaları beklenir. Bu kalıp, temel bölme becerisini geliştirir.
+  ana_beceri:
+  - Eşit paylaştırma
+  - Gruplandırma
+  - Bölme işlemi
+  temel_yanilgi_riski:
+  - Her gruptaki nesne sayısını karıştırma
+  - Yanlış grup sayısı belirleme
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görseldeki nesne ve grup sayısı net olmalı.
+  - Gruplar eşit sayıda nesne içermelidir.
+  bu_kalipta_sabit_anlam: Grupların eşit sayıda nesne içerdiği
+  bu_kalipta_olculen_bilinmeyen: Her grupta kaç nesne olduğu
+  bu_kalipta_istenmeyen_anlam: Gruplar arasında farklılık olduğu
+  yorumlama_kurali:
+  - Görseldeki grupları doğru okuyabilme
+  - Bölme işlemi sonucunu doğru hesaplama
+format:
+  giris_metni:
+    tur: 1 paragraflık görsel senaryo
+    uzunluk: Yaklaşık 3-5 cümle
+    kurallar:
+    - Senaryo, doğal bir bağlamda nesnelerin eşit şekilde dağıldığını açıklar.
+    - Her gruptaki nesne sayısı metinde belirtilmez.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde tüm gruplar eşit sayıda nesne içermelidir.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli.
+    zorunlu_bilesenler:
+    - Gruplar
+    - Eşit sayıda nesneler
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli sayıda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Görsele göre her grupta kaç nesne vardır?
+    - Aşağıdaki şekilde her sepette kaç havuç vardır?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 6
+      max: 20
+    her_adimda_kullanilan_sayi:
+    - 2
+    - 3
+    sonuc: 5
+  islem_siniri:
+    izinli_islemler:
+    - Eşit paylaştırma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Eşit paylaştırma ve anlama
+- Gruplandırma
+- Bölme sonucu bulma
+gorsel_tasarim_kurallari:
+  genel:
+  - Sayılması gereken unsurlar ayrı ayrı seçilebilecek netlikte olmalı.
+  - Eş grup veya eş dağılım gösteriliyorsa her grup aynı sayıda öğe içermeli.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+  sahne_ornekleri:
+  - Bahçede gruplar hâlinde elmalar
+  - Sınıfta gruplar hâlinde kalemler
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı.
+  icerik:
+  - Senaryo, nesnelerin eşit gruplar oluşturduğunu anlatmalı.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?' gibi soru cümlesiyle bitirmek.
+  - Senaryoda çözüm yöntemini ele veren ifadeler kullanmak.
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Soru kökü tam bir soru cümlesi olmalı
+  - '''Buna göre her grupta kaç elma vardır?'''
+  kabul_edilmeyen_yapilar:
+  - Soru kökünün soru ifadesi içermemesi
+dogru_cevap_kurali:
+  mantik:
+  - Eşit paylaştırmanın doğru hesaplanması
+  ornekler:
+  - gorsel_islem: 15 elma / 3 sepet = 5 elma
+    dogru_cevap: '5'
+    aciklama: Her sepet eşit sayıda elma içeriyor.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış gruplama veya eksik sayma
+  celdirici_tipleri:
+  - ad: Yanlış toplam
+    sablon: Gruplardaki nesne sayısı yanlış hesaplanmış.
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Nesnelerin eşit gruplar hâlinde olduğu bir bağlam yaz.'
+  - '2. Görsel tasarla: Her grup eşit sayıda nesne içerecek şekilde çizim yap.'
+  - '3. Soru kökü oluştur: Görseldeki eşit grupların içindeki nesne sayısını soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Görseldeki her gruptaki nesne sayısını hesapla.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+degisken_havuzlari:
+  kisiler:
+  - Ece
+  - Arda
+  - Mina
+  - Kerem
+  - Ali
+  - Zeynep
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+olasi_senaryolar:
+- id: S01
+  baslik: Bahçede Elma Toplama
+  metin_cekirdegi: Bahçede, çocuklar sepetleriyle elma topluyorlar. Sepetler eşit sayıda elma ile dolu.
+- id: S02
+  baslik: Sınıfta Kalem Paylaşımı
+  metin_cekirdegi: Sınıfta, öğrenciler kalemlerini paylaşıyorlar. Her öğrenci eşit sayıda kalem alıyor.
+- id: S03
+  baslik: Mutfakta Havuç Kesme
+  metin_cekirdegi: Mutfakta, çocuklar havuçları eşit parçalara kesiyorlar. Her tabak aynı sayıda havuç dilimi içeriyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Bahçede, çocuklar sepetleriyle elma topluyor. Sepetler eşit sayıda elma ile dolu.
+  gorsel_ornegi:
+    sahne: Bahçede gruplar hâlinde elmalar
+    islem: 15 elma / 3 sepet = 5 elma
+  soru_koku: Buna göre her sepette kaç elma vardır?
+  secenekler:
+  - A) 4
+  - B) 5
+  - C) 6
+  dogru_cevap: B
+  aciklama: Her sepet eşit sayıda elma içeriyor, bu nedenle her sepette 5 elma vardır.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  genel_tasarim_ilkeleri:
+  - Soru somut olmalıdır.
+  - Soru günlük yaşam temelli olmalıdır.
+  - Görsel, model, nesne ya da somut temsil desteği tercih edilmelidir.
+  - İşlem anlamını öne çıkarmalıdır.
+  gorsel_ve_modelleme_kurallari:
+  - Bölme sorularında grup, paylaşım, nesne sayısı gibi görsel dayanaklar güçlü biçimde kullanılmalıdır.
+  sayi_ve_islem_sinirlari:
+    bolme:
+      bolen_siniri:
+      - 2
+      - 3
+      - 4
+      - 5
+      sayi_siniri: 20
+      temel_anlam: Eşit paylaşım, gruplandırma
+      resmi_duzey: Kalansız bölme
+  dil_ve_anlatim_kurallari:
+  - İfadeler kısa, açık ve çocuk düzeyine uygun olmalıdır.
+  - Soyut, teknik, algoritmik ve yetişkin merkezli matematik dili kullanılmamalıdır.

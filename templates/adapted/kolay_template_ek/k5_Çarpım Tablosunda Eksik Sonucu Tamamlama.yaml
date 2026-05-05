@@ -1,0 +1,254 @@
+meta:
+  id: k05
+  ad: Çarpım Tablosunda Eksik Sonucu Tamamlama
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrencilerden, çarpım tablosundaki eksik çarpma sonucunu tamamlamaları beklenir. Bu kalıp, temel çarpma tablosuna alışmayı hedefler.
+  ana_beceri:
+  - Ritmik sayma
+  - Çarpma tablosunu tamamlama
+  - Çarpma işlemi mantığını anlama
+  temel_yanilgi_riski:
+  - Eksik çarpma sonucunu yanlış hesaplama
+  - Çarpım tablosunu yanlış okuma
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Tablodaki sayılar net ve okunabilir olmalı.
+  - Verilen çarpma işlemi açıkça belirtilmeli.
+  bu_kalipta_sabit_anlam: Çarpım tablosundaki ardışık ilişkilerin anlaşılması
+  bu_kalipta_olculen_bilinmeyen: Eksik çarpma sonucu
+  bu_kalipta_istenmeyen_anlam: Tablodaki sayılar arasında farklı bir işlem ilişkisi olduğu
+  yorumlama_kurali:
+  - Tabloyu doğru okuyabilme
+  - Eksik sonucu doğru hesaplama
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 3-5 cümle
+    kurallar:
+    - Senaryo, doğal bir bağlamda çarpma tablosunun kullanımını açıklar.
+    - Çarpma işlemi metinde belirtilmez.
+    - Senaryo, öğrencinin çarpım tablosunu anlama ve tamamlama becerisini geliştirmesine yardımcı olur.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde çarpım tablosunun bir kısmı verilmelidir.
+    - Eksik olan çarpma işlemi net bir şekilde gösterilmelidir.
+    - Tablodaki sayılar net ve karışmayacak şekilde yerleştirilmelidir.
+    - Görsel, öğrencinin çarpım tablosunu tamamlaması için açık bir ipucu sağlamalıdır.
+    zorunlu_bilesenler:
+    - Çarpım tablosu
+    - Eksik çarpma sonucu
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli sayıda', 'aşağıdaki tabloya göre', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Aşağıdaki tabloya göre eksik çarpma sonucu kaçtır?
+    - Görsele göre belirli çarpmanın sonucu nedir?
+    - Buna göre eksik olan çarpma sonucu kaçtır?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 1
+      max: 5
+    her_adimda_kullanilan_sayi:
+    - 2
+    - 3
+    - 4
+    sonuc: 20
+  islem_siniri:
+    izinli_islemler:
+    - Çarpma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Ritmik sayma
+- Çarpma tablosunu tamamlama
+- Çarpma mantığını anlama
+gorsel_tasarim_kurallari:
+  genel:
+  - Tablodaki sayılar net ve okunabilir olmalı; birbirini kapatmamalı ve üst üste binmemelidir.
+  - Eksik çarpma işlemi net bir şekilde gösterilmeli; eksik olan sonuç için boş bırakılan alan belirgin olmalıdır.
+  - Görsellerde bir şeyin sayısı belirtilmeyecekse görsel netliği sağlanmalıdır.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  - Çarpım tablosu, öğrencinin eksik sayıyı bulabileceği şekilde düzenlenmelidir.
+  nesne_tutarliligi:
+  - Her sayı tipi aynı boyutta ve görünümde olmalıdır.
+  - Sayılarda karışıklık yaratacak benzerlikler olmamalıdır.
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, çarpım tablosunun günlük yaşamda nasıl kullanılabileceğini anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Ali, çarpım tablosunu kullanarak markette aldığı ürünlerin toplamını hesaplıyor. Tabloyu incelerken bir çarpım sonucunun eksik olduğunu fark ediyor.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'çarpma işlemiyle bulabiliriz', 'toplayalım', 'şimdi bölme yapalım' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Soru kökü tam bir soru cümlesi olmalı
+  - Soru kökünde sayıyı doğrudan vermek yerine 'belirli sayıda', 'aşağıdaki tabloya göre', 'görsele göre' gibi ifadeler kullanılmalı
+  - '''Buna göre eksik olan çarpma sonucu kaçtır?'''
+  kabul_edilmeyen_yapilar:
+  - Soru kökünün soru ifadesi içermemesi veya eksiltili başlık gibi yazılması
+  - Soru kökünde sayıyı doğrudan yazarak görselden okunması gereken niceliği ele vermek
+  - '''Eksik sonuç'', ''çarpma sonucu'' gibi soru eki taşımayan başlık biçimleri'
+dogru_cevap_kurali:
+  mantik:
+  - Çarpım tablosundaki eksik sonucu doğru hesaplama
+  - Tablodaki ardışık ilişkileri doğru anlama
+  ornekler:
+  - gorsel_islem: 2 x 3 = ?
+    dogru_cevap: '6'
+    aciklama: Görselde verilen çarpım işlemi 2 x 3, sonucu 6'dır.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Eksik çarpma sonucunu yanlış hesaplama
+  - Tabloda yanlış sonuçla karıştırma
+  celdirici_tipleri:
+  - ad: Yanlış çarpım sonucu
+    sablon: Çarpım tablosundaki diğer sonuçlarla karıştırılarak yapılmış yanlış hesaplama.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Çarpım tablosunun bir günlük yaşam bağlamında kullanıldığı bir senaryo yaz.'
+  - '2. Görsel tasarla: Çarpım tablosunda eksik çarpma sonucu olacak şekilde bir bölüm oluştur.'
+  - '3. Soru kökü oluştur: Görseldeki eksik çarpma sonucunu soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Eksik çarpma sonucunu belirle.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ece
+  - Arda
+  - Duru
+  - Mina
+  - Kerem
+  - Elif
+  - Ali
+  - Zeynep
+  - Can
+  - Asya
+  - Baran
+  - İpek
+  - Toprak
+  - Lina
+  - Deniz
+  - Mert
+  - Ege
+  - Mustafa
+  - Nesrin
+  - Ömer
+  - Enes
+  - Koray
+  - Su
+  - Berk
+  - Hale
+  - İrem
+  - Jale
+  - Kaan
+  - Leyla
+  - Murat
+  - Naz
+  - Ozan
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - market
+  - okul
+  - ev
+  - sınıf
+  - oyun alanı
+olasi_senaryolar:
+- id: S01
+  baslik: Ali'nin Market Hesabı
+  metin_cekirdegi: Ali, markette alışveriş yaparken çarpım tablosunu kullanarak aldığı ürünlerin toplamını hesaplamak istiyor. Tabloyu incelerken bir çarpım sonucunun eksik olduğunu fark ediyor.
+- id: S02
+  baslik: Zeynep'in Ödev Çalışması
+  metin_cekirdegi: Zeynep, matematik ödevini yaparken çarpım tablosunu kullanıyor. Çarpım tablosunu tamamlarken bir işlemin sonucunun eksik olduğunu görüyor.
+- id: S03
+  baslik: Kerem'in Sınıf Etkinliği
+  metin_cekirdegi: Kerem, sınıfta çarpım tablosu etkinliği yaparken bir çarpma işleminin sonucunun eksik olduğunu fark ediyor. Tablodaki diğer işlemleri kullanarak eksik sonucu tamamlamaya çalışıyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Ali, markette alışveriş yaparken çarpım tablosunu kullanarak aldığı ürünlerin toplamını hesaplamak istiyor. Tabloyu incelerken bir çarpım sonucunun eksik olduğunu fark ediyor.
+  gorsel_ornegi:
+    sahne: Çarpım tablosu
+    islem: 2 x 3 = ?
+  soru_koku: Görsele göre eksik çarpma sonucu kaçtır?
+  secenekler:
+  - A) 5
+  - B) 6
+  - C) 7
+  dogru_cevap: B
+  aciklama: 2 x 3 işlemi, çarpım tablosuna göre 6'dır.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  konu: Çarpım Tablosunda Eksik Sonucu Tamamlama
+  hedef_islenen_beceri:
+  - Ritmik sayma
+  - Çarpma tablosunu tamamlama
+  - Çarpma mantığını anlama
+  ozel_tasima:
+    tasima_kurallari:
+    - Çarpma tablosu eksik sonuçları mantıksal olarak tamamlama
+    - Görseldeki eksik sonuçları tamamlayarak çarpma işlemini kavrayabilme
+  ozel_yasaklar:
+  - Çok basamaklı çarpma işlemleri
+  - Bilinmeyenli çarpma denklemleri

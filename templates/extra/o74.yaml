@@ -1,0 +1,140 @@
+# Gün İçinde Çoklu Artma-Azalma Günlüğü - 2. Sinif
+
+meta:
+  id: gun_ici_coklu_artma_azalma_gunlugu
+  ad: Gün İçinde Çoklu Artma-Azalma Günlüğü
+  sinif_seviyesi: 2
+  aciklama: 'Görselde sabah, öğle ve akşam kutuları ya da sıralı üç küçük sahne bulunmaktadır. Gün boyu nesne sayısının artma ve azalma durumunu anlatarak gün sonundaki toplam sayıyı bulmayı içeren soru kalıbı.
+
+    '
+  kaynak: gun_ici_coklu_artma_azalma_gunlugu.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: toplama_cikarma_sirasi
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: sira_ile_gorsel
+    structure:
+    - Bir gün içinde sabah, öğle ve akşam olayları içeren kısa bir senaryo yaz
+    - Senaryoda bir nesne grubu önce artmalı, sonra azalmalı
+    - Öğrenciden, gün sonundaki toplam sayıyı bulması istenmeli
+    - Görsel, olayların sırasını ve etkilerini net bir şekilde göstermeli
+  questions:
+  - slot: 1
+    type: gunluk_artma_azalma_sirasi
+    soru_kokleri:
+    - <b>Gün sonunda kaç nesne kalmıştır?</b>
+    - <b>Bu olaylar sonunda toplam nesne sayısı nedir?</b>
+    - <b>Gün sonundaki nesne sayısını bulunuz.</b>
+    - <b>Son durumda kaç nesne bulunmaktadır?</b>
+    - <b>Toplam nesne sayısı gün sonunda ne kadar olmuştur?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - toplama
+      - cikarma
+      - siralama
+      - analiz
+      - zaman_yonetimi
+      surec_bileseni: sozlu_bilgi_isleme
+format:
+  type: llm_generated_html
+  soru_koku: Gün içindeki olayların sırasına göre son nesne sayısını bulmayı isteyen soru.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_and_image
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: Gün sonunda doğru sayıyı veren seçenek
+  kurallar:
+  - Toplama ve çıkarma işlemleri doğru uygulanmalı
+  - Doğru cevap, tüm işlemleri ve sıralamayı eksiksiz içermeli
+  - Tek ve net bir doğru cevap olmalı
+distractors:
+  kurallar:
+  - Yanlış seçenekler yaygın hataları hedeflemeli
+  - 'Sıra hatası: İki değişim aynı yönde uygulanmış olabilir'
+  - Sadece son olay dikkate alınarak yapılan hata
+  - Ara toplamı doğru bulup son adımı yanlış yapan seçenek
+  yasaklar:
+  - Bariz saçma veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Öğrenci yalnız tek bir olaydan yola çıkarak cevaba ulaşmamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Görselde sabah, öğle ve akşam olarak olaylar sırasıyla gösterilmeli
+    - Her olayın etkisi net bir şekilde görselde yer almalı
+    - Görsel, öğrenciye olayların sırasını ve etkisini anlamada yardımcı olmalı
+    - Öğrenci, görselle ilişkili doğru sıralamayı belirlemeli
+    yasaklar:
+    - Görselde doğru cevabı belirten ek işaret veya metin bulunmamalı
+    - Çok karmaşık veya dikkat dağıtıcı arka plan olmamalı
+    stil: sira_ile_gorsel_takip
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her şık yalnızca görselden oluşmalı
+    - A, B ve C etiketleri seçeneklerin dışında yer alabilir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Günlük olayların sırasını takip ederek toplama ve çıkarma işlemlerini uygulama
+  tema_siniri: Yalnızca toplama, çıkarma ve işlem sırası odaklı olmalı
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - zaman
+    - sira
+    - nesne
+    - artma
+    - azalma
+    - günlük
+    - olay
+    beceriler:
+    - toplama
+    - cikarma
+    - siralama
+    - analiz
+    - zaman_yonetimi
+    - problemi_cozme
+  yasaklar:
+  - Çarpma, bölme veya ileri düzey matematik işlemleri
+  - Soyut ve görselsiz tanımlar
+  - 2. sınıf seviyesini aşan terminoloji
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - cikarma
+  - zaman
+  - sira
+  - nesne
+  - artma
+  - azalma
+  - günlük
+  - olay
+  beceriler:
+  - toplama
+  - cikarma
+  - siralama
+  - analiz
+  - zaman_yonetimi
+  soru_islemleri:
+  - dogru_sirayi_bulma
+  - islem_sirasini_takip_etme
+  - sonucu_hesaplama

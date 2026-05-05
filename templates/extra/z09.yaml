@@ -1,0 +1,132 @@
+# Çarpmanın Değişme Özelliğinden Eşitlik Kur - 2. Sinif
+
+meta:
+  id: z09_carpmanin_degisme_ozelliginden_esitlik_kur
+  ad: Çarpmanın Değişme Özelliğinden Eşitlik Kur
+  sinif_seviyesi: 2
+  aciklama: Öğrencilerden, çarpmanın değişme özelliğini kullanarak iki farklı yerleşim düzeninde aynı toplamı veren eşitliği belirlemeleri beklenir. Bu kalıp, çarpmanın değişme özelliğini ve eşitlik kavramını pekiştirmeyi amaçlar.
+  kaynak: z09_Carpmanin_Degisme_Ozelliginden_Esitlik_Kur.yaml
+  frequency: Medium
+  difficulty: zor
+context:
+  type: carpmanin_degisme_ozelliginden_esitlik_kur
+  question_count: 1
+  generation:
+    word_count_min: 30
+    word_count_max: 65
+    image_type: cift_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryoda ya da gorselde ayni sonuca ulasan iki farkli cozum yontemi sunulmali
+    - Metin, gorselden okunmasi gereken kritik esitligi dogrudan soylememeli
+    - Gorsel, cozumun ana veri kaynagi olmali
+    - Soru koku, "Aşağıdaki şekilde görülen düzenler hangi eşitlikle ifade edilebilir?" benzeri tek cumlelik bir yapi tasimali
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+  questions:
+  - slot: 1
+    type: carpmanin_degisme_ozelliginden_esitlik_kur
+    soru_kokleri:
+    - Aşağıdaki şekilde görülen düzenler hangi eşitlikle ifade edilebilir?
+    - Görselle sunulan iki farklı düzen hangi çarpma işlemi eşitliğini gösterir?
+    - Buna göre hangi çarpma işlemi bu iki düzeni eşit kılar?
+    beceri:
+      katman: MAT.2.3.5
+      bilesenler:
+      - carpmanin_degisme_ozelligi
+      - esitlik_kavrami
+      - islem_eslestirme
+      - gorselden_esitlik_bulma
+      surec_bileseni: islem_ve_esitlik_kurabilme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. "Aşağıdaki şekilde görülen düzenler hangi eşitlikle ifade edilebilir?" benzeri bir istem tasimali.
+  paragraph:
+    required: true
+    word_count_min: 30
+    word_count_max: 65
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 7
+    correct_count: 1
+dogru_cevap:
+  tanim: Çarpmanın değişme özelliğini ve eşitliği doğru tanıyan seçenek
+  kurallar:
+  - Çarpma işlemlerinin doğru eşleştirilmesi
+  - Görseldeki düzenlerin doğru sayılması
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Yanlış işlem eşleştirme
+  - İşlem değişme özelliğini yanlış kullanma
+  - Sayılarla eşitliği bozan ifadeler içermeli
+  - Yanlış seçenekler öğrencinin düşebileceği gerçek hatalara dayanmalı
+  - Yanlış seçenekler doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+  - Bariz saçma, bağlamsız ya da işlem mantığıyla ilgisiz seçenek üretilmemeli
+  - Birden fazla yanlış seçenek aynı hatayı tekrar etmemeli
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Görsel ilkokul düzeyine uygun, sade ve anlaşılır olmalı
+    - İki farklı düzen açıkça ve karışmayacak biçimde gösterilmeli
+    - Her düzenin eşit olduğu çarpma işlemi görselle desteklenmeli
+    - Sayılması ya da karşılaştırılması gereken ana ögeler net seçilebilmeli
+    - Görsel, soruda hedeflenen işlem ya da ilişkiyi bire bir karşılamalı
+    - Görselde düzenler, eşitliği sağlayan değerler açıkça yer almalı
+    yasaklar:
+    - Görselin içinde veya üstünde cevabı ele veren işlem, sonuç ya da ipucu yazılmamalı
+    - Sayılması gereken ana ögeler dekoratif kalabalık içinde kaybolmamalı
+    - Fotogerçekçi, karmaşık veya yetişkinlere hitap eden bir görsel dil kullanılmamalı
+    - Görsel ile metin arasında sayı, nesne veya ilişki çelişkisi bulunmamalı
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Seçenekler yalnızca metin, sayı ya da işlem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Öğrencilerden, çarpmanın değişme özelliğini kullanarak iki farklı yerleşim düzeninde aynı toplamı veren eşitliği belirlemeleri beklenir. Bu kalıp, çarpmanın değişme özelliğini ve eşitlik kavramını pekiştirmeyi amaçlar.
+  tema_siniri: Yalnızca 2. sınıf düzeyinde çarpma ve eşitlik ilişkisi kurma, değişme özelliği, işlem eşleştirme, görselden eşitlik bulma odakları korunmalı.
+  izinli_icerik:
+    kavramlar:
+    - carpmanin_degisme_ozelligi
+    - esitlik_kavrami
+    - islem_eslestirme
+    - gorselden_esitlik_bulma
+  yasaklar:
+  - 3 basamaklı ve daha büyük sayılarla ileri düzey işlem zincirleri
+  - Kalanlı hesaplama, karmaşık cebir işlemleri veya üst sınıf düzeyindeki işlem teknikleri
+  - 2. sınıf düzeyini aşan soyut cebir dili, sembolik ispat ya da formal tanımlar
+  - Görsel olmadan çözüme ulaştıran açık sonuç, işlem veya sayı bilgisini metinde vermek
+  - Gereksiz veri yükü oluşturan çok adımlı ve dikkat dağıtıcı problem kurguları
+izinli_icerikler:
+  kavramlar:
+  - carpmanin_degisme_ozelligi
+  - esitlik_kavrami
+  - islem_eslestirme
+  - gorselden_esitlik_bulma
+  beceriler:
+  - carpmanin_degisme_ozelligi
+  - esitlik_kavrami
+  - islem_eslestirme
+  - gorselden_esitlik_bulma
+  soru_islemleri:
+  - carpmanin_degisme_ozelligi_kullanma
+  - gorselden_duzenleri_karsilastirma
+  - dogru_esitligi_bulma

@@ -1,0 +1,147 @@
+# Hangi Öğrenci Doğru Eşitliği Kurdu? - 2. Sinif
+
+meta:
+  id: hangi_ogrenci_dogru_esitligi_kurdu
+  ad: Hangi Öğrenci Doğru Eşitliği Kurdu?
+  sinif_seviyesi: 2
+  aciklama: 'Görselde farklı eşitlik cümleleri kuran öğrenciler arasından doğru modeli bulma sorusu. Öğrenciden hangi eşitliğin doğru olduğunu görsele göre seçmesi istenir.
+
+    '
+  kaynak: hangi_ogrenci_dogru_esitligi_kurdu.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: esitlik_dogrulama
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: ortak_gorsel
+    structure:
+    - Bir sınıfta öğretmen, tahtada gösterilen nesnelerle ilgili üç öğrenciden eşitlik kurmalarını ister
+    - Her öğrenci tahtadaki nesneler hakkında farklı bir eşitlik yazar
+    - Öğretmen doğru eşitliği bulan öğrenciyi sorar
+    - Senaryoda öğrencilerin adı ve yazdıkları eşitlik belirtilir; doğru eşitlik açıkça verilmez
+    - Görselde üç öğrencinin konuşma balonları ve tahtadaki nesneler gösterilir
+    kurallar:
+    - 2. sınıf seviyesinde ve eşitlik kavramlarına uygun olmalı
+    - Görselde üç öğrenci ve tahtada gösterilen nesneler yer almalı
+    - Her öğrenci bir eşitlik cümlesi kurmalı
+    - Öğrencilerden biri doğru eşitliği kurmalı
+    - Yanlış olan eşitlikler öğrencilerin yaygın hatalarına dayanmalı
+  questions:
+  - slot: 1
+    type: esitlik_dogrulama
+    soru_kokleri:
+    - <b>Bu öğrencilerden hangisi doğru eşitliği kurmuştur?</b>
+    - <b>Görsele göre hangi öğrenci doğru eşitliği yazmıştır?</b>
+    - <b>Doğru eşitlik hangi öğrencinin yazdığındadır?</b>
+    - <b>Hangi eşitlik doğru ifade edilmiştir?</b>
+    - <b>Öğrencilerin yazdığı eşitliklerden hangisi doğrudur?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - gorsel_okuma
+      - esitlik_kurulumu
+      - yorumlama
+      - analiz
+      surec_bileseni: bilgiyi_degerlendirme
+format:
+  type: llm_generated_html
+  soru_koku: Görseldeki tahtaya bakarak doğru eşitliği kuran öğrenciyi seçiniz.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: image_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: Tahtadaki nesnelere göre doğru eşitliği yazan ve görsel ile uyumlu tek öğrenci
+  kurallar:
+  - 'KRITIK: Doğru cevapta hem eşitlik hem de görsel uyumu eksiksiz olmalı'
+  - Doğru cevap tek ve net olmalı
+  - Öğrenci, eşitlik kavramını anlayarak ve görsele bakarak sonuca ulaşmalı
+distractors:
+  kurallar:
+  - Yanlış seçenekler öğrencinin yaygın hatalarından birine dayanmali
+  - Sonuç doğru ama eşitlik yanlış kurulur
+  - Eşitlik görünüme göre değerlendirilir
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz saçma veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Seçeneklerdeki eşitlik cümleleri kısa ve net olmalı
+  - Öğrenci, tek bir kelimeye bakarak cevap verebilecek kadar kolay ipucu almamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 3 seçenekten oluşan bir görsel düzen kurulmalı
+    - Her seçenek öğrenciye ait bir eşitlik cümlesi içermeli
+    - Görsel, tahtadaki nesneleri ve öğrencilerin konuşma balonlarını göstermeli
+    - Öğrencilerin yazdığı eşitlikler net ve ayırt edilebilir olmalı
+    - Doğru cevabı gösteren ek işaret, tik, vurgu ya da metin bulunmamalı
+    - Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Görsellerde dikkat dağıtıcı ögeler bulunmamalı
+    - Öğrenci, tek bir nesneye bakarak veya basit bir ipucuyla doğru cevabı bulmamalı
+    stil: esitlik_dogrulama
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her şık yalnızca görselden oluşmalı
+    - A, B ve C etiketleri seçeneklerin dışında yer alabilir; seçenek görselinin içinde yazı bulunmamalı
+    - Seçenek görselleri aynı ölçek ve aynı sunum biçimiyle verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Çarpma ve bölme işlemleri ile eşitlik kavramını görsel ve metinle ilişkilendirme
+  tema_siniri: Yalnızca çarpma, bölme, eşitlik ve temel aritmetik odaklı içerik
+  izinli_icerik:
+    kavramlar:
+    - eşitlik
+    - çarpma
+    - bölme
+    - aritmetik
+    - görsel
+    - model
+    - doğru
+    - yanlış
+    beceriler:
+    - eşitlik kurma
+    - görsel okuma
+    - yorumlama
+    - analiz etme
+    - doğru seçme
+  yasaklar:
+  - Soyut ve görselsiz matematik tanımları
+  - 2. sınıf düzeyini aşan terminoloji
+  - Birden fazla kazanım alanını gereksiz yere birleştirme
+izinli_icerikler:
+  kavramlar:
+  - eşitlik
+  - çarpma
+  - bölme
+  - görsel
+  - model
+  - doğru
+  - yanlış
+  beceriler:
+  - gorsel_okuma
+  - esitlik_kurma
+  - yorumlama
+  - analiz
+  - dogru_secme
+  soru_islemleri:
+  - dogru_esitligi_secme
+  - gorselle_eslestirme
+  - yanlis_secimi_ayiklama

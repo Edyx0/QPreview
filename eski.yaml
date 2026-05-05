@@ -1,0 +1,318 @@
+# [KALIP_ADI].yaml
+# [BOLUM_ADI]
+#
+# FORMAT: [format açıklaması]
+# [Kalıp hakkında detaylı açıklama yorumları]
+
+soru_kalibi:
+  meta:
+    id: "[snake_case_kalip_id]"
+    ad: "[Kalıp Adı]"
+    ders: "İlkokul Matematik"
+    sinif: 2
+    tema: "3. Tema: İşlemlerden Cebirsel Düşünmeye"
+    kazanim_odagi:
+      - "[MAT.2.2.X]"
+    soru_turu: "Çoktan seçmeli"
+    zorluk: "[Kolay/Orta/Zor]"
+    secenek_sayisi: 3
+    dogru_cevap_sayisi: 1
+
+  kalip_tanimi:
+    ozet: "[Kalıbın ne ölçtüğünü anlatan 2-3 cümle]"
+    ana_beceri:
+      - "[beceri 1]"
+      - "[beceri 2]"
+      - "[beceri 3]"
+      - "[beceri 4]"
+    temel_yanilgi_riski:
+      - "[yanılgı 1]"
+      - "[yanılgı 2]"
+      - "[yanılgı 3]"
+
+  anlam_netligi_kurallari:
+    zorunlu: true
+    genel_kural:
+      - "[kural 1]"
+      - "[kural 2]"
+    bu_kalipta_sabit_anlam: "[sabit anlam]"
+    bu_kalipta_olculen_bilinmeyen: "[ölçülen bilinmeyen]"
+    bu_kalipta_istenmeyen_anlam: "[istenmeyen anlam]"
+    yorumlama_kurali:
+      - "[yorum kuralı 1]"
+      - "[yorum kuralı 2]"
+
+  format:
+    giris_metni:
+      tur: "1 paragraflık doğal senaryo"
+      uzunluk: "Yaklaşık 4-6 cümle"
+      kurallar:
+        - "[senaryo kuralı 1]"
+        - "[senaryo kuralı 2]"
+        - "[senaryo kuralı 3]"
+        - "[Görselden çıkarılması beklenen detayları metinde verme.]"
+    gorsel:
+      zorunlu: true
+      kurallar:
+        - "[görsel kuralı 1]"
+        - "[görsel kuralı 2]"
+        
+      zorunlu_bilesenler:
+        - "[bileşen 1]"
+        - "[bileşen 2]"
+    soru_koku:
+      ozellik:
+        - "[özellik 1]"
+        - "[özellik 2]"
+      ornek_sablonlar:
+        - "[örnek soru kökü 1]"
+        - "[örnek soru kökü 2]"
+    secenekler:
+      bicim: "A) B) C)"
+      kurallar:
+        - "[seçenek kuralı 1]"
+        - "[seçenek kuralı 2]"
+
+  kalip_ozel_sinirlar:
+    sayi_alani:
+      baslangic_sayisi:
+        min: 0
+        max: 0
+      her_adimda_kullanilan_sayi:
+        - 0
+      sonuc: 0
+    islem_siniri:
+      izinli_islemler:
+        - "[işlem 1]"
+      resmi_duzey: "[düzey]"
+
+  olculen_beceriler:
+    - "[beceri 1]"
+    - "[beceri 2]"
+    - "[beceri 3]"
+
+  gorsel_tasarim_kurallari:
+    genel:
+      - "[genel kural 1]"
+      - "[genel kural 2]"
+      - "Görselde kaç tane ürün oluşturulacağı direkt sorudan çekilsin. Sorudaki kadar ürün oluşturulsun, ne fazla ne az."
+      - "Çok sayıda ürün varsa öbek veya yığın halinde gösterilsin."
+      - "Görseldeki ürün miktarı, sorunun aritmetik mantığını tam yansıtmalıdır: Örneğin 10 kitabı olup 4'ünü veriyorsa; görselde masada kalan 6 kitap ve verilen 4 kitap olmak üzere toplam 10 kitap eksiksiz çizilmeli/ifade edilmelidir."
+      - "Çok sayıda aynı nesne gerektiğinde her nesneyi tek tek çizmek yerine öbek/sembolik grup gösterimi kullanılmalıdır."
+      - "Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir."
+    nesne_tutarliligi:
+      - "[tutarlılık kuralı 1]"
+      - "[tutarlılık kuralı 2]"
+    sahne_ornekleri:
+      - "[sahne 1]"
+      - "[sahne 2]"
+
+  senaryo_yazim_kurallari:
+    dil:
+      - "[dil kuralı 1]"
+      - "[dil kuralı 2]"
+    icerik:
+      - "[içerik kuralı 1]"
+      - "[içerik kuralı 2]"
+    yasaklar:
+      - "[yasak 1]"
+      - "[yasak 2]"
+
+  soru_yazim_kurallari:
+    kisa_soru_koku_zorunlulugu: true
+    kabul_edilen_soru_kokleri:
+      - "[kabul edilen kök 1]"
+      - "[kabul edilen kök 2]"
+    kabul_edilmeyen_yapilar:
+      - "[kabul edilmeyen yapı 1]"
+      - "[kabul edilmeyen yapı 2]"
+
+  dogru_cevap_kurali:
+    mantik:
+      - "[mantık kuralı 1]"
+      - "[mantık kuralı 2]"
+    ornekler:
+      - gorsel_islem: "[örnek işlem]"
+        dogru_cevap: "[doğru cevap]"
+        aciklama: "[açıklama]"
+
+  celdirici_uretme_kurallari:
+    temel_prensip:
+      - "[prensip 1]"
+      - "[prensip 2]"
+    celdirici_tipleri:
+      - ad: "[tip adı]"
+        sablon: "[örnek]"
+    yasak_celdiriciler:
+      - "[yasak 1]"
+      - "[yasak 2]"
+
+  uretim_algoritmasi:
+    adimlar:
+      - "1. [adım 1]"
+      - "2. [adım 2]"
+      - "3. [adım 3]"
+      - "4. [adım 4]"
+      - "5. [adım 5]"
+      - "6. [adım 6]"
+      - "7. [adım 7]"
+      - "8. [adım 8]"
+      - "9. [adım 9]"
+      - "10. [adım 10]"
+
+  degisken_havuzlari:
+    kisiler:
+      - "Ece"
+      - "Arda"
+      - "Duru"
+      - "Mina"
+      - "Kerem"
+      - "Elif"
+      - "Ali"
+      - "Zeynep"
+      - "Can"
+      - "Asya"
+      - "Baran"
+      - "İpek"
+      - "Toprak"
+      - "Lina"
+      - "Deniz"
+      - "Mert"
+    nesneler:
+      - "[nesne 1]"
+      - "[nesne 2]"
+      - "[nesne 3]"
+      - "[nesne 4]"
+      - "[nesne 5]"
+      - "[nesne 6]"
+      - "[nesne 7]"
+      - "[nesne 8]"
+    mekanlar:
+      - "[mekan 1]"
+      - "[mekan 2]"
+      - "[mekan 3]"
+      - "[mekan 4]"
+      - "[mekan 5]"
+      - "[mekan 6]"
+
+  olasi_senaryolar:
+    - id: "S01"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S02"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S03"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S04"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S05"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S06"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S07"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S08"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S09"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S10"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S11"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S12"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S13"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S14"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S15"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S16"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S17"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S18"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S19"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S20"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S21"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S22"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S23"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S24"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S25"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S26"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S27"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S28"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S29"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+    - id: "S30"
+      baslik: "[senaryo başlığı]"
+      metin_cekirdegi: "[4-6 cümle senaryo metni]"
+
+  ornek_soru_iskeleti:
+    senaryo_ornegi: "[örnek senaryo metni]"
+    gorsel_ornegi:
+      sahne: "[sahne açıklaması]"
+      islem: "[örnek işlem veya görsel açıklama]"
+    soru_koku: "[örnek soru kökü]"
+    secenekler:
+      - "A) [seçenek]"
+      - "B) [seçenek]"
+      - "C) [seçenek]"
+    dogru_cevap: "[harf]"
+    aciklama: "[açıklama]"
+
+  kalite_kontrol_listesi:
+    - "[kontrol 1]"
+    - "[kontrol 2]"
+    - "[kontrol 3]"
+    - "[kontrol 4]"
+    - "[kontrol 5]"
+    - "[kontrol 6]"
+    - "[kontrol 7]"
+    - "[kontrol 8]"
+    - "[kontrol 9]"
+    - "[kontrol 10]"
+    - "[kontrol 11]"
+    - "[kontrol 12]"
+    - "[kontrol 13]"
+
+# TYMM ORTAK KURALLAR (bu bölüm otomatik eklenir)

@@ -1,0 +1,150 @@
+# İşlem Ailesine Ait Olmayan Kartı Bulma - 2. Sinif
+
+meta:
+  id: islem_ailesine_ait_olmayan_karti_bulma
+  ad: İşlem Ailesine Ait Olmayan Kartı Bulma
+  sinif_seviyesi: 2
+  aciklama: 'Görselde yer alan çarpma ve bölme ya da toplama ve çıkarma kartlarından işlem ailesine ait olmayanı bulmaya yönelik soru. Öğrencinin işlem ilişkisini fark etme yeteneğini geliştirir.
+
+    '
+  kaynak: islem_ailesine_ait_olmayan_karti_bulma.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: islem_ailesi_bulma
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: ortak_gorsel
+    structure:
+    - Bir sınıf ortamında öğrencilerin işlem kartlarıyla oynayarak bir işlem ailesi oluşturdukları anlatılmalı
+    - Öğrencilerin doğru işlem ailesi kurmaya çalışırken karışan yanlış bir kart olduğu vurgulanmalı
+    - Görselde aynı sayıların kullanıldığı çarpma ve bölme ya da toplama ve çıkarma işlemleri gösterilmeli
+    - Öğrenciden işlem ailesine uymayan kartı seçmesi istenmeli
+    kurallar:
+    - 2. sınıf seviyesine uygun olmalı
+    - Küçük sayılar kullanılmalı
+    - İşlem ailesi basit ve anlaşılır olmalı
+    - Çeldiriciler aynı sayıları kullanarak yanlış yönlendiren işlemlerden seçilmeli
+  questions:
+  - slot: 1
+    type: islem_ailesine_ait_olmayan_karti_bulma
+    soru_kokleri:
+    - <b>Bu kart grubundan aileye ait olmayan hangisidir?</b>
+    - <b>İşlem ailesine uymayan kartı seçiniz.</b>
+    - <b>Hangi işlem, verilen işlem ailesine ait değildir?</b>
+    - <b>Yanlış işlem kartını bulur musun?</b>
+    - <b>İşlem grubuna karışan yanlış kart hangisidir?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - islem_tanimlama
+      - islem_iliskisi
+      - sonuc_kontrolu
+      - fark_etme
+      surec_bileseni: bilgiyi_cikartma
+format:
+  type: llm_generated_html
+  soru_koku: Kısa, tek cümlelik soru kökü. İşlem ailesine uymayan kartı seçmeyi isteyen yapı.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 4
+    labels:
+    - A
+    - B
+    - C
+    - D
+    style: image_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: İşlem ailesine ait olmayan tek işlem kartı
+  kurallar:
+  - 'KRITIK: Doğru cevap, işlem ailesine ait olmayan tek kart olmalı'
+  - Yanlış işlem kartı, diğer kartlarla aynı sayı setini kullanmalı ama farklı sonuç vermeli
+  - Doğru cevap net ve tek olmalı
+  - Öğrenci, işlem ilişkilerini inceleyerek yanlışı fark etmeli
+distractors:
+  kurallar:
+  - Yanlış seçenekler, öğrencilerin yaygın hatalarından birine dayanmali
+  - 'Yanlış işlem: Aynı sayılarla ama yanlış sonuç veren işlem'
+  - 'Yanlış yön: Çarpma yerine bölme ya da toplama yerine çıkarma gibi yanlış yönlü işlem'
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz saçma veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Seçeneklerde kullanilan sayı seti değişmemeli
+  - Öğrenci yalnız tek bir işleme bakarak cevap verebilecek kadar kolay ipucu almamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 4 seçenekten oluşan bir görsel düzen kurulmalı
+    - Her seçenek, ortak sayı setiyle işlem içermeli
+    - Seçeneklerde aynı sayı seti kullanılmalı; yalnızca işlem türü farkı olmalı
+    - İşlemler net ve ayırt edilebilir modeller olarak çizilmeli
+    - Her seçenek kendi içinde ayrı ve net bir şekilde sunulmalı
+    - Doğru cevabı gösteren ek işaret, tik, vurgu ya da metin bulunmamalı
+    - Görsel sade, çocuk dostu ve 2. sınıf düzeyine uygun olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Farklı sayı setleri kullanılmamalı
+    - İşlemlerin renk, doku veya büyüklük farkı doğru cevabı ele verecek şekilde kullanılmamalı
+    - Aşırı karmaşık arka plan veya dikkat dağıtıcı öğeler bulunmamalı
+    - Seçeneklerde farklı işlem setleri kullanılmamalı
+    stil: islem_ailesi_gorsel
+    boyut: orta
+  sik_gorseli:
+    gerekli: true
+    kurallar:
+    - Her şık yalnızca görselden oluşmalı
+    - A, B, C, D etiketleri seçeneklerin dışında yer alabilir; seçenek görselinin içinde yazı bulunmamalı
+    - Seçenek görselleri aynı ölçek ve aynı sunum biçimiyle verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: İşlem ilişkilerini fark etme ve işlem sonucunu doğrulama becerisinin geliştirilmesi
+  tema_siniri: Yalnızca çarpma, bölme, toplama ve çıkarma işlemlerine odaklanılmalı
+  izinli_icerik:
+    kavramlar:
+    - çarpma
+    - bölme
+    - toplama
+    - çıkarma
+    - işlem ailesi
+    - doğru sonuç
+    - yanlış sonuç
+    beceriler:
+    - işlem_tanimlama
+    - islem_iliskisi
+    - sonuc_kontrolu
+    - fark_etme
+    - cozumleme
+  yasaklar:
+  - Kesirlerle işlemler
+  - Standart ölçü birimleri ile işlemler
+  - Soyut matematik kavramları
+  - 2. sınıf düzeyini aşan terminoloji
+  - Birden fazla öğrenme alanını gereksiz yere aynı soruda yükleme
+izinli_icerikler:
+  kavramlar:
+  - çarpma
+  - bölme
+  - toplama
+  - çıkarma
+  - işlem ailesi
+  beceriler:
+  - islem_tanimlama
+  - islem_iliskisi
+  - sonuc_kontrolu
+  - fark_etme
+  - cozumleme
+  soru_islemleri:
+  - yanlis_islemi_bulma
+  - islem_ailesini_kontrol_etme
+  - sonuc_dogrulama
+  - islem_iliskisini_anlama

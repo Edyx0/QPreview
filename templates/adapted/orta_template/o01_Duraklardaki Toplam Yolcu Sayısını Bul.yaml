@@ -1,0 +1,220 @@
+# Duraklardaki Toplam Yolcu Sayısını Bul - 2. Sinif
+
+meta:
+  id: duraklardaki_toplam_yolcu_sayisini_bul
+  ad: Duraklardaki Toplam Yolcu Sayısını Bul
+  sinif_seviyesi: 2
+  aciklama: Öğrenciler, görsel üzerinde her durakta eklenen kişi sayısını takip ederek ritmik sayma ve çarpma ile toplam yolcu sayısını bulur.
+  kaynak: o01_Duraklardaki Toplam Yolcu Sayısını Bul.yaml
+  frequency: Medium
+context:
+  type: duraklardaki_toplam_yolcu_sayisini_bul
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryo, doğal bir bağlamda nesnelerin eşit şekilde dağıldığını açıklar.
+    - Her gruptaki nesne sayısı metinde belirtilmez.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Üst metin, görsel olmadan çözüme ulaştıracak açık sayı, işlem ya da sonuç bilgisi vermemeli; görsele atıf yapan ifadeler tercih edilmelidir.
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+    - Senaryo cümleleri doğal akışla bağlanmalı.
+    - Basit ve anlaşılır dil kullanılmalı.
+    - Cümleler kısa ve net olmalı.
+  questions:
+  - slot: 1
+    type: duraklardaki_toplam_yolcu_sayisini_bul
+    soru_kokleri:
+    - Verilen duraklarda toplam kaç yolcu vardır?
+    - Görseldeki duraklarda toplam kaç kişi eklenmiştir?
+    - Toplam kaç yolcu vardır?
+    beceri:
+      katman: MAT.2.2.3
+      bilesenler:
+      - ritmik_sayma
+      - carpma_islemi
+      - toplami_bulma
+      - gorsel_takip
+      - gorsel_okuma
+      surec_bileseni: bilgiyi_cikartma
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. Gorsel ve verilen bilgilere gore dogru secenegin bulunmasini ister.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: Duraklardaki Toplam Yolcu Sayısını Bul sorusunda istenen durumu dogru karsilayan secenek
+  kurallar:
+  - Her duraktaki yolcu sayısı çarpılarak toplanır.
+  - Toplam yolcu sayısı doğru verilmelidir.
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - Yanlış ritmik sayma sonuçları oluştur.
+  - Bir duraktaki yolcu sayısını seçenek yap.
+  - Yanlış ritmik sayma
+  yasaklar:
+  - Doğru cevabın tekrar edilmesi
+  - Alakasız sayılar
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Görseller ilkokul seviyesine uygun, sade, sıcak ve ilüstrasyon tarzında hazırlanmalı; fotogerçekçi, karmaşık veya yetişkinlere hitap eden görsel diller kullanılmamalıdır.
+    - Görselde tüm gruplar eşit sayıda nesne içermelidir.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli.
+    - Soruda sorulan toplam ya da sayılması beklenen nicelik görselde bire bir mevcut olmalıdır.
+    - Metinde eylemi yapan varlık ile sayılan ana nesne birbirine bağlıysa görselde bu ilişki açıkça gösterilmelidir; yalnızca çocukları ya da yalnızca balonları çizmek yeterli değildir.
+    - Soruda sayılması istenen ana nesne görselde yalnızca çözüm için gerekli sayıda bulunmalıdır.
+    - Görsel, soruda hedeflenen işlemi bire bir karşılamalı ve hedef işlem yapısından sapmamalıdır.
+    - Görselin içinde veya üstünde soru metni, çözüm açıklaması, işlem adımı, ipucu ya da cevabı ele veren herhangi bir yazı yer almamalıdır.
+    - Duraklar net bir şekilde gösterilmeli.
+    yasaklar:
+    - Baslangic sayisi, ara sonuc, dogru islem veya dogru cevabi yazmak
+    - Sik harflerini isaretlemek
+    - Görselin içinde veya üstünde soru metnini, çözümü, işlem adımlarını ya da cevabı ele veren herhangi bir yazıyı göstermek.
+    - Aynı yolcu grubunu üst sıra ve alt sıra gibi iki ayrı sayılabilir düzen halinde tekrar göstermek.
+    - Metinde grup sayısı, nesne sayısı, başlangıç-sonuç miktarı, adım sayısı veya doğru işlem gibi çözümü doğrudan veren bilgileri birlikte vermek.
+    - Görselde toplama, çıkarma, çarpma, bölme, eşittir ifadesi veya sonucu ele veren başka bir işlem gösterilmemelidir.
+    - Arka plan tahtası, pano, afiş, kart, konuşma balonu veya benzeri alanlarda çözümü ima eden sayılar kullanılmamalıdır.
+    - Sayılması gereken ana nesnelerin adedi rakamla yazılmamalı; öğrenci nesneleri görselden tek tek veya grup yapısından yararlanarak belirlemelidir.
+    - Sorunun hedefi nesne saymak, fark bulmak veya eş grubu okumaksa görselde yalnızca sayılacak nesneler ve ilişkiyi kuran bağlam yer almalıdır.
+    - Kalabalık sahnelerde çözümü doğrudan vermeyen nötr etiketler kullanılabilir.
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - carpma
+  - ritmik sayma
+  - gorsel model
+  - somut temsil
+  beceriler:
+  - ritmik_sayma
+  - carpma_islemi
+  - gorsel_okuma
+  - toplami_bulma
+  - gorsel_takip
+  soru_islemleri:
+  - duraklardaki_toplam_yolcu_sayisini_bul
+  - gorselden_bilgi_cikarma
+  - dogru_secenegi_bulma
+
+zorluk_seviyesi: orta
+
+varyant:
+  - ad: Durak Eklemelerini Takip Etme
+    aciklama: Her durakta ayni sayida yolcu eklendigi bir duzende toplam yolcu sayisi seceneklerden bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Ritmik Sayma ile Sonuca Gitme
+    aciklama: Durak sayisi arttikca ayni miktarda artan yolcu sayisi ritmik sayma mantigiyla secmeli olarak sorulur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Durak ve Yolcu Iliskisini Kurma
+    aciklama: Durak sayisi ile her durakta binen kisi sayisi arasindaki iliskiyi kurup toplam bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Benzer Ulasim Senaryosu
+    aciklama: Otobus yerine farkli bir ulasim baglaminda ayni toplama mantigini koruyan ozgun bir varyant uretilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

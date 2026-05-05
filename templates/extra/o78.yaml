@@ -1,0 +1,126 @@
+# Alt Limit Üstü Küçük Toplamı Kurma - 2. Sinif
+
+meta:
+  id: alt_limit_ustu_kucuk_toplami_kurma
+  ad: Alt Limit Üstü Küçük Toplamı Kurma
+  sinif_seviyesi: 2
+  aciklama: 'İki basamaklı sayı kartlarından iki tanesini seçerek belli bir sayıyı geçecek en küçük toplamı bulma sorusu. Öğrenci, hangi iki kartı seçmesi gerektiğini ve toplamın kaç olduğunu belirler.
+
+    '
+  kaynak: alt_limit_ustu_kucuk_toplami_kurma.yaml
+  frequency: Medium
+  difficulty: orta
+context:
+  type: sayi_karti_secme
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 75
+    image_type: sayi_karti_gorsel
+    structure:
+    - Bir sınıfta sayılarla ilgili bir oyun oynanırken, öğrencinin iki basamaklı sayı kartları arasından seçim yapması gerektiği bir senaryo yaz
+    - Senaryoda öğrencinin belirli bir sayıyı geçecek en küçük toplamı bulma amacı vurgulanmalı
+    - Öğrencinin hangi kartları seçmesi gerektiği metinde açıkça verilmemeli
+    - Metinde hangi iki kartın toplamı istenen durumu karşıladığına dair dolaylı ipuçları olmalı
+    - Görsel olmadan seçenek sayıların hangileri olduğu bilinmemeli
+  questions:
+  - slot: 1
+    type: iki_sayi_karti_secme
+    soru_kokleri:
+    - <b>Bu duruma göre, hangi iki kartı seçmelisin?</b>
+    - <b>Belirtilen limiti aşmak için hangi kartlar seçilmelidir?</b>
+    - <b>Hangi iki kartı seçmek bu duruma en uygun olur?</b>
+    - <b>Bu kartlardan hangileri toplamı sağlar?</b>
+    - <b>Hangi iki kartın toplamı istenen durumu karşılar?</b>
+    beceri:
+      katman: KB2
+      bilesenler:
+      - toplama
+      - karsilastirma
+      - problem_cozme
+      surec_bileseni: bilgiyi_cikartma
+format:
+  type: llm_generated_html
+  soru_koku: Kısa, tek cümlelik soru kökü. İki basamaklı sayı kartlarından iki tanesini seçerek belli bir sayıyı geçecek en küçük toplamı bulmalarını isteyen yapı.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 75
+    sentence_count_min: 5
+    sentence_count_max: 7
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 0
+    word_count_max: 0
+    correct_count: 1
+dogru_cevap:
+  tanim: İstenen alt limiti geçen en küçük toplamı sağlayan iki sayı kartı
+  kurallar:
+  - Doğru cevap, verilen limitin üstünde olan en küçük toplamı sağlamalı
+  - Yanlış cevaplar, limitin altında kalan ya da farklı limitleri sağlayan yanlış kombinasyonlar olmalı
+  - Doğru cevap, yalnızca iki kartın toplamını doğru hesaplayan seçenek olmalı
+distractors:
+  kurallar:
+  - Yanlış seçenekler, öğrencinin yaygınca yaptığı hatalardan birine dayanmalı
+  - Limitin altında kalan toplamları içermeli
+  - Yanlış toplam sağlayan kart kombinasyonları olmalı
+  - Her yanlış seçenek, doğru cevaba yakın ama ayırt edilebilir olmalı
+  yasaklar:
+  - Bariz saçma veya bağlamsız seçenek üretilmemeli
+  - İki yanlış seçenek aynı hata türünden olmamalı
+  - Seçeneklerin toplamı limitin altında ya da gereksiz büyük olmamalı
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Metin alanı ve altında 3 seçenekten oluşan bir görsel düzen kurulmalı
+    - Her seçenekte iki sayı kartı bulunmalı
+    - Seçeneklerde aynı kart setleri kullanılmalı; yalnızca seçilen kart kombinasyonu farklı olmalı
+    - Kartlar net ve ayırt edilebilir olmalı
+    yasaklar:
+    - Seçeneklerin yanına açıklayıcı yazı eklenmemeli
+    - Seçeneklerde farklı sayıda kart kullanılmamalı
+    - Kartların renk veya doku farkı doğru cevabı ele verecek şekilde kullanılmamalı
+    - Aşırı karmaşık arka plan veya dikkat dağıtıcı ögeler bulunmamalı
+    stil: kart_secme_gorsel
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, karşılaştırma ve problem çözme becerilerini geliştirme
+  tema_siniri: Yalnızca toplama işlemi, sayı kartları ve karşılaştırma odaklı olmalı
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - karşılaştırma
+    - iki basamaklı sayılar
+    - problem çözme
+    beceriler:
+    - Toplama işlemi yapma
+    - Sayıları karşılaştırma
+    - Problem çözme stratejileri geliştirme
+    - Sayı kartları ile işlem yapma
+  yasaklar:
+  - Çarpma, bölme, çıkarma işlemleri
+  - Soyut ve görselsiz matematik tanımları
+  - 2. sınıf düzeyini aşan teknik terminoloji
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - karşılaştırma
+  - iki_basamaklı_sayı
+  - limit
+  - sayı_kartı
+  beceriler:
+  - toplama
+  - karşılaştırma
+  - problem_çözme
+  - sayı_kartı_kullanma
+  soru_islemleri:
+  - dogru_karti_secme
+  - sayi_karti_ile_toplama
+  - limit_gecis_kontrolu

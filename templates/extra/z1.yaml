@@ -1,0 +1,211 @@
+soru_kalibi:
+  meta:
+    id: z1
+    ad: Şekil Kartının Değerini Bul
+    ders: İlkokul Matematik
+    sinif: 2
+    tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+    kazanim_odagi:
+    - MAT.2.2.3
+    soru_turu: Çoktan seçmeli
+    zorluk: Orta
+    secenek_sayisi: 4
+    dogru_cevap_sayisi: 1
+  kalip_tanimi:
+    ozet: Öğrencilerden, görselde verilen şekil kartının değerini bulmaları beklenir. Bu kalıpta kartın değeri, kartın içindeki sayı ile şeklin kenar sayısının çarpımına göre belirlenir.
+    ana_beceri:
+    - Geometrik şekil bilgisi
+    - Görsel yorumlama
+    - Çarpma işlemi
+    - Kuralı uygulama
+    temel_yanilgi_riski:
+    - Şeklin kenar sayısını yanlış belirleme
+    - Kartın değerini yalnızca kartın içindeki sayı sanma
+    - Çarpma yerine toplama yapma
+  anlam_netligi_kurallari:
+    zorunlu: true
+    genel_kural:
+    - Şekil kartının içindeki sayı net okunmalıdır.
+    - Şeklin kenar sayısı öğrencinin açıkça ayırt edebileceği biçimde verilmelidir.
+    - Soruda istenen kart açık biçimde seçilebilmelidir.
+    bu_kalipta_sabit_anlam: Kart değeri = şeklin kenar sayısı x kartın içindeki sayı
+    bu_kalipta_olculen_bilinmeyen: Kartın değeri
+    bu_kalipta_istenmeyen_anlam: Kartın değeri yalnızca şeklin içindeki sayıdır
+    yorumlama_kurali:
+    - Önce istenen şeklin kenar sayısı belirlenir.
+    - Sonra kenar sayısı ile kartın içindeki sayı çarpılır.
+  format:
+    giris_metni:
+      tur: 1 paragraflık doğal senaryo
+      uzunluk: Yaklaşık 3-4 cümle
+      kurallar:
+      - Senaryo, günlük yaşamdan basit bir kart etkinliğini anlatmalıdır.
+      - Kartın içindeki sayı veya doğru sonuç senaryoda doğrudan verilmemelidir.
+      - Senaryo, öğrenciyi görsele yönlendirmeli; çözüm yolunu doğrudan söylememelidir.
+      - Görselden çıkarılması beklenen detayları metinde verme.
+      - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+      - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+      - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+    gorsel:
+      zorunlu: true
+      kurallar:
+      - Görselde her kartın içinde yalnızca bir sayı yer almalıdır.
+      - Şekiller net, sade ve birbirinden kolay ayırt edilir olmalıdır.
+      - Soruda hedeflenen kart görselde belirgin biçimde seçilebilmelidir.
+      - Görselde yer alan sayı ve şekil bilgisi, doğru cevabı bulmak için yeterli olmalıdır.
+      - Sayılması veya ayırt edilmesi gereken unsurlar başka görsellerle karışmamalı ve üst üste binmemelidir.
+      zorunlu_bilesenler:
+      - Üçgen kart
+      - Kare kart
+      - Dikdörtgen kart
+    soru_koku:
+      ozellik:
+      - Soru kökü tam bir soru cümlesi olmalıdır.
+      - Soru kökünde sonuç sayı olarak verilmemelidir.
+      - Soru, belirli bir kartın değerini istemelidir.
+      ornek_sablonlar:
+      - Görsele göre üçgen kartının değeri kaçtır?
+      - Aşağıdaki şekilde kare kartının değeri kaçtır?
+      - Buna göre dikdörtgen kartının değeri kaçtır?
+    secenekler:
+      bicim: A) B) C) D)
+      kurallar:
+      - Seçenekler birbirine yakın ve mantıklı sayılardan oluşmalıdır.
+      - Çeldiriciler; içteki sayıyı tek başına alma, yanlış kenar sayısı kullanma veya toplama yapma gibi hatalara dayanmalıdır.
+  kalip_ozel_sinirlar:
+    sayi_alani:
+      baslangic_sayisi:
+        min: 1
+        max: 6
+      her_adimda_kullanilan_sayi:
+      - 3
+      - 4
+      sonuc: 24
+    islem_siniri:
+      izinli_islemler:
+      - Şeklin kenar sayısı ile kart içindeki sayıyı çarpma
+      resmi_duzey: İlkokul
+  olculen_beceriler:
+  - Geometrik şekil bilgisi
+  - Görsel yorumlama
+  - Çarpma işlemi uygulama
+  - Kuralı takip etme
+  gorsel_tasarim_kurallari:
+    genel:
+    - Şekiller ve içlerindeki sayılar net biçimde okunabilmelidir.
+    - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+    - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+    - Aynı görselde yer alan kartlar benzer çizim stili, oran ve renk anlayışıyla hazırlanmalıdır.
+    nesne_tutarliligi:
+    - Aynı tür şekiller aynı biçimde çizilmelidir.
+    - Kartların boyutları birbirine yakın olmalıdır.
+    sahne_ornekleri:
+    - Etkinlik masasında üçgen, kare ve dikdörtgen kartları
+    - Sınıfta panoya asılmış şekil kartları
+  senaryo_yazim_kurallari:
+    dil:
+    - Senaryo cümleleri doğal akışla bağlanmalı; art arda eklenmiş bilgi cümlelerinden kaçınılmalıdır.
+    icerik:
+    - Senaryo, şekil kartlarıyla yapılan basit bir etkinliği anlatmalıdır.
+    - Senaryo bölümünde çözüm kuralı açıkça öğretilmemeli; soru görsel üzerinden çözülebilmelidir.
+    - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+    - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+    yasaklar:
+    - Senaryoda "kenar sayısı ile çarpılır" diyerek kuralı doğrudan söylemek
+    - Soru üstü metni soru cümlesiyle bitirmek
+    - Gereksiz ve ana durumla ilişkisiz kapanış cümleleri kullanmak
+  soru_yazim_kurallari:
+    kisa_soru_koku_zorunlulugu: true
+    kabul_edilen_soru_kokleri:
+    - Görsele göre üçgen kartının değeri kaçtır?
+    - Aşağıdaki şekilde kare kartının değeri kaçtır?
+    kabul_edilmeyen_yapilar:
+    - Açık uçlu soru
+    - Soru cümlesi olmayan yönergeler
+  dogru_cevap_kurali:
+    mantik:
+    - İstenen kartın şekli doğru tanınır.
+    - Şeklin kenar sayısı ile kartın içindeki sayı çarpılır.
+    ornekler:
+    - gorsel_islem: Üçgen kartında 4 yazıyor, 3 kenar olduğu için 3 x 4 = 12
+      dogru_cevap: '12'
+      aciklama: Üçgenin 3 kenarı vardır. Kartın içindeki 4 ile çarpılınca değer 12 olur.
+  celdirici_uretme_kurallari:
+    temel_prensip:
+    - Kartın içindeki sayıyı doğrudan cevap sanma
+    - Yanlış kenar sayısı kullanma
+    - Çarpma yerine toplama yapma
+    celdirici_tipleri:
+    - ad: İçteki sayıyı alma
+      sablon: Kartın içindeki sayı doğrudan seçenek yapılır.
+    - ad: Yanlış kenar sayısı
+      sablon: Şeklin kenar sayısı 1 eksik veya 1 fazla alınır.
+    - ad: Toplama hatası
+      sablon: Kenar sayısı ile sayı toplanır.
+    yasak_celdiriciler:
+    - Doğru cevabın tekrarı
+    - Çok bariz veya mantık dışı sonuçlar
+  uretim_algoritmasi:
+    adimlar:
+    - '1. Senaryo oluştur: Şekil kartlarıyla ilgili kısa ve doğal bir bağlam yaz.'
+    - '2. Görsel tasarla: Üçgen, kare ve dikdörtgen gibi kartları net biçimde göster.'
+    - '2.a Görseli sade tut: Çözüme katkı vermeyen dekoratif ayrıntılar ekleme.'
+    - '3. Hedef kartı belirle: Soruda hangi kartın değerinin sorulacağına karar ver.'
+    - '4. Doğru cevabı hesapla: Şeklin kenar sayısı ile kart içindeki sayıyı çarp.'
+    - '5. Çeldirici seçenekler oluştur: Yaygın öğrenci hatalarına dayalı seçenekler yaz.'
+    - '6. Soru kökü oluştur: Görsele göre ilgili kartın değerini soran tam bir soru cümlesi yaz.'
+    - '7. Görsel-çözüm uyumunu kontrol et: Kart, sayı ve beklenen işlem tam olarak örtüşsün.'
+    - '8. Kalite kontrol yap: Senaryo, görsel ve seçeneklerin tutarlılığını denetle.'
+    - '9. Hataları düzelt: Varsa çelişki, yazım veya görsel uyumsuzluklarını gider.'
+    - '10. Final kontrol: Sorunun sınıf düzeyi ve ölçme hedefiyle uyumunu son kez incele.'
+  degisken_havuzlari:
+    kisiler:
+    - Ece
+    - Arda
+    - Duru
+    - Mina
+    - Kerem
+    - Elif
+    - Ali
+    - Zeynep
+    nesneler:
+    - üçgen kart
+    - kare kart
+    - dikdörtgen kart
+    mekanlar:
+    - sınıf
+    - etkinlik masası
+    - okul koridoru
+    - kütüphane köşesi
+  olasi_senaryolar:
+  - id: S01
+    baslik: Kart Etkinliği
+    metin_cekirdegi: Sınıfta şekil kartlarıyla bir etkinlik hazırlanmıştır. Çocuklar kartları dikkatle inceleyip her birinin değerini bulmaya çalışmaktadır. Kartlar panoda yan yana durmaktadır.
+  - id: S02
+    baslik: Etkinlik Masası
+    metin_cekirdegi: Etkinlik masasına farklı şekil kartları yerleştirilmiştir. Öğrenciler kartların üzerindeki sayıları ve şekilleri incelemektedir. Her kart sırayla kullanılmaktadır.
+  - id: S03
+    baslik: Kütüphane Köşesinde Oyun
+    metin_cekirdegi: Kütüphane köşesinde şekil kartlarıyla sessiz bir oyun oynanmaktadır. Kartlar düzenli biçimde dizilmiştir. Çocuklar sırayla bir kartın değerini bulmaktadır.
+  ornek_soru_iskeleti:
+    senaryo_ornegi: Sınıfta şekil kartlarıyla bir etkinlik hazırlanmıştır. Kartlar panoda yan yana durmaktadır. Öğrenciler sırayla kartların değerini bulmaktadır.
+    gorsel_ornegi:
+      sahne: Üçgen kartında 4, kare kartında 2, dikdörtgen kartında 3 yazıyor.
+      islem: Üçgen kartı için 3 x 4 = 12
+    soru_koku: Görsele göre üçgen kartının değeri kaçtır?
+    secenekler:
+    - A) 7
+    - B) 12
+    - C) 16
+    - D) 4
+    dogru_cevap: B
+    aciklama: Üçgenin 3 kenarı vardır. Kartın içindeki 4 ile çarpılınca 12 bulunur.
+  kalite_kontrol_listesi:
+  - Sorunun görselsiz çözülemeyecek olması
+  - Görseldeki şekil ve sayı bilgilerinin net olması
+  - Senaryonun doğal ve kısa olması
+  - Senaryoda çözüm kuralının doğrudan verilmemesi
+  - Soru kökünün tam bir cümle olması
+  - Doğru cevabın görselle bire bir uyumlu olması
+  - Çeldiricilerin mantıklı öğrenci hatalarına dayanması
+  - Görsel, hedef işlemi bire bir karşılıyor mu?

@@ -1,0 +1,215 @@
+soru_kalibi:
+  meta:
+    id: z2
+    ad: Şekil Kartlarıyla Eşitliği Tamamla
+    ders: İlkokul Matematik
+    sinif: 2
+    tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+    kazanim_odagi:
+    - MAT.2.2.4
+    soru_turu: Çoktan seçmeli
+    zorluk: Orta
+    secenek_sayisi: 3
+    dogru_cevap_sayisi: 1
+  kalip_tanimi:
+    ozet: Öğrencilerden, şekil kartlarının değerleri arasında kurulan toplama ve eşitlik ilişkisine göre eksik karttaki sayıyı ya da doğru eşitliği bulmaları beklenir. Bu kalıpta kartın değeri, şeklin kenar sayısı ile kartın içindeki sayının çarpımıdır.
+    ana_beceri:
+    - Geometrik şekil bilgisi
+    - Görsel yorumlama
+    - Çarpma ve toplama ilişkisi kurma
+    - Eşitlik kavramını anlama
+    temel_yanilgi_riski:
+    - Kart değerlerini yanlış hesaplama
+    - Eşitliği yalnızca görünüşe göre değerlendirme
+    - İşlem sırasını karıştırma
+  anlam_netligi_kurallari:
+    zorunlu: true
+    genel_kural:
+    - Her kartın içindeki sayı net okunmalıdır.
+    - Şekiller birbirinden kolay ayırt edilmelidir.
+    - Toplama ve eşitlik işaretleri açık biçimde gösterilmelidir.
+    - Eksik olan bölüm görselde belirgin biçimde yer almalıdır.
+    bu_kalipta_sabit_anlam: Kart değeri = şeklin kenar sayısı x kartın içindeki sayı
+    bu_kalipta_olculen_bilinmeyen: Eksik karttaki sayı ya da doğru eşitlik
+    bu_kalipta_istenmeyen_anlam: Eşitliğin yalnızca kartların görünüşüne göre kurulması
+    yorumlama_kurali:
+    - Önce her kartın değeri hesaplanır.
+    - Sonra toplama ve eşitlik ilişkisi kontrol edilir.
+  format:
+    giris_metni:
+      tur: 1 paragraflık doğal senaryo
+      uzunluk: Yaklaşık 3-4 cümle
+      kurallar:
+      - Senaryo, günlük yaşamdan basit bir kart veya pano etkinliğini anlatmalıdır.
+      - Eksik sayı, doğru eşitlik veya sonuç senaryoda doğrudan verilmemelidir.
+      - Senaryo, öğrenciyi görseldeki ilişkiyi incelemeye yönlendirmeli; çözüm adımlarını doğrudan söylememelidir.
+      - Görselden çıkarılması beklenen detayları metinde verme.
+      - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+      - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+      - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+    gorsel:
+      zorunlu: true
+      kurallar:
+      - Görselde en az üç kart bulunmalıdır.
+      - Toplama ve eşitlik ilişkisi açık biçimde gösterilmelidir.
+      - Eksik kart ya da bilinmeyen bölüm soru köküyle uyumlu olmalıdır.
+      - Görselde yer alan tüm sayı ve şekil bilgileri doğru cevabı bulmak için yeterli olmalıdır.
+      - Kartlar, işlem işaretleri ve bilinmeyen alan üst üste binmemeli veya karışmamalıdır.
+      zorunlu_bilesenler:
+      - Üçgen kart
+      - Kare kart
+      - Dikdörtgen kart
+      - Toplama işareti
+      - Eşittir işareti
+    soru_koku:
+      ozellik:
+      - Soru kökü tam bir soru cümlesi olmalıdır.
+      - Soru kökünde sonuç veya eksik sayı doğrudan verilmemelidir.
+      - Soru, tek bir bilinmeyeni ya da tek bir doğru eşitliği hedeflemelidir.
+      ornek_sablonlar:
+      - Görsele göre eksik karttaki sayı kaçtır?
+      - Aşağıdaki eşitliği tamamlayan seçenek hangisidir?
+      - Buna göre doğru eşitlik hangisidir?
+    secenekler:
+      bicim: A) B) C)
+      kurallar:
+      - Seçenekler birbirine yakın ve mantıklı alternatiflerden oluşmalıdır.
+      - Çeldiriciler; kart değerini yanlış hesaplama, eşitliği yanlış kurma veya yalnızca içteki sayıları toplama gibi hatalara dayanmalıdır.
+  kalip_ozel_sinirlar:
+    sayi_alani:
+      baslangic_sayisi:
+        min: 1
+        max: 5
+      her_adimda_kullanilan_sayi:
+      - 3
+      - 4
+      sonuc: 20
+    islem_siniri:
+      izinli_islemler:
+      - Kart değeri bulma
+      - Toplama
+      - Eşitlik kurma
+      resmi_duzey: İlkokul
+  olculen_beceriler:
+  - Geometrik şekil bilgisi
+  - Çarpma ve toplama ilişkisi kurma
+  - Eşitlik kontrolü yapma
+  - Problem çözme
+  gorsel_tasarim_kurallari:
+    genel:
+    - Kartlar ve işlem işaretleri net biçimde görülebilmelidir.
+    - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+    - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+    - Aynı görselde kullanılan kartlar benzer çizim stili, renk paleti ve oranlarla hazırlanmalıdır.
+    nesne_tutarliligi:
+    - Aynı tür şekiller aynı görünümde çizilmelidir.
+    - Bilinmeyen kart diğerlerinden ayırt edilebilir ama dikkat dağıtıcı olmayacak biçimde gösterilmelidir.
+    sahne_ornekleri:
+    - Panoda üçgen kartı + kare kartı = dikdörtgen kartı
+    - Etkinlik masasında iki kartın toplamı eksik kartı veriyor
+  senaryo_yazim_kurallari:
+    dil:
+    - Senaryo cümleleri kısa, açık ve doğal akışlı olmalıdır.
+    icerik:
+    - Senaryo, şekil kartlarıyla kurulan bir eşitlik etkinliğini anlatmalıdır.
+    - Senaryo bölümünde çözüm kuralı veya doğru işlem sonucu doğrudan verilmemelidir.
+    - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+    - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+    yasaklar:
+    - Senaryoda "önce çarp, sonra topla" gibi çözüm adımlarını yazmak
+    - Soru üstü metni soru cümlesiyle bitirmek
+    - Gereksiz ve ana durumla ilişkisiz kapanış cümleleri kullanmak
+  soru_yazim_kurallari:
+    kisa_soru_koku_zorunlulugu: true
+    kabul_edilen_soru_kokleri:
+    - Görsele göre eksik karttaki sayı kaçtır?
+    - Buna göre doğru eşitlik hangisidir?
+    kabul_edilmeyen_yapilar:
+    - Belirsiz bilinmeyen içeren sorular
+    - Açık uçlu soru
+  dogru_cevap_kurali:
+    mantik:
+    - Her kartın değeri şeklin kenar sayısı ile içindeki sayı çarpılarak bulunur.
+    - Toplama ve eşitlik ilişkisi doğru kurulur.
+    ornekler:
+    - gorsel_islem: Üçgen kartında 4, kare kartında 1 varsa değerler 12 ve 4 olur; toplam 16 olduğuna göre dikdörtgen kartında 4 yazmalıdır.
+      dogru_cevap: '4'
+      aciklama: Önce kart değerleri bulunur. Sonra eşitliği sağlayan eksik sayı belirlenir.
+  celdirici_uretme_kurallari:
+    temel_prensip:
+    - Kart değerlerinden birini yanlış hesaplama
+    - Eşitliği yalnızca içteki sayılarla kurma
+    - Toplamı doğru bulup şekil kenar sayısını göz ardı etme
+    celdirici_tipleri:
+    - ad: İçteki sayıları toplama
+      sablon: Şekil değerleri yerine kartların içindeki sayılar toplanır.
+    - ad: Yanlış kart değeri
+      sablon: Kartlardan biri yanlış kenar sayısıyla hesaplanır.
+    - ad: Eksik sayıyı doğrudan toplam sanma
+      sablon: Eşitliğin sağ tarafındaki kartın içindeki sayı doğrudan yazılır.
+    yasak_celdiriciler:
+    - Doğru cevabın tekrarı
+    - Mantık dışı ve seviyeye uymayan sonuçlar
+  uretim_algoritmasi:
+    adimlar:
+    - '1. Senaryo oluştur: Şekil kartlarıyla ilgili kısa ve doğal bir eşitlik etkinliği yaz.'
+    - '2. Görsel tasarla: En az üç kart, toplama işareti ve eşittir işareti içeren sade bir düzen kur.'
+    - '2.a Görseli sade tut: Çözüme katkı vermeyen dekoratif ayrıntılar ekleme.'
+    - '3. Bilinmeyeni belirle: Eksik karttaki sayı mı, yoksa doğru eşitlik mi sorulacak karar ver.'
+    - '4. Kart değerlerini hesapla: Her kart için kenar sayısı ile içteki sayıyı çarp.'
+    - '5. Doğru ilişkiyi kur: Toplama ve eşitlik yapısını doğru cevapla uyumlu hale getir.'
+    - '6. Çeldirici seçenekler oluştur: Yaygın öğrenci hatalarına dayalı seçenekler yaz.'
+    - '7. Soru kökü oluştur: Görsele göre tek bir bilinmeyeni soran tam bir soru cümlesi yaz.'
+    - '8. Görsel-çözüm uyumunu kontrol et: İşlem yapısı ile beklenen cevap bire bir örtüşsün.'
+    - '9. Kalite kontrol yap: Senaryo, görsel, seçenekler ve cevap anahtarını denetle.'
+    - '10. Final kontrol: Sorunun sınıf düzeyi ve ölçme hedefiyle uyumunu son kez incele.'
+  degisken_havuzlari:
+    kisiler:
+    - Ege
+    - Zeynep
+    - Kerem
+    - Ela
+    - Berk
+    - Merve
+    - Ali
+    - Ayşe
+    nesneler:
+    - üçgen kart
+    - kare kart
+    - dikdörtgen kart
+    mekanlar:
+    - sınıf
+    - oyun alanı
+    - bahçe
+    - etkinlik masası
+  olasi_senaryolar:
+  - id: S01
+    baslik: Eşitlik Panosu
+    metin_cekirdegi: Sınıfta şekil kartlarıyla bir eşitlik panosu hazırlanmıştır. Kartlar ve işlem işaretleri yan yana dizilmiştir. Öğrenciler panodaki eksik bölümü tamamlamaya çalışmaktadır.
+  - id: S02
+    baslik: Kartlarla Oyun
+    metin_cekirdegi: Oyun alanında şekil kartlarıyla bir matematik oyunu kurulmuştur. Kartlar düzenli biçimde yerleştirilmiştir. Çocuklar eşitliği tamamlayan kartı bulmaktadır.
+  - id: S03
+    baslik: Bahçedeki Etkinlik
+    metin_cekirdegi: Bahçede masa üzerine şekil kartları yerleştirilmiştir. Kartların arasında bir toplama ve bir eşittir işareti bulunmaktadır. Öğrenciler eksik olan kısmı dikkatle incelemektedir.
+  ornek_soru_iskeleti:
+    senaryo_ornegi: Sınıfta şekil kartlarıyla bir eşitlik panosu hazırlanmıştır. Kartlar ve işlem işaretleri yan yana dizilmiştir. Öğrenciler panodaki eksik bölümü tamamlamaya çalışmaktadır.
+    gorsel_ornegi:
+      sahne: Üçgen kartında 4, kare kartında 1 ve dikdörtgen kartında ? yer alıyor; aralarında + ve = işaretleri bulunuyor.
+      islem: 3 x 4 + 4 x 1 = 4 x ?
+    soru_koku: Görsele göre eksik karttaki sayı kaçtır?
+    secenekler:
+    - A) 3
+    - B) 4
+    - C) 5
+    dogru_cevap: B
+    aciklama: Üçgen kartının değeri 12, kare kartının değeri 4'tür. Toplam 16 eder. Dikdörtgen 4 kenarlı olduğundan 4 x ? = 16 olur ve eksik sayı 4 bulunur.
+  kalite_kontrol_listesi:
+  - Sorunun görselsiz çözülemeyecek olması
+  - Görseldeki kartlar ve işlem işaretlerinin net olması
+  - Senaryonun doğal ve kısa olması
+  - Senaryoda çözüm kuralının doğrudan verilmemesi
+  - Doğru cevabın tam sayı ve sınıf düzeyine uygun olması
+  - Soru kökünün tam bir cümle olması
+  - Çeldiricilerin mantıklı öğrenci hatalarına dayanması
+  - Görsel, hedef işlemi bire bir karşılıyor mu?

@@ -1,0 +1,285 @@
+meta:
+  id: k09
+  ad: Eşit Paylaştırmada Kaç Grup Oluştuğunu Bul
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: '3. Tema: İşlemlerden Cebirsel Düşünmeye'
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Görselde verilen nesneler eşit biçimde konteynerlere yerleştirilmiştir. Öğrencilerden, eşit paylaştırma sonunda kaç grup oluştuğunu bulmaları istenir. Bu kalıp, bölmeye giriş için uygundur.
+  ana_beceri:
+  - Eşit paylaşım
+  - Grup oluşturma
+  - Bölme mantığını anlama
+  temel_yanilgi_riski:
+  - Konteyner sayısını yanlış sayma
+  - Her konteynerdeki nesne sayısını karıştırma
+  - Grup sayısını yanlış hesaplama
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görseldeki nesne sayısı net olmalı.
+  - Konteynerler eşit sayıda nesne içermelidir.
+  bu_kalipta_sabit_anlam: Konteynerlerin eşit sayıda nesne içerdiği
+  bu_kalipta_olculen_bilinmeyen: Toplam grup sayısı
+  bu_kalipta_istenmeyen_anlam: Konteynerler arasında farklılık olduğu
+  yorumlama_kurali:
+  - Görseldeki konteynerleri doğru okuyabilme
+  - Grup sayısını doğru hesaplama
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 4-6 cümle
+    kurallar:
+    - Senaryo, günlük yaşam bağlamında nesnelerin eşit konteynerlere yerleştirildiğini açıklar.
+    - Her konteynerdeki nesne sayısı metinde belirtilmez.
+    - Senaryo, öğrencinin eşit paylaşım mantığını fark etmesine yardımcı olur.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde tüm konteynerler eşit sayıda nesne içermelidir.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+    - Görseldeki ürünlerin sayısı cevapla uyumlu olmalı.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli, başka unsurlarla karışmamalı ve üst üste binmemelidir.
+    - Eşit sayıda ürün çizilmesi gereken durumlarda tüm konteynerler gerçekten eşit sayıda ürün içermelidir.
+    - Metinde eylemi yapan varlık ile sayılan ana nesne birbirine bağlıysa görselde bu ilişki açıkça gösterilmelidir; yalnızca çocukları ya da yalnızca oyuncakları çizmek yeterli değildir.
+    zorunlu_bilesenler:
+    - Konteynerler
+    - Eşit sayıda nesneler
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli sayıda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Aşağıdaki şekilde görülen konteynerlerde kaç grup oluşmuştur?
+    - Görsele göre belirli sayıdaki nesneler kaç grup oluşturmuştur?
+    - Buna göre toplam grup sayısı kaçtır?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 1
+      max: 5
+    her_adimda_kullanilan_sayi:
+    - 2
+    sonuc: 10
+  islem_siniri:
+    izinli_islemler:
+    - Grup oluşturma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Eşit paylaşım ve anlama
+- Grup oluşturma
+- Bölme mantığını anlama
+gorsel_tasarim_kurallari:
+  genel:
+  - Sayılması gereken unsurlar ayrı ayrı seçilebilecek netlikte olmalı; birbirini kapatmamalı ve üst üste binmemelidir.
+  - Eşit konteyner veya eş dağılım gösteriliyorsa her konteyner aynı sayıda öğe içermeli; hiçbir konteynerde eksik ya da fazla öğe olmamalıdır.
+  - Görsellerde bir şeyin sayısı belirtilmeyecekse görsel netliği sağlanmalıdır.
+  - Çok sayıda ürün varsa sayısı belirtilerek öbek veya yığın halinde gösterilebilir.
+  - Görseldeki ürün miktarı, sorunun aritmetik mantığını tam yansıtmalıdır.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+  - Nesneler arasında karışıklık yaratacak benzerlikler olmamalıdır.
+  sahne_ornekleri:
+  - Bahçede konteynerlerde oyuncaklar
+  - Sınıfta konteynerlerde kitaplar
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, nesnelerin eşit konteynerler oluşturduğunu anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Parkta çocuklar konteynerlerde oyuncaklarını paylaşıyorlar. Her konteynerde eşit sayıda oyuncak var.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'bölme işlemiyle bulabiliriz', 'gruplandıralım', 'şimdi paylaştıralım' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Soru kökü tam bir soru cümlesi olmalı
+  - Soru kökünde sayıyı doğrudan vermek yerine 'belirli sayıda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı
+  - '''Buna göre toplam kaç konteyner oluşmuştur?'''
+  - '''Buna göre toplam kaç oyuncak vardır?'''
+  - '''Buna göre toplam kaç grup vardır?'''
+  - 'Alternatif doğal yapı: ''Buna göre çocukların konteynerde oynadığı toplam oyuncak sayısı kaçtır?'''
+  - Soruda özellikle belirtilen soru kökü gibi kısımlar kalın harflerler yazılabilir
+  - Soru Türkçe dil yapısı ve imla kurallarına uygun yazılmalı
+  kabul_edilmeyen_yapilar:
+  - Soru kökünün soru ifadesi içermemesi veya eksiltili başlık gibi yazılması
+  - Soru kökünde sayıyı doğrudan yazarak görselden okunması gereken niceliği ele vermek
+  - '''Toplam oyuncak sayısı'', ''toplam nesne sayısı'' gibi soru eki taşımayan başlık biçimleri'
+dogru_cevap_kurali:
+  mantik:
+  - Grup sayısının doğru hesaplanması
+  - Görseldeki eş konteynerlerin doğru sayılması
+  ornekler:
+  - gorsel_islem: 5 konteyner x 4 oyuncak = 20 oyuncak
+    dogru_cevap: '5'
+    aciklama: Her konteynerde 4 oyuncak var ve toplamda 5 konteyner bulunuyor. Toplamda 20 oyuncak var.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış gruplama veya eksik sayma
+  - Doğru grup sayısını yanlış işlemle bulma
+  celdirici_tipleri:
+  - ad: Yanlış grup sayısı
+    sablon: Konteynerlerdeki nesne sayısı yanlış hesaplanmış.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Nesnelerin eş konteynerler hâlinde olduğu bir bağlam yaz.'
+  - '2. Görsel tasarla: Her konteyner eşit sayıda nesne içerecek şekilde çizim yap.'
+  - '3. Soru kökü oluştur: Görseldeki toplam grup sayısını soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Görseldeki toplam grup sayısını hesapla.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ali
+  - Ayşe
+  - Mehmet
+  - Zeynep
+  - Deniz
+  - Elif
+  - Ege
+  - Can
+  - Ela
+  - Kerem
+  - Öykü
+  - Berk
+  - Duru
+  - Emir
+  - Lina
+  - Nehir
+  - Sude
+  - Mert
+  - Ada
+  - Selin
+  - Arda
+  - Yusuf
+  - Begüm
+  - Cem
+  - Ece
+  - Burak
+  - İrem
+  - Kaan
+  - Naz
+  - Baran
+  - Zeynep
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+  - park
+  - oyun alanı
+  - mutfak
+  - salon
+olasi_senaryolar:
+- id: S01
+  baslik: Bahçede Oyun
+  metin_cekirdegi: Bir bahçede çocuklar konteynerlerde oyuncak paylaşıyorlar. Her konteynerde eşit sayıda oyuncak var. Çocuklar, bu oyuncaklarla farklı oyunlar kuruyor. Oyuncaklar renkli ve çeşit çeşit.
+- id: S02
+  baslik: Parkta Eğlence
+  metin_cekirdegi: Parkta, çocuklar konteynerlerde eğleniyor. Her konteynerde eşit sayıda oyuncak var. Oyuncaklar, gökyüzüne doğru uçuruluyor. Çocuklar, oyuncakları izleyerek heyecanlanıyor.
+- id: S03
+  baslik: Okulda Kitap Günü
+  metin_cekirdegi: Sınıfta kitap günü etkinliği düzenleniyor. Her grupta eşit sayıda kitap bulunuyor. Öğrenciler, kitapları okurken sessizce sınıfı dolduruyor.
+- id: S04
+  baslik: Doğum Günü Partisi
+  metin_cekirdegi: Doğum günü partisinde çocuklar konteynerlerde oturuyor. Her konteynerde eşit sayıda çikolata var. Çikolatalar, çocuklar arasında paylaşılıyor. Parti sonunda, çocuklar hediyeleriyle evlerine dönüyor. Herkes çok eğleniyor.
+- id: S05
+  baslik: Atolyede Dugme Kutulari
+  metin_cekirdegi: Atölyede çocuklar kutulara düğme yerleştiriyor. Her kutuda eşit sayıda düğme var. Düğmeler, etkinlik başlamadan önce renklerine göre ayrılıyor.
+- id: S06
+  baslik: Okulda Resim Çalışması
+  metin_cekirdegi: Sınıfta resim çalışması yapılıyor. Her konteynerde eşit sayıda kalem var. Öğrenciler, kalemlerle resim yaparak yaratıcılıklarını gösteriyor. Resim çalışması bittiğinde, kalemler toplanıyor.
+- id: S07
+  baslik: Bahçede Top Oyunları
+  metin_cekirdegi: Bahçede konteynerlerde top oynanıyor. Her konteynerde eşit sayıda top var. Toplar havada el değiştirdikçe çocuklar daha da heyecanlanıyor.
+- id: S08
+  baslik: Sınıfta Boncuk Dizme
+  metin_cekirdegi: Sınıfta boncuk dizme etkinliği düzenleniyor. Her konteynerde eşit sayıda boncuk var. Çocuklar, boncukları ipe dizip rengârenk kolyeler yapıyor.
+- id: S09
+  baslik: Parkta Balon Uçurma
+  metin_cekirdegi: Parkta konteynerlerde balonlar uçuruluyor. Her konteynerde eşit sayıda balon var. Balonlar gökyüzüne süzülürken, çocuklar mutlulukla izliyor.
+- id: S10
+  baslik: Sınıfta Kitap Paylaşımı
+  metin_cekirdegi: Sınıfta kitap paylaşımı yapılıyor. Her konteynerde eşit sayıda kitap var. Öğrenciler, birbirlerine kitap önerilerinde bulunuyor. Paylaşım sonunda, kitaplar raflara geri konuluyor. Herkes, yeni kitaplar keşfetmiş oluyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Parkta çocuklar konteynerlerde oyuncaklarla oynuyor. Her konteynerde eşit sayıda oyuncak var. Oyuncaklar gökyüzüne doğru uçurulurken, çocuklar mutlulukla izliyor.
+  gorsel_ornegi:
+    sahne: Parkta konteynerlerde oyuncaklar
+    islem: 5 konteyner x 4 oyuncak = 20 oyuncak
+  soru_koku: Görsele göre toplam kaç grup oluşmuştur?
+  secenekler:
+  - A) 4
+  - B) 5
+  - C) 6
+  dogru_cevap: B
+  aciklama: Her konteynerde 4 oyuncak var ve toplamda 5 konteyner bulunuyor. Bu nedenle, toplam grup sayısı 5'tir.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+  kalip_id: k09
+  konu: Eşit Paylaştırmada Kaç Grup Oluştuğunu Bul
+  ogrenme_amaci: Bölme işlemi ile eşit paylaştırma ve grup oluşumu mantığını anlama
+  aktif_alan:
+  - Eşit paylaştırma
+  - Gruplama ve bölme
+  - 20'ye kadar kalansız bölme
+  yasak_alan:
+  - Kalanlı bölme
+  - Üç basamaklı sayılarla bölme
+  - Bölme algoritması

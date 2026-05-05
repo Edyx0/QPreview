@@ -1,0 +1,243 @@
+meta:
+  id: k06
+  ad: Çarpanların Yeri Değişse de Sonuç Değişir mi?
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: Çarpma İşlemi
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Görselde verilen gruplandırılmış nesnelerle, çarpanların yer değiştirmesinin sonuca etkisi sorgulanır. Öğrenciler, çarpma işleminin değişme özelliğini kavramalıdır.
+  ana_beceri:
+  - Çarpma işlemi
+  - Değişme özelliği
+  - Görsel okuma
+  temel_yanilgi_riski:
+  - Çarpanların yer değiştirdiğinde farklı sonuç elde etme yanılgısı
+  - Nesne sayısını yanlış algılama
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görseldeki nesne sayısı net olmalı.
+  - Gruplar eşit sayıda nesne içermelidir.
+  bu_kalipta_sabit_anlam: Çarpanların yer değiştirmesi sonucu değiştirmez.
+  bu_kalipta_olculen_bilinmeyen: Çarpma işleminin değişme özelliği
+  bu_kalipta_istenmeyen_anlam: Çarpanların yer değiştiğinde farklı sonuç üretmesi
+  yorumlama_kurali:
+  - Çarpanları doğru okuyabilme
+  - Çarpma işlemi ile toplamı doğru hesaplama
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 4-6 cümle
+    kurallar:
+    - Senaryo, doğal bir bağlamda nesnelerin bir araya geldiğini açıklar.
+    - Her gruptaki nesne sayısı metinde belirtilmez.
+    - Senaryo, öğrencinin grup ve işlem mantığını fark etmesine yardımcı olur.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde tüm gruplar eşit sayıda nesne içermelidir.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+    - Görseldeki ürünlerin sayısı cevapla uyumlu olmalı.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli, başka unsurlarla karışmamalı ve üst üste binmemelidir.
+    zorunlu_bilesenler:
+    - Gruplar
+    - Eşit sayıda nesneler
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli sayıda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Aşağıdaki şekilde görülen nesnelerin çarpımı hangi işlemlerle temsil edilebilir?
+    - Görsele göre hangi çarpma işlemi doğru sonucu verir?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 1
+      max: 5
+    her_adimda_kullanilan_sayi:
+    - 2
+    - 3
+    sonuc: 6
+  islem_siniri:
+    izinli_islemler:
+    - Çarpma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Çarpma işlemi ve değişme özelliğini anlama
+- Grup oluşturma ve görsel okuma
+- Toplam bulma ve işlem doğrulama
+gorsel_tasarim_kurallari:
+  genel:
+  - Sayılması gereken unsurlar ayrı ayrı seçilebilecek netlikte olmalı; birbirini kapatmamalı ve üst üste binmemelidir.
+  - Eş grup veya eş dağılım gösteriliyorsa her grup aynı sayıda öğe içermeli; hiçbir grupta eksik ya da fazla öğe olmamalıdır.
+  - Görsellerde bir şeyin sayısı belirtilmeyecekse görsel netliği sağlanmalıdır.
+  - Çok sayıda ürün varsa sayısı belirtilerek öbek veya yığın halinde gösterilebilir.
+  - Görseldeki ürün miktarı, sorunun aritmetik mantığını tam yansıtmalıdır.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+  - Nesneler arasında karışıklık yaratacak benzerlikler olmamalıdır.
+  sahne_ornekleri:
+  - Sınıfta gruplar hâlinde kalemler
+  - Atölyede gruplar hâlinde boncuklar
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, nesnelerin eşit gruplar oluşturduğunu anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Sınıfta çocuklar gruplar hâlinde kalemlerle resim yapıyor. Her grupta eşit sayıda kalem var.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'çarpma işlemiyle bulabiliriz', 'toplayalım', 'şimdi bölme yapalım' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Soru kökü tam bir soru cümlesi olmalı
+  - Soru kökünde sayıyı doğrudan vermek yerine 'belirli sayıda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı
+  - '''Buna göre toplam kaç oyuncak var?'''
+  - '''Buna göre toplam kaç kalem var?'''
+  - '''Buna göre toplam kaç kitap vardır?'''
+  - 'Alternatif doğal yapı: ''Buna göre çocukların oyun oynadığı toplam oyuncak sayısı kaçtır?'''
+  - Soruda özellikle belirtilen soru kökü gibi kısımlar kalın harflerler yazılabilir
+  - Soru Türkçe dil yapısı ve imla kurallarına uygun yazılmalı
+  kabul_edilmeyen_yapilar:
+  - Soru kökünün soru ifadesi içermemesi veya eksiltili başlık gibi yazılması
+  - Soru kökünde sayıyı doğrudan yazarak görselden okunması gereken niceliği ele vermek
+  - '''Toplam oyuncak sayısı'', ''toplam nesne sayısı'' gibi soru eki taşımayan başlık biçimleri'
+dogru_cevap_kurali:
+  mantik:
+  - Görseldeki eş grupların doğru sayılması ve çarpma işlemi ile sonucun belirlenmesi
+  ornekler:
+  - gorsel_islem: 2 grup x 3 nesne = 6 nesne
+    dogru_cevap: '6'
+    aciklama: Her grupta 3 nesne var ve 2 grup bulunuyor. Toplamda 6 nesne var.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış gruplama veya eksik sayma
+  - Doğru çarpma işlemini yanlış çarpanlarla oluşturma
+  celdirici_tipleri:
+  - ad: Yanlış toplam
+    sablon: Gruplardaki nesne sayısı yanlış hesaplanmış.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Nesnelerin eş gruplar hâlinde olduğu bir bağlam yaz.'
+  - '2. Görsel tasarla: Her grup eşit sayıda nesne içerecek şekilde çizim yap.'
+  - '3. Soru kökü oluştur: Görseldeki çarpma işleminin doğru sonuçlarını soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Görseldeki toplam nesne sayısını hesapla.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ali
+  - Zeynep
+  - Can
+  - Asya
+  - Baran
+  - İpek
+  - Toprak
+  - Lina
+  - Deniz
+  - Mert
+  - Ege
+  - Mustafa
+  - Nesrin
+  - Ömer
+  - Enes
+  - Koray
+  - Su
+  - Berk
+  - Hale
+  - İrem
+  - Jale
+  - Kaan
+  - Leyla
+  - Murat
+  - Naz
+  - Ozan
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - bahçe
+  - sınıf
+  - park
+  - oyun alanı
+  - mutfak
+  - salon
+olasi_senaryolar:
+- id: S01
+  baslik: Sınıfta Resim Çalışması
+  metin_cekirdegi: Sınıfta öğrenciler gruplar hâlinde resim çalışması yapıyor. Her grupta eşit sayıda kalem var. Öğrenciler, kalemlerle resim yapmayı çok seviyor. Resim çalışması bittiğinde, kalemler toplanıyor.
+- id: S02
+  baslik: Atolyede Boncuk Dizimi
+  metin_cekirdegi: Atölyede çocuklar gruplar hâlinde boncuk diziyor. Her grupta eşit sayıda boncuk var. Boncuklar, kutulara ayrılıp bileklik çalışması için hazırlanıyor.
+- id: S03
+  baslik: Bahçede Top Oyunları
+  metin_cekirdegi: Bahçede gruplar hâlinde top oynanıyor. Her grupta eşit sayıda top var. Toplar havada el değiştirdikçe çocuklar daha da heyecanlanıyor.
+ornek_soru_iskeleti:
+  senaryo_ornegi: Sınıfta öğrenciler gruplar hâlinde resim çalışması yapıyor. Her grupta eşit sayıda kalem var. Öğrenciler, kalemlerle resim yapmayı çok seviyor. Resim çalışması bittiğinde, kalemler toplanıyor.
+  gorsel_ornegi:
+    sahne: Sınıfta gruplar hâlinde kalemler
+    islem: 2 grup x 3 kalem = 6 kalem
+  soru_koku: Görsele göre toplam kalem sayısı kaçtır?
+  secenekler:
+  - A) 6
+  - B) 9
+  - C) 12
+  dogru_cevap: A
+  aciklama: Her grupta 3 kalem var ve toplamda 2 grup bulunuyor. Bu nedenle, toplam kalem sayısı 6'dır.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu

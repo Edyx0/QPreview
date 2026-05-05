@@ -1,0 +1,208 @@
+# Deste ve Düzine ile İşlem Yap - 2. Sinif
+
+meta:
+  id: o11_deste_ve_duzine_ile_islem_yap
+  ad: Deste ve Düzine ile İşlem Yap
+  sinif_seviyesi: 2
+  aciklama: Bu kalıp, deste ve düzine kavramlarını kullanarak toplama ve çıkarma işlemlerini gerçekleştirme becerisini ölçer. Öğrenci, birim sayısını belirler ve ardından işlem yapar.
+  kaynak: o11_Deste ve Düzine ile İşlem Yap.yaml
+  frequency: Medium
+context:
+  type: deste_ve_duzine_ile_islem_yap
+  question_count: 1
+  generation:
+    word_count_min: 35
+    word_count_max: 80
+    image_type: tek_gorsel
+    structure:
+    - 4-6 cumlelik, gunluk yasamdan gelen dogal bir senaryo yaz
+    - Senaryoda deste veya duzine gruplariyla toplama ya da cikarma yapilmasini gerektiren bir yapi kurulmali
+    - Metin, gorselden okunmasi gereken kritik sayi ya da iliskiyi dogrudan soylememeli
+    - Gorsel, cozumun ana veri kaynagi olmali
+    - Soru koku, "Toplam kaç nesne vardır?" benzeri tek cumlelik bir yapi tasimali
+    kurallar:
+    - 2. sinif seviyesinde olmali
+    - Turkce karakterler ve noktalama dogru kullanilmali
+    - Gorsel ve ust metin birbiriyle tam uyumlu olmali
+    - Dogru cevap tek ve net olmali
+    - Gorsel olmadan dogrudan sonuca ulastiracak acik islem ya da sonuc verilmemeli
+    - Secenekler 3 sikli olmali ve yalnizca bir dogru cevap icermeli
+  questions:
+  - slot: 1
+    type: deste_ve_duzine_ile_islem_yap
+    soru_kokleri:
+    - Toplam kaç nesne vardır?
+    - Kalan nesne sayısı nedir?
+    beceri:
+      katman: MAT.2.2.5
+      bilesenler:
+      - cokluk_birimi_bilgisi
+      - toplama_ve_cikarma_islemi
+      - deste_ve_duzineyi_anlama
+      - problem_cozme
+      - birim_cevirme
+      - islem_yapma
+      surec_bileseni: matematiksel_muhakeme
+format:
+  type: llm_generated_html
+  soru_koku: Kisa, tek cumlelik soru koku. "Toplam kaç nesne vardır?" benzeri bir istem tasimali.
+  paragraph:
+    required: true
+    word_count_min: 35
+    word_count_max: 80
+    sentence_count_min: 4
+    sentence_count_max: 6
+  options:
+    count: 3
+    labels:
+    - A
+    - B
+    - C
+    style: text_only
+    word_count_min: 1
+    word_count_max: 8
+    correct_count: 1
+dogru_cevap:
+  tanim: Deste veya duzine degerlerini dogru cozup islem sonucuna ulasan secenek
+  kurallar:
+  - Birim çevirme ve işlem doğru yapılmalı
+  - Sonuç mantıklı ve doğru olmalı
+  - Dogru cevap tek ve net olmali
+distractors:
+  kurallar:
+  - 10 ve 12 karışıklığına dayalı olmalı
+  - Yanlış birim çevirme üzerinden çeldiriciler üretilmeli
+  - Deste ile duzineyi karistiran secenekler kullanilmali
+  - Grup degerini sayiya donusturmeden islem yapan secenekler yer almali
+  - Yanlis secenekler ogrencinin dusebilecegi gercek hatalara dayanmali
+  - Yanlis secenekler dogru cevaba yakin ama ayirt edilebilir olmali
+  yasaklar:
+  - Toplamı yanlış gösteren çeldiriciler
+  - İşlem hatalarına dayalı olmayan çeldiriciler
+  - Bariz sacma, baglamsiz ya da islem mantigiyla ilgisiz secenek uretilmemeli
+  - Birden fazla yanlis secenek ayni hatayi tekrar etmemeli
+gorsel:
+  ana_gorsel:
+    kurallar:
+    - Gorsel ilkokul duzeyine uygun, sade ve anlasilir olmali
+    - Deste ve duzine gruplari ile tekli nesneler ayni olcekte ve tutarli bicimde sunulmali
+    - Islemde kullanilacak grup yapilari gorselden acikca ayirt edilebilmeli
+    - Sayilmasi ya da karsilastirilmasi gereken ana ogeler net secilebilmeli
+    - Gorsel, soruda hedeflenen islem ya da iliskiyi bire bir karsilamali
+    - Gorselde nesne gruplari, deste veya duzine isaretleri acikca yer almali
+    - Gorsel sade, renkli ve ilkokul duzeyine uygun bir ilustrasyon tarzinda olmali
+    - Dogru cevabi gosteren ek isaret, tik, vurgu ya da metin bulunmamali
+    yasaklar:
+    - Gorselin icinde veya ustunde cevabi ele veren islem, sonuc ya da ipucu yazilmamali
+    - Sayilmasi gereken ana ogeler dekoratif kalabalik icinde kaybolmamali
+    - Fotogercekci, karmasik veya yetiskinlere hitap eden bir gorsel dil kullanilmamali
+    - Gorsel ile metin arasinda sayi, nesne veya iliski celiskisi bulunmamali
+    stil: ilkokul_dostu_sade_illustrasyon
+    boyut: orta
+  sik_gorseli:
+    gerekli: false
+    kurallar:
+    - Secenekler yalnizca metin, sayi ya da islem ifadesi olarak verilmelidir
+tymm_uyum_kurallari:
+  ogrenme_ciktisi: Toplama, cikarma, carpma, bolme ve esitlik baglamlarinda islem anlamini gunluk yasam icinde kurma, iliskiyi fark etme, tahmin etme ve temel matematiksel muhakeme yapma
+  tema_siniri: Yalnizca 2. sinif duzeyinde toplama-cikarma, toplama-cikarma iliskisi, tekrarlı toplama ile carpma, esit paylastirma ve gruplama ile bolme, basit tahmin ve esitligin temel anlami odagi korunmali
+  izinli_icerik:
+    kavramlar:
+    - toplama
+    - cikarma
+    - carpma
+    - bolme
+    - esitlik
+    - tekrarlı toplama
+    - esit paylastirma
+    - gruplandirma
+    - ardisik cikarma
+    - ritmik sayma
+    - tahmin
+    - zihinden islem
+    - islem iliskisi
+    - denge
+    - ayni sonucu verme
+    - gunluk yasam problemi
+    - gorsel model
+    - nesne temsili
+    - somut temsil
+    beceriler:
+    - Verilen ve istenileni ayirt etme
+    - Uygun islemi secme
+    - Problemi gorsel, model, tablo veya islem cumlesine donusturme
+    - Toplama ve cikarma islemlerini gunluk yasam baglaminda kullanma
+    - Toplama ve cikarmin ters iliskisini fark etme
+    - Tekrarlı toplama ile carpma anlamini kurma
+    - Esit paylastirma ve gruplama ile bolme anlamini kurma
+    - Sonuca iliskin basit tahminde bulunma
+    - Zihinden uygun cozum yolu secme
+    - Sonucun mantikli olup olmadigini kontrol etme
+    - Ayni durumu farkli islemle ifade etme
+    - Basit esitliklerde iki tarafin ayni sonucu vermesi gerektigini fark etme
+    - Gorsel model uzerinden yorum yapma
+  yasaklar:
+  - Uc ve dort basamakli sayilarla islem
+  - 1000 ve 10000'e kadar islem alani
+  - Toplama-cikarma iceren uc islemli veya daha uzun problem yapilari
+  - Dort islemi bir arada kullanan uzun problem zincirleri
+  - Asiri metin yuku ve gereksiz veri ayiklama
+  - 6, 7, 8, 9 ile sistematik carpma tablosu
+  - 10'a kadar tam carpim tablosu kullandirma
+  - Iki basamakli sayiyla carpma
+  - Carpma algoritmasi
+  - 100'e kadar kalanli bolme islemleri
+  - 1000'e kadar bolme islemleri
+  - Bolme algoritmasi
+  - 10, 100, 1000 ile kisa yoldan carpma ve bolme
+  - 5, 25, 50 ile kisa yoldan carpma
+  - Kalanli bolmeyi ana olcme hedefi yapma
+  - Karmasik eksik terimli esitlikler
+  - Parantezli cok terimli esitlikler
+  - Islem onceligi gerektiren yapilar
+  - Esitsizlik sembolu
+  - Bilinmeyenli karmasik denklikler
+  - Adim adim yonerge takip ettiren algoritmik soru yapilari
+  - Ogrenciden yeni problem kurmasini veya yapilandirmasini isteme
+  - Soyut, teknik ve ust sinif duzeyinde matematik dili
+  - Yutan eleman, etkisiz eleman gibi teknik kavram adlari
+  - Olcu birimleri arasinda donusum
+  - Litre/mililitre gibi ust duzey olcme baglamlarinda cok islemli kurgu
+  - Ust sinif duzeyinde zaman ve para donusumu
+izinli_icerikler:
+  kavramlar:
+  - toplama
+  - cikarma
+  - deste
+  - duzine
+  - grup degeri
+  beceriler:
+  - cokluk_birimi_bilgisi
+  - toplama_ve_cikarma_islemi
+  - deste_ve_duzineyi_anlama
+  - problem_cozme
+  - birim_cevirme
+  - islem_yapma
+  soru_islemleri:
+  - deste_ve_duzine_ile_islem_yapma
+  - grup_degerini_sayiya_cevirme
+  - sonucu_bulma
+
+zorluk_seviyesi: orta
+
+varyant:
+  - ad: Birimi Sayiya Cevirip Toplama
+    aciklama: Deste ya da duzine ifadeleri once sayiya cevrilir sonra toplama yapilarak dogru sonuc bulunur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Birimi Sayiya Cevirip Cikarma
+    aciklama: Ayni baglam bu kez cikarma ile kurulur ve elde edilen sonuc seceneklerden secilir.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3
+  - ad: Karisik Birimleri Karsilastirma
+    aciklama: Deste ve duzinenin birlikte kullanildigi bir durumda hangisinin daha fazla oldugu ya da toplam miktar sorulur.
+    cevap_bicimi: coktan_secmeli
+    secenek_tipi: yalnizca_metin
+    secenek_sayisi: 3

@@ -1,0 +1,230 @@
+meta:
+  id: k11
+  ad: Ardışık Eksilen Nesne İşlemini Bul
+  ders: İlkokul Matematik
+  sinif: 2
+  tema: Eksilerek Sayma
+  kazanim_odagi:
+  - MAT.2.2.4
+  soru_turu: Çoktan seçmeli
+  zorluk: Kolay
+  secenek_sayisi: 3
+  dogru_cevap_sayisi: 1
+kalip_tanimi:
+  ozet: Öğrencilerden, görseldeki düzen üzerinden eksilen nesne miktarını ve adım sayısını hesaplamaları beklenir. Bu kalıp, ardışık çıkarma ve sıfıra ulaşma mantığını anlama becerisini geliştirir.
+  ana_beceri:
+  - Ardışık çıkarma
+  - Adım hesaplama
+  temel_yanilgi_riski:
+  - Eksilme miktarını karıştırma
+  - Adım sayısını yanlış hesaplama
+anlam_netligi_kurallari:
+  zorunlu: true
+  genel_kural:
+  - Görseldeki nesne sayısı net olmalı.
+  - Her eksilme aynı miktarda olmalıdır.
+  bu_kalipta_sabit_anlam: Nesnelerin belirli bir adımda sıfıra veya belirli bir sayıya ulaştığı
+  bu_kalipta_olculen_bilinmeyen: Adım sayısı ve eksilen miktar
+  bu_kalipta_istenmeyen_anlam: Eksilme miktarının farklı olduğu
+  yorumlama_kurali:
+  - Görseldeki düzeni doğru okuyabilme
+  - Adım sayısını doğru hesaplama
+format:
+  giris_metni:
+    tur: 1 paragraflık doğal senaryo
+    uzunluk: Yaklaşık 4-6 cümle
+    kurallar:
+    - Senaryo, doğal bir bağlamda nesnelerin eksildiğini açıklar.
+    - Her adımda eksilen nesne sayısı metinde belirtilmez.
+    - Senaryo, öğrencinin eksilme ve adım mantığını fark etmesine yardımcı olur.
+    - Görselden çıkarılması beklenen detayları metinde verme.
+    - Soru üstündeki metin soru sormamalı; yalnızca durumu anlatmalıdır.
+    - Senaryo sonunda kısa bir kapanış cümlesi olabilir; ancak bu cümle ana bağlamdan kopuk, probleme katkısız veya duygusal özet gibi durmamalıdır.
+    - Duyulan geçmiş zaman gereken cümlelerde `-miştir/-mıştır` yapısı tercih edilmeli; `dizilmiş`, `yapılmış`, `yerleştirilmiş` gibi kullanımlar yerine uygun olduğunda `dizilmiştir`, `yapılmıştır`, `yerleştirilmiştir` biçimleri daha sık kullanılmalıdır.
+  gorsel:
+    zorunlu: true
+    kurallar:
+    - Görselde nesneler belirli bir düzen içinde eksilmelidir.
+    - Nesneler net ve karışmayacak şekilde yerleştirilmelidir.
+    - Görseldeki ürünlerin miktarı cevapla uyumlu olmalı.
+    - Sayılması gereken unsurlar net biçimde görülebilmeli, başka unsurlarla karışmamalı ve üst üste binmemelidir.
+  soru_koku:
+    ozellik:
+    - Soru kökü kesinlikle soru ifadesi içermeli ve tam bir soru cümlesi olarak yazılmalı.
+    - Soru kökünde sayı doğrudan verilmemeli; bunun yerine 'belirli adımda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı.
+    ornek_sablonlar:
+    - Aşağıdaki şekilde görülen nesnelerin eksilmesi kaç adımda tamamlanır?
+    - Görsele göre belirli adımda eksilen nesne sayısı kaçtır?
+    - Buna göre adım sayısı kaçtır?
+  secenekler:
+    bicim: A) B) C)
+    kurallar:
+    - Seçenekler mantıksal olarak birbirine yakın değerler içermeli.
+    - Doğru cevaba yakın ama farklı sonuçlar içermeli.
+kalip_ozel_sinirlar:
+  sayi_alani:
+    baslangic_sayisi:
+      min: 10
+      max: 20
+    her_adimda_kullanilan_sayi:
+    - 2
+    - 3
+    sonuc: 0
+  islem_siniri:
+    izinli_islemler:
+    - Ardışık çıkarma
+    resmi_duzey: İlkokul
+olculen_beceriler:
+- Ardışık çıkarma
+- Adım hesaplama
+gorsel_tasarim_kurallari:
+  genel:
+  - Sayılması gereken unsurlar ayrı ayrı seçilebilecek netlikte olmalı; birbirini kapatmamalı ve üst üste binmemelidir.
+  - Eksilen nesneler belirli bir düzen içinde gösterilmelidir.
+  - Görsel netliği sağlanmalıdır.
+  - Çok sayıda ürün varsa sayısı belirtilerek öbek veya yığın halinde gösterilebilir.
+  - Görseldeki ürün miktarı, sorunun aritmetik mantığını tam yansıtmalıdır.
+  - Görsel mümkün olduğunca sade olmalı; çözümde kullanılmayan dekoratif veya dikkat dağıtıcı unsurlar içermemelidir.
+  - Görsel ile çözüm yolu bire bir uyumlu olmalı; doğru cevaba götüren işlem yapısı görselde açıkça karşılanmalıdır.
+  - Farklı görsel sahneler aynı çizim stili, renk paleti, ışık, perspektif ve oranlarla üretilmelidir.
+  nesne_tutarliligi:
+  - Her nesne tipi aynı boyutta ve görünümde olmalıdır.
+  - Nesneler arasında karışıklık yaratacak benzerlikler olmamalıdır.
+  sahne_ornekleri:
+  - Günlük kullanılan şişeler
+  - Sepetten alınan meyveler
+senaryo_yazim_kurallari:
+  dil:
+  - Senaryo cümleleri doğal akışla bağlanmalı; bağlamdan kopuk, art arda eklenmiş bilgi cümlelerinden kaçınılmalı.
+  icerik:
+  - Senaryo, nesnelerin eksildiğini anlatmalı.
+  - Senaryo bölümünde soru cümlesi kurulmaz; soru yalnızca soru kökünde yer alır.
+  - Senaryo, çözüm yolunu veya kullanılacak işlemi doğrudan söylemez.
+  - 'Doğal anlatım örneği: ''Her gün sepetten birkaç elma alınıyor. Elmalar giderek azalıyor.'''
+  - Senaryo sonunda kısa bir kapanış cümlesi kullanılabilir; ancak bu cümle ana durumla ilişkili olmalı, probleme katkısız bir özet ya da alakasız bir kapanışa dönüşmemelidir.
+  - Senaryo ve soru üstü metninde, özellikle edilgen geçmiş zaman anlatımlarında `-miştir/-mıştır` yapısı doğal olduğu yerde tercih edilmelidir.
+  yasaklar:
+  - Soru üstü metni 'kaçtır?', 'bulalım mı?', 'sence kaç olur?' gibi soru cümlesiyle bitirmek
+  - Senaryoda 'çıkartarak bulabiliriz', 'çıkarmalıyız', 'şimdi eksiltelim' gibi çözüm yöntemini ele veren ifadeler kullanmak
+  - '''Gün sonunda herkes mutlu ve tok.'', ''Çocuklar evine döndü.'', ''Unutulmaz bir gün geçirdiler.'' gibi ana durumla ilişkisiz ve soruya katkı vermeyen kapanış cümleleri kullanmak'
+soru_yazim_kurallari:
+  kisa_soru_koku_zorunlulugu: true
+  kabul_edilen_soru_kokleri:
+  - Soru kökü tam bir soru cümlesi olmalı
+  - Soru kökünde sayıyı doğrudan vermek yerine 'belirli adımda', 'aşağıdaki şekilde', 'görsele göre' gibi ifadeler kullanılmalı
+  - '''Buna göre toplam kaç adımda eksilir?'''
+  - '''Buna göre toplam kaç nesne eksilmiştir?'''
+  - '''Buna göre nesneler kaç adımda sıfırlanır?'''
+  - 'Alternatif doğal yapı: ''Buna göre eksilme tamamlanana kadar kaç adım atılır?'''
+  - Soruda özellikle belirtilen soru kökü gibi kısımlar kalın harflerler yazılabilir
+  - Soru Türkçe dil yapısı ve imla kurallarına uygun yazılmalı
+  kabul_edilmeyen_yapilar:
+  - Soru kökünün soru ifadesi içermemesi veya eksiltili başlık gibi yazılması
+  - Soru kökünde sayıyı doğrudan yazarak görselden okunması gereken niceliği ele vermek
+  - '''Toplam adım sayısı'', ''toplam eksilen nesne'' gibi soru eki taşımayan başlık biçimleri'
+dogru_cevap_kurali:
+  mantik:
+  - Eksilmenin doğru hesaplanması
+  - Görseldeki adım sayısının doğru belirlenmesi
+  ornekler:
+  - gorsel_islem: 10 şişe - (2 şişe/adım) = 5 adım
+    dogru_cevap: '5'
+    aciklama: Her adımda 2 şişe eksiliyor ve başlangıçta 10 şişe var, bu nedenle toplam 5 adımda sıfırlanır.
+celdirici_uretme_kurallari:
+  temel_prensip:
+  - Yanlış adım sayısı veya eksilme miktarı
+  - Doğru toplamı yanlış işlemle bulma
+  celdirici_tipleri:
+  - ad: Yanlış adım sayısı
+    sablon: Eksilme sayısı yanlış hesaplanmış.
+  yasak_celdiriciler:
+  - Doğru cevabın tekrarı
+  - Çok bariz şekilde yanlış olan
+uretim_algoritmasi:
+  adimlar:
+  - '1. Senaryo oluştur: Nesnelerin eksildiği bir bağlam yaz.'
+  - '2. Görsel tasarla: Eksilme düzeni net bir şekilde göster.'
+  - '3. Soru kökü oluştur: Görseldeki eksilme işlemini soran bir soru yaz.'
+  - '4. Doğru cevabı hesapla: Görseldeki eksilme adım sayısını hesapla.'
+  - '5. Çeldirici seçenekler oluştur: Yanlış hesaplamalara dayalı seçenekler ekle.'
+  - '6. Soruyu gözden geçir: Soru kökünün, görselin ve seçeneklerin tutarlılığını kontrol et.'
+  - '7. Kalite kontrol: Soru ve görselin anlaşılırlığını ve uyumunu kontrol et.'
+  - '8. Hataları düzelt: Varsa hata veya eksiklikleri gider.'
+  - '9. Final kontrol: Sorunun genel uyumunu ve mantığını son kez kontrol et.'
+  - '10. Soru havuzuna ekle: Tamamlanan soruyu soru havuzuna dahil et.'
+degisken_havuzlari:
+  kisiler:
+  - Ege
+  - Zeynep
+  - Emir
+  - Duru
+  - Ali
+  - Asya
+  - Mert
+  - Elif
+  - Kerem
+  - İrem
+  nesneler:
+  - elma
+  - kalem
+  - kitap
+  - top
+  - boncuk
+  - çiçek
+  - blok
+  - mandal
+  - silgi
+  - oyuncak araba
+  - şeker
+  - çikolata
+  mekanlar:
+  - mutfak
+  - bahçe
+  - sınıf
+  - oyun alanı
+olasi_senaryolar:
+- id: S01
+  baslik: Her Gün Eksilen Şişeler
+  metin_cekirdegi: Mutfakta her gün birkaç şişe su kullanılıyor. Şişeler giderek azalıyor. Bakalım, kaç gün sonra hiç şişe kalmayacak?
+- id: S02
+  baslik: Sepetten Alınan Meyveler
+  metin_cekirdegi: Bahçede bir sepet dolusu elma var. Her gün birkaç elma alınıyor. Elmalar azaldıkça sepet boşalıyor. Kaç gün içinde tüm elmalar bitmiş olur?
+- id: S03
+  baslik: Kitaplar Raflardan Eksiliyor
+  metin_cekirdegi: Sınıfta her gün birkaç kitap raflardan alınıyor. Kitaplar azaldıkça raflar boşalıyor. Kaç gün sonra hiç kitap kalmayacak?
+- id: S04
+  baslik: Oyuncaklar Azalıyor
+  metin_cekirdegi: Oyun alanında her gün birkaç oyuncak alınıyor. Oyuncaklar azaldıkça alan boşalıyor. Kaç gün içinde tüm oyuncaklar bitmiş olur?
+- id: S05
+  baslik: Bahçede Eksilen Kalemler
+  metin_cekirdegi: Bahçede bir kutu dolusu kalem var. Her gün birkaç kalem alınıyor. Kalemler azaldıkça kutu boşalıyor. Kaç gün sonra hiç kalem kalmayacak?
+ornek_soru_iskeleti:
+  senaryo_ornegi: Mutfakta her gün birkaç şişe su eksiliyor. Şişeler azaldıkça mutfaktaki dolap boşalıyor. Bakalım, kaç gün sonra hiç şişe kalmayacak?
+  gorsel_ornegi:
+    sahne: Mutfakta eksilen şişeler
+    islem: 10 şişe - (2 şişe/adım) = 5 adım
+  soru_koku: Görsele göre şişelerin eksilmesi kaç adımda tamamlanır?
+  secenekler:
+  - A) 4
+  - B) 5
+  - C) 6
+  dogru_cevap: B
+  aciklama: Her adımda 2 şişe eksiliyor ve başlangıçta 10 şişe var, bu nedenle toplam 5 adımda sıfırlanır.
+kalite_kontrol_listesi:
+- Sorunun görselsiz çözülemeyecek olması
+- Görseldeki nesne sayısı ile sorunun çözümü uyumlu mu?
+- Senaryo doğal ve akıcı mı?
+- Seçenekler mantıksal olarak tutarlı mı?
+- Doğru cevap görselle uyumlu mu?
+- Görseldeki nesneler net ve karışmıyor mu?
+- Soru kökü tam bir cümle mi?
+- Yanlış cevaplar mantıksal yanılgılara mı dayanıyor?
+- Görsel ve senaryo arasında tutarlılık var mı?
+- Senaryo gereksiz detay içermiyor mu?
+- Doğru cevap açıkça belirlenmiş mi?
+- Soru, belirlenen ölçme hedeflerine uygun mu?
+- Sorunun zorluk seviyesi uygun mu?
+- Soruda istenen nicelik görselde bire bir mevcut mu?
+- Görsel, hedef işlemi bire bir karşılıyor mu
+tymm_kalip_ozel_uygulama:
+- Bu kalıp, nesnelerin ardışık eksilme mantığını anlamaya yönelik olarak özel bir uygulamaya sahiptir. Özellikle, her adımda eşit miktarda eksilme ve bu sürecin sonunda sıfıra ulaşma süreci üzerinde durulmaktadır.
